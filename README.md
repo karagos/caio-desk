@@ -19,6 +19,7 @@
 <p align="center">
   <a href="#why-caio-desk">Why</a> ·
   <a href="#lower-costs">Lower costs</a> ·
+  <a href="#use-the-plan-you-already-pay-for">Your plans</a> ·
   <a href="#see-it">See it</a> ·
   <a href="#everything-it-can-do">All features</a> ·
   <a href="#install-it">Install</a> ·
@@ -49,11 +50,26 @@ Nothing is taken out of LibreChat. You get the full program, unchanged.
 
 ## Lower costs
 
+- **Use the plan you already pay for.** ChatGPT and Claude work here with your own subscription, without a key. [See how](#use-the-plan-you-already-pay-for).
 - **Local AI models cost nothing per message.** Run them on your own Mac with [LM Studio](https://lmstudio.ai) or [Ollama](https://ollama.com), or on a stronger Mac in your office. No subscription, no price per word.
 - **One strong Mac can serve the others.** A Mac Studio in the office can run the model, and every CAIO Desk in the same network can use it.
 - **Pay only for what you use online.** With your own key you pay the AI service directly for each use, instead of a monthly seat for every person, used or not. CAIO Desk adds nothing on top.
 - **Use the right AI for the job.** Everyday work on the free local model, difficult questions on a paid one. You switch in the same window.
-- **A plan B.** When an online service is down, or you have no internet, your local model keeps working.
+- **A plan B.** Choose *Best available* and set the order yourself. When one AI is down or its limit is reached, the next one takes over, down to your local model.
+
+## Use the plan you already pay for
+
+New in 0.8.0. If you have ChatGPT or Claude, you can use the same plan inside CAIO Desk, next to your local models, your documents and your Excel files.
+
+<p align="center"><img src="pictures/plans.png" alt="The page Your AI plans, with ChatGPT, Claude and Best available" width="80%"></p>
+
+- **Your own sign-in.** CAIO Desk works through the original programs on your Mac: the ChatGPT app from OpenAI and Claude Code from Anthropic. It never sees your password.
+- **All models of your plan, with their exact names.** A new one is missing? Add it by name.
+- **Choose how long the AI thinks,** from low to max, next to the message box.
+- **Best available:** one choice in the chat, with a plan B. Every answer says which AI wrote it. If your local model fails, your message is never sent to an online one instead.
+- **No surprise costs.** The limits of your plan count here too. Extra usage that costs money stays off until you switch it on.
+
+Both are switched off until you turn them on. OpenAI and Anthropic make the rules for their plans. They can change them, or limit an account, without telling you first. If you want to be independent of that, use a key or a local model.
 
 ## See it
 
@@ -75,12 +91,16 @@ Nothing is taken out of LibreChat. You get the full program, unchanged.
     <td width="50%"><img src="pictures/agents.png" alt="Building an agent"><br><sub><b>Agents:</b> your own assistants, no programming</sub></td>
   </tr>
   <tr>
+    <td width="50%"><img src="pictures/best.png" alt="An answer from three documents, signed with the AI that wrote it"><br><sub><b>Best available:</b> every answer says which AI wrote it</sub></td>
+    <td width="50%"><img src="pictures/plans.png" alt="The page Your AI plans"><br><sub><b>Your AI plans:</b> on, off and the order, in one place</sub></td>
+  </tr>
+  <tr>
     <td width="50%"><img src="pictures/backups.png" alt="The page for backups"><br><sub><b>Backups:</b> encrypted, every day, by themselves</sub></td>
     <td width="50%"><img src="pictures/dark.png" alt="CAIO Desk in dark colours"><br><sub><b>Light or dark:</b> the whole app follows</sub></td>
   </tr>
 </table>
 
-<sub>The pictures show the real app with a local model. The company, its documents and its numbers are invented.</sub>
+<sub>The pictures show the real app. The person, the company, its documents, its numbers and the used parts of the plans are invented.</sub>
 
 ## Everything it can do
 
@@ -88,7 +108,8 @@ Nothing is taken out of LibreChat. You get the full program, unchanged.
 
 - One installer, no Docker, no Terminal, no server
 - Finds LM Studio, Ollama and Inference Radar by itself, and any other address that speaks the OpenAI format
-- Pages for status, keys, models, backups and updates, in plain words
+- Your ChatGPT or Claude plan in the same chat, with a fallback order you choose
+- Pages for status, keys, plans, models, backups and updates, in plain words
 - Document search on your Mac, with an indexing model that understands English, Greek and many other languages
 - Reads scanned PDFs and photos of printed text, in English and Greek
 - A closed Linux space for running code, away from your files and from the internet
@@ -144,6 +165,8 @@ Nothing is taken out of LibreChat. You get the full program, unchanged.
 | Feature | What it needs |
 |---|---|
 | Online AI services | Your own key from the service |
+| Your ChatGPT plan | The ChatGPT app on this Mac, signed in |
+| Your Claude plan | Claude Code from Anthropic on this Mac, signed in with your own Claude plan |
 | Local AI models | LM Studio, Ollama or another program that runs them. A Mac with 16 GB of memory can run small models, larger ones need more |
 | Microphone and reading aloud | An OpenAI or Groq key. Reading aloud needs OpenAI |
 | Making images | A key for the image service, or your own image program |
@@ -157,7 +180,7 @@ Nothing is taken out of LibreChat. You get the full program, unchanged.
 1. [**Download the installer**](https://github.com/karagos/caio-desk/releases/latest/download/CAIO-Desk-Installer.dmg) and open it.
 2. Double-click **Install CAIO Desk** and press **Install**. It downloads about 3.7 GB and puts the app into Applications. You can stop and go on later.
 3. Press **Open CAIO Desk**. The first start takes a few minutes, because it sets up its parts once.
-4. Switch on a local model, or paste a key. Start your first chat.
+4. Switch on a local model or a plan you already have, or paste a key. Start your first chat.
 
 **You need:** a Mac with an Apple chip (M1 or later), macOS 26 or later, and 20 GB of free space. The app itself uses about 3 GB of memory when everything runs. A local AI model needs its own memory on top.
 
@@ -165,7 +188,7 @@ macOS shows the developer as *Stefanos Karagkos*, the name on CAIO Group's Apple
 
 ## Where your work goes
 
-| | With a local model | With an online AI service |
+| | With a local model | With an online AI service or your plan |
 |---|---|---|
 | Chats and settings | Stay on your Mac | Stay on your Mac |
 | Your messages and attached files | Stay on your Mac or in your network | Are sent to that service |
@@ -214,7 +237,9 @@ How it is protected: every part listens only on your own Mac, code runs in a san
 
 <details><summary><b>Do I need to know anything technical?</b></summary><br>No. If you can install an app and copy a key, you can use it.</details>
 
-<details><summary><b>What does it cost?</b></summary><br>The download is free. Local models cost nothing per message. If you use an online AI service, you pay that service directly for your use.</details>
+<details><summary><b>What does it cost?</b></summary><br>The download is free. Local models cost nothing per message. If you use an online AI service with a key, you pay that service directly for your use. A ChatGPT or Claude plan you already have can be used without a key.</details>
+
+<details><summary><b>Is it safe to use my ChatGPT or Claude plan here?</b></summary><br>You sign in with OpenAI or Anthropic themselves, never with CAIO Desk, and each person uses only their own plan. The companies make the rules for their plans and can change them or limit an account, so the choice is yours. Everything else in CAIO Desk works without it.</details>
 
 <details><summary><b>Does it work without internet?</b></summary><br>Yes, with a local model. Chats, documents, scans, Excel and code all work offline. Web search and online AI services need the internet, and so do some previews.</details>
 
@@ -232,7 +257,7 @@ How it is protected: every part listens only on your own Mac, code runs in a san
 
 CAIO Desk stands on the work of others, above all [LibreChat](https://github.com/danny-avila/LibreChat) by Danny Avila and its community. If you like the workspace, give them a star.
 
-CAIO Desk is an independent app by CAIO Group. It is not made, endorsed or supported by the LibreChat project or by any company named here. All names belong to their owners. Every program inside keeps its own licence: [list with links to the sources](licences/LICENCES.txt) · [full texts](licences/texts) · [Linux packages](licences/Linux-packages.txt). You find the same inside the app, under Help.
+CAIO Desk is an independent app by CAIO Group. It is not made, endorsed or supported by the LibreChat project, OpenAI, Anthropic or any other company named here. All names belong to their owners. Every program inside keeps its own licence: [list with links to the sources](licences/LICENCES.txt) · [full texts](licences/texts) · [Linux packages](licences/Linux-packages.txt). You find the same inside the app, under Help.
 
 ---
 
