@@ -1,0 +1,36 @@
+CAIO Desk
+Stefanos Karagos, CAIO Group, wearecaio.com
+
+CAIO Desk is an independent app. It is not made, endorsed or supported by the LibreChat project or by any of the makers below.
+It carries their programs so that everything works on one Mac. Each part keeps its own licence. The full texts are in the folder "texts".
+Parts are unchanged, as their makers publish them, unless it says otherwise.
+
+PART                             LICENCE               SOURCE CODE
+LibreChat 0.8.9                  MIT                   https://github.com/danny-avila/LibreChat/tree/v0.8.9
+LibreChat Code Interpreter       Apache-2.0            https://github.com/LibreChat-AI/code-interpreter/tree/v1.29.3
+   built for Apple chips by CAIO Group from this source, with one security profile extended
+LibreChat RAG API                MIT                   https://github.com/danny-avila/rag_api
+LibreChat Admin Panel            AGPL-3.0              https://github.com/LibreChat-AI/admin-panel/tree/bdc920e42e0ed0eca551b6525813e6a8c0b0ed71
+   the program is unchanged; CAIO Desk only shows it in other colours
+LibreChat preview service        GPL-3.0, Apache-2.0   https://github.com/LibreChat-AI/codesandbox-client/tree/b2bcf538dcee42ed2f5d279112e1bd634b7a6e1c
+static-browser-server 1.0.3      Apache-2.0            https://github.com/codesandbox/static-browser-server
+MongoDB Community Server 8.0.20  SSPL-1.0              https://github.com/mongodb/mongo/tree/r8.0.20
+Meilisearch 1.35.1               MIT                   https://github.com/meilisearch/meilisearch/tree/v1.35.1
+Valkey 8                         BSD-3-Clause          https://github.com/valkey-io/valkey
+PostgreSQL 15 and pgvector       PostgreSQL Licence    https://github.com/postgres/postgres, https://github.com/pgvector/pgvector
+Versity S3 Gateway               Apache-2.0            https://github.com/versity/versitygw
+Tesseract, with language data    Apache-2.0            https://github.com/tesseract-ocr
+pypdfium2 and PDFium             Apache-2.0, BSD       https://github.com/pypdfium2-team/pypdfium2
+llama.cpp                        MIT                   https://github.com/ggml-org/llama.cpp
+bge-m3, the indexing model       MIT                   https://huggingface.co/BAAI/bge-m3
+vfkit 0.6.4                      Apache-2.0            https://github.com/crc-org/vfkit/tree/v0.6.4
+gvisor-tap-vsock                 Apache-2.0            https://github.com/containers/gvisor-tap-vsock
+Node.js 24                       MIT and others        https://github.com/nodejs/node
+uv 0.14.0                        MIT or Apache-2.0     https://github.com/astral-sh/uv/tree/0.14.0
+Electron 45.8.2 and Chromium     MIT, BSD and others   https://github.com/electron/electron/tree/v45.8.2
+Geist, Instrument Serif (fonts)  OFL-1.1               https://github.com/vercel/geist-font, https://github.com/Instrument/instrument-serif
+Debian and Alpine Linux          GPL and others        every package with its exact version is in "Linux-packages.txt"
+
+LibreChat's own building blocks (npm packages) keep their licence files inside its folder, in node_modules.
+
+The programs above come without any warranty, as their licences say.

@@ -1,0 +1,1522 @@
+Free programs inside the hidden Linux part of CAIO Desk. Every package is unchanged, as its makers publish it.
+Source code of every Debian package, by name and version: https://snapshot.debian.org   Alpine packages: https://git.alpinelinux.org/aports
+The licence of each Debian package is on the Linux disk itself, in /usr/share/doc/NAME/copyright.
+
+## The Linux itself (Debian 13), 357 packages
+adduser 3.152  source: adduser 3.152
+apparmor 4.1.0-1  source: apparmor 4.1.0-1
+apt 3.0.4  source: apt 3.0.4
+apt-listchanges 4.8  source: apt-listchanges 4.8
+apt-utils 3.0.4  source: apt
+base-files 13.8+deb13u8  source: base-files 13.8+deb13u8
+base-passwd 3.6.7  source: base-passwd 3.6.7
+bash 5.2.37-2+b10  source: bash 5.2.37-2
+bash-completion 1:2.16.0-7  source: bash-completion 1:2.16.0-7
+bind9-host 1:9.20.30-1~deb13u1  source: bind9
+bind9-libs 1:9.20.30-1~deb13u1  source: bind9
+bsdextrautils 2.41.5-0+deb13u1  source: util-linux
+bsdutils 1:2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+ca-certificates 20250419+deb13u1  source: ca-certificates 20250419+deb13u1
+cloud-guest-utils 0.33-1  source: cloud-utils
+cloud-image-utils 0.33-1  source: cloud-utils
+cloud-init 25.1.4-1+deb13u1  source: cloud-init 25.1.4-1+deb13u1
+cloud-initramfs-growroot 0.18.debian14  source: cloud-initramfs-tools
+cloud-utils 0.33-1  source: cloud-utils 0.33-1
+containerd 1.7.24~ds1-6+deb13u2  source: containerd 1.7.24~ds1-6+deb13u2
+coreutils 9.7-3  source: coreutils 9.7-3
+cpio 2.15+dfsg-2  source: cpio 2.15+dfsg-2
+criu 4.1.1-1  source: criu 4.1.1-1
+curl 8.14.1-2+deb13u7  source: curl 8.14.1-2+deb13u7
+dash 0.5.12-12  source: dash 0.5.12-12
+dbus 1.16.6-0+deb13u1  source: dbus 1.16.6-0+deb13u1
+dbus-bin 1.16.6-0+deb13u1  source: dbus
+dbus-daemon 1.16.6-0+deb13u1  source: dbus
+dbus-session-bus-common 1.16.6-0+deb13u1  source: dbus
+dbus-system-bus-common 1.16.6-0+deb13u1  source: dbus
+dbus-user-session 1.16.6-0+deb13u1  source: dbus
+debconf 1.5.91  source: debconf 1.5.91
+debian-archive-keyring 2025.1  source: debian-archive-keyring 2025.1
+debianutils 5.23.2  source: debianutils 5.23.2
+dhcpcd-base 1:10.1.0-11+deb13u5  source: dhcpcd
+diffutils 1:3.10-4  source: diffutils 1:3.10-4
+distro-info-data 0.66+deb13u2  source: distro-info-data 0.66+deb13u2
+dmsetup 2:1.02.205-2  source: lvm2 2.03.31-2
+docker-buildx 0.13.1+ds1-3  source: docker-buildx 0.13.1+ds1-3
+docker-cli 26.1.5+dfsg1-9+deb13u1+b1  source: docker.io 26.1.5+dfsg1-9+deb13u1
+docker-compose 2.26.1-4  source: docker-compose 2.26.1-4
+docker.io 26.1.5+dfsg1-9+deb13u1+b1  source: docker.io 26.1.5+dfsg1-9+deb13u1
+dosfstools 4.2-1.2  source: dosfstools 4.2-1.2
+dpkg 1.22.22  source: dpkg 1.22.22
+dracut-install 106-6  source: dracut
+e2fsprogs 1.47.2-3+b12  source: e2fsprogs 1.47.2-3
+eject 2.41.5-0+deb13u1  source: util-linux
+ethtool 1:6.14.2-1  source: ethtool 1:6.14.2-1
+fdisk 2.41.5-0+deb13u1  source: util-linux
+file 1:5.46-5  source: file 1:5.46-5
+findutils 4.10.0-3  source: findutils 4.10.0-3
+gcc-14-base 14.2.0-19  source: gcc-14
+gdisk 1.0.10-2+b1  source: gdisk 1.0.10-2
+genisoimage 9:1.1.11-4  source: cdrkit
+gettext-base 0.23.1-2  source: gettext
+git 1:2.47.3-0+deb13u1  source: git 1:2.47.3-0+deb13u1
+git-man 1:2.47.3-0+deb13u1  source: git
+grep 3.11-4+b1  source: grep 3.11-4
+groff-base 1.23.0-9  source: groff
+grub-cloud-arm64 0.1.1  source: grub-cloud
+grub-common 2.12-9+deb13u4  source: grub2
+grub-efi-arm64-bin 2.12-9+deb13u4  source: grub2
+grub-efi-arm64-signed 1+2.12+9+deb13u4  source: grub-efi-arm64-signed 1+2.12+9+deb13u4
+grub-efi-arm64-unsigned 2.12-9+deb13u4  source: grub2
+grub2-common 2.12-9+deb13u4  source: grub2
+gzip 1.13-1+deb13u1  source: gzip 1.13-1+deb13u1
+hostname 3.25  source: hostname 3.25
+init 1.69~deb13u1  source: init-system-helpers
+init-system-helpers 1.69~deb13u1  source: init-system-helpers 1.69~deb13u1
+initramfs-tools 0.148.4  source: initramfs-tools 0.148.4
+initramfs-tools-bin 0.148.4  source: initramfs-tools
+initramfs-tools-core 0.148.4  source: initramfs-tools
+iproute2 6.15.0-1  source: iproute2 6.15.0-1
+iptables 1.8.11-2  source: iptables 1.8.11-2
+iputils-ping 3:20240905-3  source: iputils
+klibc-utils 2.0.14-1  source: klibc
+kmod 34.2-2  source: kmod 34.2-2
+less 668-1  source: less 668-1
+libacl1 2.3.2-2+b1  source: acl 2.3.2-2
+libaio1t64 0.3.113-8+b1  source: libaio 0.3.113-8
+libapparmor1 4.1.0-1  source: apparmor
+libapt-pkg7.0 3.0.4  source: apt
+libatomic1 14.2.0-19  source: gcc-14
+libattr1 1:2.5.2-3  source: attr
+libaudit-common 1:4.0.2-2+deb13u1  source: audit
+libaudit1 1:4.0.2-2+deb13u1  source: audit
+libblkid1 2.41.5-0+deb13u1  source: util-linux
+libbpf1 1:1.5.0-3  source: libbpf 1.5.0-3
+libbrotli1 1.1.0-2+deb13u1  source: brotli
+libbsd0 0.12.2-2  source: libbsd
+libbz2-1.0 1.0.8-6  source: bzip2
+libc-bin 2.41-12+deb13u6  source: glibc
+libc-l10n 2.41-12+deb13u6  source: glibc
+libc6 2.41-12+deb13u6  source: glibc
+libcap-ng0 0.8.5-4+b1  source: libcap-ng 0.8.5-4
+libcap2 1:2.75-10+deb13u1+b3  source: libcap2 1:2.75-10+deb13u1
+libcap2-bin 1:2.75-10+deb13u1+b3  source: libcap2 1:2.75-10+deb13u1
+libcbor0.10 0.10.2-2  source: libcbor
+libcom-err2 1.47.2-3+b12  source: e2fsprogs 1.47.2-3
+libcompel1 4.1.1-1  source: criu
+libcrypt1 1:4.4.38-1  source: libxcrypt
+libcurl3t64-gnutls 8.14.1-2+deb13u7  source: curl
+libcurl4t64 8.14.1-2+deb13u7  source: curl
+libdb5.3t64 5.3.28+dfsg2-9  source: db5.3
+libdbus-1-3 1.16.6-0+deb13u1  source: dbus
+libdebconfclient0 0.280  source: cdebconf
+libdevmapper1.02.1 2:1.02.205-2  source: lvm2 2.03.31-2
+libduktape207 2.7.0-2+b2  source: duktape 2.7.0-2
+libedit2 3.1-20250104-1  source: libedit
+libefiboot1t64 38-3.1+deb13u1  source: efivar
+libefivar1t64 38-3.1+deb13u1  source: efivar
+libelf1t64 0.192-4  source: elfutils
+liberror-perl 0.17030-1  source: liberror-perl 0.17030-1
+libexpat1 2.9.0-1~deb13u1  source: expat
+libext2fs2t64 1.47.2-3+b12  source: e2fsprogs 1.47.2-3
+libfdisk1 2.41.5-0+deb13u1  source: util-linux
+libffi8 3.4.8-2  source: libffi
+libfido2-1 1.15.0-1+b1  source: libfido2 1.15.0-1
+libfreetype6 2.13.3+dfsg-1+deb13u2  source: freetype
+libfstrm0 0.6.1-1+b3  source: fstrm 0.6.1-1
+libfuse3-4 3.17.2-3  source: fuse3
+libgcc-s1 14.2.0-19  source: gcc-14
+libgdbm-compat4t64 1.24-2  source: gdbm
+libgdbm6t64 1.24-2  source: gdbm
+libglib2.0-0t64 2.84.4-3~deb13u5  source: glib2.0
+libgmp10 2:6.3.0+dfsg-3  source: gmp
+libgnutls30t64 3.8.9-3+deb13u4  source: gnutls28
+libgpm2 1.20.7-11+b2  source: gpm 1.20.7-11
+libgssapi-krb5-2 1.21.3-5+deb13u2  source: krb5
+libhogweed6t64 3.10.1-1  source: nettle
+libidn2-0 2.3.8-2  source: libidn2
+libintl-perl 1.35-1  source: libintl-perl 1.35-1
+libintl-xs-perl 1.35-1  source: libintl-perl
+libip4tc2 1.8.11-2  source: iptables
+libip6tc2 1.8.11-2  source: iptables
+libjansson4 2.14-2+b3  source: jansson 2.14-2
+libjemalloc2 5.3.0-3  source: jemalloc
+libjson-c5 0.18+ds-1  source: json-c
+libk5crypto3 1.21.3-5+deb13u2  source: krb5
+libkeyutils1 1.6.3-6  source: keyutils
+libklibc 2.0.14-1  source: klibc
+libkmod2 34.2-2  source: kmod
+libkrb5-3 1.21.3-5+deb13u2  source: krb5
+libkrb5support0 1.21.3-5+deb13u2  source: krb5
+liblastlog2-2 2.41.5-0+deb13u1  source: util-linux
+libldap2 2.6.10+dfsg-1  source: openldap
+liblmdb0 0.9.31-1+b2  source: lmdb 0.9.31-1
+liblz4-1 1.10.0-4  source: lz4
+liblzma5 5.8.1-1+deb13u2  source: xz-utils
+libmagic-mgc 1:5.46-5  source: file
+libmagic1t64 1:5.46-5  source: file
+libmaxminddb0 1.12.2-1  source: libmaxminddb
+libmd0 1.1.0-2+b1  source: libmd 1.1.0-2
+libmnl0 1.0.5-3  source: libmnl
+libmodule-find-perl 0.17-1  source: libmodule-find-perl 0.17-1
+libmount1 2.41.5-0+deb13u1  source: util-linux
+libncursesw6 6.5+20250216-2  source: ncurses
+libnet1 1.3+dfsg-2  source: libnet
+libnetfilter-conntrack3 1.1.0-1  source: libnetfilter-conntrack
+libnetplan1 1.1.2-7  source: netplan.io
+libnettle8t64 3.10.1-1  source: nettle
+libnewt0.52 0.52.25-1  source: newt
+libnfnetlink0 1.0.2-3  source: libnfnetlink
+libnftables1 1.1.3-1  source: nftables
+libnftnl11 1.2.9-1  source: libnftnl
+libnghttp2-14 1.64.0-1.1+deb13u2  source: nghttp2
+libnghttp3-9 1.8.0-1  source: nghttp3
+libngtcp2-16 1.11.0-1+deb13u1  source: ngtcp2
+libngtcp2-crypto-gnutls8 1.11.0-1+deb13u1  source: ngtcp2
+libnl-3-200 3.7.0-2  source: libnl3
+libnss-myhostname 257.13-1~deb13u1  source: systemd
+libnss-resolve 257.13-1~deb13u1  source: systemd
+libnuma1 2.0.19-1  source: numactl
+libp11-kit0 0.25.5-3  source: p11-kit
+libpam-modules 1.7.0-5  source: pam
+libpam-modules-bin 1.7.0-5  source: pam
+libpam-runtime 1.7.0-5  source: pam
+libpam-systemd 257.13-1~deb13u1  source: systemd
+libpam0g 1.7.0-5  source: pam
+libpcap0.8t64 1.10.5-2  source: libpcap
+libpci3 1:3.13.0-2  source: pciutils
+libpcre2-8-0 10.46-1~deb13u3  source: pcre2
+libperl5.40 5.40.1-6+deb13u1  source: perl
+libpipeline1 1.5.8-1  source: libpipeline
+libpng16-16t64 1.6.48-1+deb13u6  source: libpng1.6
+libpolkit-agent-1-0 126-2  source: policykit-1
+libpolkit-gobject-1-0 126-2  source: policykit-1
+libpopt0 1.19+dfsg-2  source: popt
+libproc-processtable-perl 0.636-1+b3  source: libproc-processtable-perl 0.636-1
+libproc2-0 2:4.0.4-9  source: procps
+libprotobuf-c1 1.5.1-1  source: protobuf-c
+libprotobuf32t64 3.21.12-11+deb13u1  source: protobuf
+libpsl5t64 0.21.2-1.1+b1  source: libpsl 0.21.2-1.1
+libpython3-stdlib 3.13.5-1  source: python3-defaults
+libpython3.13-minimal 3.13.5-2+deb13u5  source: python3.13
+libpython3.13-stdlib 3.13.5-2+deb13u5  source: python3.13
+libreadline8t64 8.2-6  source: readline
+librtmp1 2.4+20151223.gitfa8646d.1-2+b5  source: rtmpdump 2.4+20151223.gitfa8646d.1-2
+libsasl2-2 2.1.28+dfsg1-9  source: cyrus-sasl2
+libsasl2-modules-db 2.1.28+dfsg1-9  source: cyrus-sasl2
+libseccomp2 2.6.0-2  source: libseccomp
+libselinux1 3.8.1-1  source: libselinux
+libsemanage-common 3.8.1-1  source: libsemanage
+libsemanage2 3.8.1-1  source: libsemanage
+libsepol2 3.8.1-1  source: libsepol
+libslang2 2.3.3-5+b2  source: slang2 2.3.3-5
+libsmartcols1 2.41.5-0+deb13u1  source: util-linux
+libsodium23 1.0.18-1+deb13u1  source: libsodium
+libsort-naturally-perl 1.03-4  source: libsort-naturally-perl 1.03-4
+libsqlite3-0 3.46.1-7+deb13u2  source: sqlite3
+libss2 1.47.2-3+b12  source: e2fsprogs 1.47.2-3
+libssh2-1t64 1.11.1-1+deb13u2  source: libssh2
+libssl3t64 3.5.10-1~deb13u1  source: openssl
+libstdc++6 14.2.0-19  source: gcc-14
+libsystemd-shared 257.13-1~deb13u1  source: systemd
+libsystemd0 257.13-1~deb13u1  source: systemd
+libtasn1-6 4.20.0-2+deb13u1  source: libtasn1-6 4.20.0-2+deb13u1
+libterm-readkey-perl 2.38-2+b4  source: libterm-readkey-perl 2.38-2
+libtext-charwidth-perl 0.04-11+b4  source: libtext-charwidth-perl 0.04-11
+libtext-wrapi18n-perl 0.06-10  source: libtext-wrapi18n-perl 0.06-10
+libtinfo6 6.5+20250216-2  source: ncurses
+libtirpc-common 1.3.6+ds-1  source: libtirpc
+libtirpc3t64 1.3.6+ds-1  source: libtirpc
+libuchardet0 0.0.8-1+b2  source: uchardet 0.0.8-1
+libudev1 257.13-1~deb13u1  source: systemd
+libunistring5 1.3-2  source: libunistring
+liburcu8t64 0.15.2-2  source: liburcu
+liburing2 2.9-1  source: liburing
+libuuid1 2.41.5-0+deb13u1  source: util-linux
+libuv1t64 1.50.0-2  source: libuv1
+libwrap0 7.6.q-36  source: tcp-wrappers
+libwtmpdb0 0.73.0-3+deb13u1  source: wtmpdb
+libxml2 2.12.7+dfsg+really2.9.14-2.1+deb13u3  source: libxml2 2.12.7+dfsg+really2.9.14-2.1+deb13u3
+libxtables12 1.8.11-2  source: iptables
+libxxhash0 0.8.3-2  source: xxhash
+libyaml-0-2 0.2.5-2  source: libyaml
+libzstd1 1.5.7+dfsg-1+deb13u1  source: libzstd
+linux-base 4.12.1  source: linux-base 4.12.1
+linux-image-6.12.122+deb13-cloud-arm64 6.12.122-1  source: linux-signed-arm64 6.12.122+1
+linux-image-cloud-arm64 6.12.122-1  source: linux-signed-arm64 6.12.122+1
+linux-sysctl-defaults 4.12.1  source: linux-base
+locales 2.41-12+deb13u6  source: glibc
+login 1:4.16.0-2+really2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+login.defs 1:4.17.5-0+deb13u1  source: shadow
+logsave 1.47.2-3+b12  source: e2fsprogs 1.47.2-3
+lsb-release 12.1-1  source: lsb-release-minimal
+man-db 2.13.1-1  source: man-db 2.13.1-1
+manpages 6.9.1-1  source: manpages 6.9.1-1
+mawk 1.3.4.20250131-1  source: mawk 1.3.4.20250131-1
+media-types 13.0.0  source: media-types 13.0.0
+mokutil 0.7.2-1  source: mokutil 0.7.2-1
+mount 2.41.5-0+deb13u1  source: util-linux
+nano 8.4-1+deb13u1  source: nano 8.4-1+deb13u1
+ncurses-base 6.5+20250216-2  source: ncurses
+ncurses-bin 6.5+20250216-2  source: ncurses
+needrestart 3.11-1.1~deb13u2  source: needrestart 3.11-1.1~deb13u2
+netbase 6.5  source: netbase 6.5
+netcat-openbsd 1.229-1  source: netcat-openbsd 1.229-1
+netplan-generator 1.1.2-7  source: netplan.io
+netplan.io 1.1.2-7  source: netplan.io 1.1.2-7
+openssh-client 1:10.0p1-7+deb13u4  source: openssh
+openssh-server 1:10.0p1-7+deb13u4  source: openssh
+openssh-sftp-server 1:10.0p1-7+deb13u4  source: openssh
+openssl 3.5.10-1~deb13u1  source: openssl 3.5.10-1~deb13u1
+openssl-provider-legacy 3.5.10-1~deb13u1  source: openssl
+passwd 1:4.17.5-0+deb13u1  source: shadow
+patch 2.8-2+deb13u1  source: patch 2.8-2+deb13u1
+pci.ids 0.0~2025.06.09-1  source: pci.ids 0.0~2025.06.09-1
+pciutils 1:3.13.0-2  source: pciutils 1:3.13.0-2
+perl 5.40.1-6+deb13u1  source: perl 5.40.1-6+deb13u1
+perl-base 5.40.1-6+deb13u1  source: perl
+perl-modules-5.40 5.40.1-6+deb13u1  source: perl
+polkitd 126-2  source: policykit-1
+procps 2:4.0.4-9  source: procps 2:4.0.4-9
+psmisc 23.7-2  source: psmisc 23.7-2
+python-apt-common 3.0.0  source: python-apt
+python3 3.13.5-1  source: python3-defaults
+python3-apt 3.0.0  source: python-apt
+python3-attr 25.3.0-1  source: python-attrs
+python3-bcrypt 4.2.0-2.1+b1  source: python-bcrypt 4.2.0-2.1
+python3-blinker 1.9.0-1  source: blinker
+python3-certifi 2025.1.31+ds-1  source: python-certifi
+python3-cffi-backend 1.17.1-3  source: python-cffi
+python3-chardet 5.2.0+dfsg-2  source: chardet
+python3-charset-normalizer 3.4.2-1  source: python-charset-normalizer
+python3-configobj 5.0.9-1  source: configobj
+python3-cryptography 43.0.0-3+deb13u1  source: python-cryptography
+python3-dbus 1.4.0-1  source: dbus-python
+python3-debconf 1.5.91  source: debconf
+python3-debian 1.0.1  source: python-debian
+python3-debianbts 4.1.1  source: python-debianbts
+python3-distro 1.9.0-1  source: python-distro
+python3-distro-info 1.13  source: distro-info
+python3-idna 3.10-1+deb13u1  source: python-idna
+python3-jinja2 3.1.6-1  source: jinja2
+python3-json-pointer 2.4-3  source: python-json-pointer
+python3-jsonpatch 1.32-5  source: python-json-patch
+python3-jsonschema 4.19.2-6  source: python-jsonschema
+python3-jsonschema-specifications 2023.12.1-2  source: python-jsonschema-specifications
+python3-jwt 2.10.1-2+deb13u1  source: pyjwt
+python3-markupsafe 2.1.5-1+b4  source: markupsafe 2.1.5-1
+python3-minimal 3.13.5-1  source: python3-defaults
+python3-netplan 1.1.2-7  source: netplan.io
+python3-oauthlib 3.2.2-3  source: python-oauthlib
+python3-protobuf 3.21.12-11+deb13u1  source: protobuf
+python3-pycriu 4.1.1-1  source: criu
+python3-referencing 0.36.2-1  source: referencing
+python3-reportbug 13.2.0  source: reportbug
+python3-requests 2.32.3+dfsg-5+deb13u1  source: requests
+python3-rpds-py 0.21.0-2+b1  source: rpds-py 0.21.0-2
+python3-urllib3 2.3.0-3+deb13u2  source: python-urllib3
+python3-yaml 6.0.2-1+b2  source: pyyaml 6.0.2-1
+python3.13 3.13.5-2+deb13u5  source: python3.13 3.13.5-2+deb13u5
+python3.13-minimal 3.13.5-2+deb13u5  source: python3.13
+qemu-guest-agent 1:10.0.13+ds-0+deb13u1  source: qemu
+qemu-utils 1:10.0.13+ds-0+deb13u1  source: qemu
+readline-common 8.2-6  source: readline
+reportbug 13.2.0  source: reportbug 13.2.0
+runc 1.1.15+ds1-2+deb13u1  source: runc 1.1.15+ds1-2+deb13u1
+runit-helper 2.16.4  source: dh-runit
+screen 4.9.1-3  source: screen 4.9.1-3
+sed 4.9-2+deb13u1  source: sed 4.9-2+deb13u1
+sensible-utils 0.0.25  source: sensible-utils 0.0.25
+sgml-base 1.31+nmu1  source: sgml-base 1.31+nmu1
+shim-helpers-arm64-signed 1+16.1+2~deb13u1  source: shim-helpers-arm64-signed 1+16.1+2~deb13u1
+shim-signed 1.51~1+deb13u1+16.1-2~deb13u1  source: shim-signed 1.51~1+deb13u1
+shim-signed-common 1.51~1+deb13u1+16.1-2~deb13u1  source: shim-signed 1.51~1+deb13u1
+shim-unsigned 16.1-2~deb13u1  source: shim
+socat 1.8.0.3-1+deb13u1  source: socat 1.8.0.3-1+deb13u1
+sqv 1.3.0-3+b2  source: rust-sequoia-sqv 1.3.0-3
+ssh-import-id 5.10-3  source: ssh-import-id 5.10-3
+sudo 1.9.16p2-3+deb13u5  source: sudo 1.9.16p2-3+deb13u5
+systemd 257.13-1~deb13u1  source: systemd 257.13-1~deb13u1
+systemd-resolved 257.13-1~deb13u1  source: systemd
+systemd-sysv 257.13-1~deb13u1  source: systemd
+systemd-timesyncd 257.13-1~deb13u1  source: systemd
+sysvinit-utils 3.14-4  source: sysvinit
+tar 1.35+dfsg-3.1  source: tar 1.35+dfsg-3.1
+tcpdump 4.99.5-2  source: tcpdump 4.99.5-2
+tini 0.19.0-3+b8  source: tini 0.19.0-3
+traceroute 1:2.1.6-1  source: traceroute 1:2.1.6-1
+tzdata 2026f-0+deb13u1  source: tzdata 2026f-0+deb13u1
+ucf 3.0052  source: ucf 3.0052
+udev 257.13-1~deb13u1  source: systemd
+unattended-upgrades 2.12  source: unattended-upgrades 2.12
+util-linux 2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+uuid-runtime 2.41.5-0+deb13u1  source: util-linux
+vim 2:9.1.1230-2+deb13u2  source: vim 2:9.1.1230-2+deb13u2
+vim-common 2:9.1.1230-2+deb13u2  source: vim
+vim-runtime 2:9.1.1230-2+deb13u2  source: vim
+vim-tiny 2:9.1.1230-2+deb13u2  source: vim
+wget 1.25.0-2  source: wget 1.25.0-2
+whiptail 0.52.25-1  source: newt
+xml-core 0.19  source: xml-core 0.19
+xz-utils 5.8.1-1+deb13u2  source: xz-utils 5.8.1-1+deb13u2
+zlib1g 1:1.3.dfsg+really1.3.1-1+deb13u1  source: zlib
+zstd 1.5.7+dfsg-1+deb13u1  source: libzstd
+
+## admin, 18 packages
+alpine-baselayout-3.7.2-r1
+alpine-baselayout-data-3.7.2-r1
+alpine-keys-2.6-r0
+alpine-release-3.24.3-r0
+apk-tools-3.0.8-r0
+busybox-1.37.0-r31
+busybox-binsh-1.37.0-r31
+ca-certificates-bundle-20261020-r0
+libapk-3.0.8-r0
+libcrypto3-3.5.9-r0
+libgcc-15.2.0-r5
+libssl3-3.5.9-r0
+libstdc++-15.2.0-r5
+musl-1.2.6-r3
+musl-utils-1.2.6-r3
+scanelf-1.3.9-r1
+ssl_client-1.37.0-r31
+zlib-1.3.2-r1
+
+## code-api, 80 packages
+apt 3.0.3  source: apt 3.0.3
+base-files 13.8+deb13u7  source: base-files 13.8+deb13u7
+base-passwd 3.6.7  source: base-passwd 3.6.7
+bash 5.2.37-2+b10  source: bash 5.2.37-2
+bsdutils 1:2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+ca-certificates 20250419+deb13u1  source: ca-certificates 20250419+deb13u1
+coreutils 9.7-3  source: coreutils 9.7-3
+dash 0.5.12-12  source: dash 0.5.12-12
+debconf 1.5.91  source: debconf 1.5.91
+debian-archive-keyring 2025.1  source: debian-archive-keyring 2025.1
+debianutils 5.23.2  source: debianutils 5.23.2
+diffutils 1:3.10-4  source: diffutils 1:3.10-4
+dpkg 1.22.22  source: dpkg 1.22.22
+findutils 4.10.0-3  source: findutils 4.10.0-3
+gcc-14-base 14.2.0-19  source: gcc-14
+grep 3.11-4+b1  source: grep 3.11-4
+gzip 1.13-1+deb13u1  source: gzip 1.13-1+deb13u1
+hostname 3.25  source: hostname 3.25
+init-system-helpers 1.69~deb13u1  source: init-system-helpers 1.69~deb13u1
+libacl1 2.3.2-2+b1  source: acl 2.3.2-2
+libapt-pkg7.0 3.0.3  source: apt
+libattr1 1:2.5.2-3  source: attr
+libaudit-common 1:4.0.2-2+deb13u1  source: audit
+libaudit1 1:4.0.2-2+deb13u1  source: audit
+libblkid1 2.41.5-0+deb13u1  source: util-linux
+libbsd0 0.12.2-2  source: libbsd
+libbz2-1.0 1.0.8-6  source: bzip2
+libc-bin 2.41-12+deb13u4  source: glibc
+libc6 2.41-12+deb13u4  source: glibc
+libcap-ng0 0.8.5-4+b1  source: libcap-ng 0.8.5-4
+libcap2 1:2.75-10+deb13u1+b3  source: libcap2 1:2.75-10+deb13u1
+libcrypt1 1:4.4.38-1  source: libxcrypt
+libdb5.3t64 5.3.28+dfsg2-9  source: db5.3
+libdebconfclient0 0.280  source: cdebconf
+libgcc-s1 14.2.0-19  source: gcc-14
+libgmp10 2:6.3.0+dfsg-3  source: gmp
+libhogweed6t64 3.10.1-1  source: nettle
+liblastlog2-2 2.41.5-0+deb13u1  source: util-linux
+liblz4-1 1.10.0-4  source: lz4
+liblzma5 5.8.1-1+deb13u2  source: xz-utils
+libmd0 1.1.0-2+b1  source: libmd 1.1.0-2
+libmount1 2.41.5-0+deb13u1  source: util-linux
+libnettle8t64 3.10.1-1  source: nettle
+libpam-modules 1.7.0-5  source: pam
+libpam-modules-bin 1.7.0-5  source: pam
+libpam-runtime 1.7.0-5  source: pam
+libpam0g 1.7.0-5  source: pam
+libpcre2-8-0 10.46-1~deb13u3  source: pcre2
+libseccomp2 2.6.0-2  source: libseccomp
+libselinux1 3.8.1-1  source: libselinux
+libsemanage-common 3.8.1-1  source: libsemanage
+libsemanage2 3.8.1-1  source: libsemanage
+libsepol2 3.8.1-1  source: libsepol
+libsmartcols1 2.41.5-0+deb13u1  source: util-linux
+libsqlite3-0 3.46.1-7+deb13u2  source: sqlite3
+libssl3t64 3.5.7-1~deb13u3  source: openssl
+libstdc++6 14.2.0-19  source: gcc-14
+libsystemd0 257.13-1~deb13u1  source: systemd
+libtinfo6 6.5+20250216-2  source: ncurses
+libudev1 257.13-1~deb13u1  source: systemd
+libuuid1 2.41.5-0+deb13u1  source: util-linux
+libxxhash0 0.8.3-2  source: xxhash
+libzstd1 1.5.7+dfsg-1  source: libzstd
+login 1:4.16.0-2+really2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+login.defs 1:4.17.4-2  source: shadow
+mawk 1.3.4.20250131-1  source: mawk 1.3.4.20250131-1
+mount 2.41.5-0+deb13u1  source: util-linux
+ncurses-base 6.5+20250216-2  source: ncurses
+ncurses-bin 6.5+20250216-2  source: ncurses
+openssl 3.5.7-1~deb13u3  source: openssl 3.5.7-1~deb13u3
+openssl-provider-legacy 3.5.7-1~deb13u3  source: openssl
+passwd 1:4.17.4-2  source: shadow
+perl-base 5.40.1-6+deb13u1  source: perl
+sed 4.9-2+deb13u1  source: sed 4.9-2+deb13u1
+sqv 1.3.0-3+b2  source: rust-sequoia-sqv 1.3.0-3
+sysvinit-utils 3.14-4  source: sysvinit
+tar 1.35+dfsg-3.1  source: tar 1.35+dfsg-3.1
+tzdata 2026c-0+deb13u1  source: tzdata 2026c-0+deb13u1
+util-linux 2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+zlib1g 1:1.3.dfsg+really1.3.1-1+b1  source: zlib 1:1.3.dfsg+really1.3.1-1
+
+## code-egress, 103 packages
+apt 3.0.3  source: apt 3.0.3
+base-files 13.8+deb13u7  source: base-files 13.8+deb13u7
+base-passwd 3.6.7  source: base-passwd 3.6.7
+bash 5.2.37-2+b10  source: bash 5.2.37-2
+bsdutils 1:2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+ca-certificates 20250419+deb13u1  source: ca-certificates 20250419+deb13u1
+coreutils 9.7-3  source: coreutils 9.7-3
+curl 8.14.1-2+deb13u7  source: curl 8.14.1-2+deb13u7
+dash 0.5.12-12  source: dash 0.5.12-12
+debconf 1.5.91  source: debconf 1.5.91
+debian-archive-keyring 2025.1  source: debian-archive-keyring 2025.1
+debianutils 5.23.2  source: debianutils 5.23.2
+diffutils 1:3.10-4  source: diffutils 1:3.10-4
+dpkg 1.22.22  source: dpkg 1.22.22
+findutils 4.10.0-3  source: findutils 4.10.0-3
+gcc-14-base 14.2.0-19  source: gcc-14
+grep 3.11-4+b1  source: grep 3.11-4
+gzip 1.13-1+deb13u1  source: gzip 1.13-1+deb13u1
+hostname 3.25  source: hostname 3.25
+init-system-helpers 1.69~deb13u1  source: init-system-helpers 1.69~deb13u1
+libacl1 2.3.2-2+b1  source: acl 2.3.2-2
+libapt-pkg7.0 3.0.3  source: apt
+libattr1 1:2.5.2-3  source: attr
+libaudit-common 1:4.0.2-2+deb13u1  source: audit
+libaudit1 1:4.0.2-2+deb13u1  source: audit
+libblkid1 2.41.5-0+deb13u1  source: util-linux
+libbrotli1 1.1.0-2+deb13u1  source: brotli
+libbsd0 0.12.2-2  source: libbsd
+libbz2-1.0 1.0.8-6  source: bzip2
+libc-bin 2.41-12+deb13u4  source: glibc
+libc6 2.41-12+deb13u4  source: glibc
+libcap-ng0 0.8.5-4+b1  source: libcap-ng 0.8.5-4
+libcap2 1:2.75-10+deb13u1+b3  source: libcap2 1:2.75-10+deb13u1
+libcom-err2 1.47.2-3+b12  source: e2fsprogs 1.47.2-3
+libcrypt1 1:4.4.38-1  source: libxcrypt
+libcurl4t64 8.14.1-2+deb13u7  source: curl
+libdb5.3t64 5.3.28+dfsg2-9  source: db5.3
+libdebconfclient0 0.280  source: cdebconf
+libffi8 3.4.8-2  source: libffi
+libgcc-s1 14.2.0-19  source: gcc-14
+libgmp10 2:6.3.0+dfsg-3  source: gmp
+libgnutls30t64 3.8.9-3+deb13u4  source: gnutls28
+libgssapi-krb5-2 1.21.3-5+deb13u2  source: krb5
+libhogweed6t64 3.10.1-1  source: nettle
+libidn2-0 2.3.8-2  source: libidn2
+libk5crypto3 1.21.3-5+deb13u2  source: krb5
+libkeyutils1 1.6.3-6  source: keyutils
+libkrb5-3 1.21.3-5+deb13u2  source: krb5
+libkrb5support0 1.21.3-5+deb13u2  source: krb5
+liblastlog2-2 2.41.5-0+deb13u1  source: util-linux
+libldap2 2.6.10+dfsg-1  source: openldap
+liblz4-1 1.10.0-4  source: lz4
+liblzma5 5.8.1-1+deb13u2  source: xz-utils
+libmd0 1.1.0-2+b1  source: libmd 1.1.0-2
+libmount1 2.41.5-0+deb13u1  source: util-linux
+libnettle8t64 3.10.1-1  source: nettle
+libnghttp2-14 1.64.0-1.1+deb13u2  source: nghttp2
+libnghttp3-9 1.8.0-1  source: nghttp3
+libp11-kit0 0.25.5-3  source: p11-kit
+libpam-modules 1.7.0-5  source: pam
+libpam-modules-bin 1.7.0-5  source: pam
+libpam-runtime 1.7.0-5  source: pam
+libpam0g 1.7.0-5  source: pam
+libpcre2-8-0 10.46-1~deb13u3  source: pcre2
+libpsl5t64 0.21.2-1.1+b1  source: libpsl 0.21.2-1.1
+librtmp1 2.4+20151223.gitfa8646d.1-2+b5  source: rtmpdump 2.4+20151223.gitfa8646d.1-2
+libsasl2-2 2.1.28+dfsg1-9  source: cyrus-sasl2
+libsasl2-modules-db 2.1.28+dfsg1-9  source: cyrus-sasl2
+libseccomp2 2.6.0-2  source: libseccomp
+libselinux1 3.8.1-1  source: libselinux
+libsemanage-common 3.8.1-1  source: libsemanage
+libsemanage2 3.8.1-1  source: libsemanage
+libsepol2 3.8.1-1  source: libsepol
+libsmartcols1 2.41.5-0+deb13u1  source: util-linux
+libsqlite3-0 3.46.1-7+deb13u2  source: sqlite3
+libssh2-1t64 1.11.1-1+deb13u2  source: libssh2
+libssl3t64 3.5.7-1~deb13u3  source: openssl
+libstdc++6 14.2.0-19  source: gcc-14
+libsystemd0 257.13-1~deb13u1  source: systemd
+libtasn1-6 4.20.0-2+deb13u1  source: libtasn1-6 4.20.0-2+deb13u1
+libtinfo6 6.5+20250216-2  source: ncurses
+libudev1 257.13-1~deb13u1  source: systemd
+libunistring5 1.3-2  source: libunistring
+libuuid1 2.41.5-0+deb13u1  source: util-linux
+libxxhash0 0.8.3-2  source: xxhash
+libzstd1 1.5.7+dfsg-1  source: libzstd
+login 1:4.16.0-2+really2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+login.defs 1:4.17.4-2  source: shadow
+mawk 1.3.4.20250131-1  source: mawk 1.3.4.20250131-1
+mount 2.41.5-0+deb13u1  source: util-linux
+ncurses-base 6.5+20250216-2  source: ncurses
+ncurses-bin 6.5+20250216-2  source: ncurses
+openssl 3.5.7-1~deb13u3  source: openssl 3.5.7-1~deb13u3
+openssl-provider-legacy 3.5.7-1~deb13u3  source: openssl
+passwd 1:4.17.4-2  source: shadow
+perl-base 5.40.1-6+deb13u1  source: perl
+sed 4.9-2+deb13u1  source: sed 4.9-2+deb13u1
+sqv 1.3.0-3+b2  source: rust-sequoia-sqv 1.3.0-3
+sysvinit-utils 3.14-4  source: sysvinit
+tar 1.35+dfsg-3.1  source: tar 1.35+dfsg-3.1
+tzdata 2026c-0+deb13u1  source: tzdata 2026c-0+deb13u1
+util-linux 2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+zlib1g 1:1.3.dfsg+really1.3.1-1+b1  source: zlib 1:1.3.dfsg+really1.3.1-1
+
+## code-production, 80 packages
+apt 3.0.3  source: apt 3.0.3
+base-files 13.8+deb13u7  source: base-files 13.8+deb13u7
+base-passwd 3.6.7  source: base-passwd 3.6.7
+bash 5.2.37-2+b10  source: bash 5.2.37-2
+bsdutils 1:2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+ca-certificates 20250419+deb13u1  source: ca-certificates 20250419+deb13u1
+coreutils 9.7-3  source: coreutils 9.7-3
+dash 0.5.12-12  source: dash 0.5.12-12
+debconf 1.5.91  source: debconf 1.5.91
+debian-archive-keyring 2025.1  source: debian-archive-keyring 2025.1
+debianutils 5.23.2  source: debianutils 5.23.2
+diffutils 1:3.10-4  source: diffutils 1:3.10-4
+dpkg 1.22.22  source: dpkg 1.22.22
+findutils 4.10.0-3  source: findutils 4.10.0-3
+gcc-14-base 14.2.0-19  source: gcc-14
+grep 3.11-4+b1  source: grep 3.11-4
+gzip 1.13-1+deb13u1  source: gzip 1.13-1+deb13u1
+hostname 3.25  source: hostname 3.25
+init-system-helpers 1.69~deb13u1  source: init-system-helpers 1.69~deb13u1
+libacl1 2.3.2-2+b1  source: acl 2.3.2-2
+libapt-pkg7.0 3.0.3  source: apt
+libattr1 1:2.5.2-3  source: attr
+libaudit-common 1:4.0.2-2+deb13u1  source: audit
+libaudit1 1:4.0.2-2+deb13u1  source: audit
+libblkid1 2.41.5-0+deb13u1  source: util-linux
+libbsd0 0.12.2-2  source: libbsd
+libbz2-1.0 1.0.8-6  source: bzip2
+libc-bin 2.41-12+deb13u4  source: glibc
+libc6 2.41-12+deb13u4  source: glibc
+libcap-ng0 0.8.5-4+b1  source: libcap-ng 0.8.5-4
+libcap2 1:2.75-10+deb13u1+b3  source: libcap2 1:2.75-10+deb13u1
+libcrypt1 1:4.4.38-1  source: libxcrypt
+libdb5.3t64 5.3.28+dfsg2-9  source: db5.3
+libdebconfclient0 0.280  source: cdebconf
+libgcc-s1 14.2.0-19  source: gcc-14
+libgmp10 2:6.3.0+dfsg-3  source: gmp
+libhogweed6t64 3.10.1-1  source: nettle
+liblastlog2-2 2.41.5-0+deb13u1  source: util-linux
+liblz4-1 1.10.0-4  source: lz4
+liblzma5 5.8.1-1+deb13u2  source: xz-utils
+libmd0 1.1.0-2+b1  source: libmd 1.1.0-2
+libmount1 2.41.5-0+deb13u1  source: util-linux
+libnettle8t64 3.10.1-1  source: nettle
+libpam-modules 1.7.0-5  source: pam
+libpam-modules-bin 1.7.0-5  source: pam
+libpam-runtime 1.7.0-5  source: pam
+libpam0g 1.7.0-5  source: pam
+libpcre2-8-0 10.46-1~deb13u3  source: pcre2
+libseccomp2 2.6.0-2  source: libseccomp
+libselinux1 3.8.1-1  source: libselinux
+libsemanage-common 3.8.1-1  source: libsemanage
+libsemanage2 3.8.1-1  source: libsemanage
+libsepol2 3.8.1-1  source: libsepol
+libsmartcols1 2.41.5-0+deb13u1  source: util-linux
+libsqlite3-0 3.46.1-7+deb13u2  source: sqlite3
+libssl3t64 3.5.7-1~deb13u3  source: openssl
+libstdc++6 14.2.0-19  source: gcc-14
+libsystemd0 257.13-1~deb13u1  source: systemd
+libtinfo6 6.5+20250216-2  source: ncurses
+libudev1 257.13-1~deb13u1  source: systemd
+libuuid1 2.41.5-0+deb13u1  source: util-linux
+libxxhash0 0.8.3-2  source: xxhash
+libzstd1 1.5.7+dfsg-1  source: libzstd
+login 1:4.16.0-2+really2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+login.defs 1:4.17.4-2  source: shadow
+mawk 1.3.4.20250131-1  source: mawk 1.3.4.20250131-1
+mount 2.41.5-0+deb13u1  source: util-linux
+ncurses-base 6.5+20250216-2  source: ncurses
+ncurses-bin 6.5+20250216-2  source: ncurses
+openssl 3.5.7-1~deb13u3  source: openssl 3.5.7-1~deb13u3
+openssl-provider-legacy 3.5.7-1~deb13u3  source: openssl
+passwd 1:4.17.4-2  source: shadow
+perl-base 5.40.1-6+deb13u1  source: perl
+sed 4.9-2+deb13u1  source: sed 4.9-2+deb13u1
+sqv 1.3.0-3+b2  source: rust-sequoia-sqv 1.3.0-3
+sysvinit-utils 3.14-4  source: sysvinit
+tar 1.35+dfsg-3.1  source: tar 1.35+dfsg-3.1
+tzdata 2026c-0+deb13u1  source: tzdata 2026c-0+deb13u1
+util-linux 2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+zlib1g 1:1.3.dfsg+really1.3.1-1+b1  source: zlib 1:1.3.dfsg+really1.3.1-1
+
+## code-sandbox, 181 packages
+adduser 3.152  source: adduser 3.152
+apt 3.0.3  source: apt 3.0.3
+base-files 13.8+deb13u7  source: base-files 13.8+deb13u7
+base-passwd 3.6.7  source: base-passwd 3.6.7
+bash 5.2.37-2+b10  source: bash 5.2.37-2
+bc 1.07.1-4+b1  source: bc 1.07.1-4
+bsdextrautils 2.41.5-0+deb13u1  source: util-linux
+bsdutils 1:2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+ca-certificates 20250419+deb13u1  source: ca-certificates 20250419+deb13u1
+coreutils 9.7-3  source: coreutils 9.7-3
+dash 0.5.12-12  source: dash 0.5.12-12
+debconf 1.5.91  source: debconf 1.5.91
+debian-archive-keyring 2025.1  source: debian-archive-keyring 2025.1
+debianutils 5.23.2  source: debianutils 5.23.2
+diffutils 1:3.10-4  source: diffutils 1:3.10-4
+dirmngr 2.4.7-21+deb13u1+b5  source: gnupg2 2.4.7-21+deb13u1
+dpkg 1.22.22  source: dpkg 1.22.22
+file 1:5.46-5  source: file 1:5.46-5
+findutils 4.10.0-3  source: findutils 4.10.0-3
+fontconfig-config 2.15.0-2.3  source: fontconfig
+fonts-dejavu 2.37-8  source: fonts-dejavu 2.37-8
+fonts-dejavu-core 2.37-8  source: fonts-dejavu
+fonts-dejavu-extra 2.37-8  source: fonts-dejavu
+fonts-dejavu-mono 2.37-8  source: fonts-dejavu
+fonts-liberation 1:2.1.5-3  source: fonts-liberation 1:2.1.5-3
+gcc-14-base 14.2.0-19  source: gcc-14
+gnupg 2.4.7-21+deb13u1  source: gnupg2
+gnupg-l10n 2.4.7-21+deb13u1  source: gnupg2
+gpg 2.4.7-21+deb13u1+b5  source: gnupg2 2.4.7-21+deb13u1
+gpg-agent 2.4.7-21+deb13u1+b5  source: gnupg2 2.4.7-21+deb13u1
+gpgconf 2.4.7-21+deb13u1+b5  source: gnupg2 2.4.7-21+deb13u1
+gpgsm 2.4.7-21+deb13u1+b5  source: gnupg2 2.4.7-21+deb13u1
+grep 3.11-4+b1  source: grep 3.11-4
+gzip 1.13-1+deb13u1  source: gzip 1.13-1+deb13u1
+hostname 3.25  source: hostname 3.25
+init-system-helpers 1.69~deb13u1  source: init-system-helpers 1.69~deb13u1
+iptables 1.8.11-2  source: iptables 1.8.11-2
+jq 1.7.1-6+deb13u4  source: jq 1.7.1-6+deb13u4
+libacl1 2.3.2-2+b1  source: acl 2.3.2-2
+libapt-pkg7.0 3.0.3  source: apt
+libassuan9 3.0.2-2  source: libassuan
+libattr1 1:2.5.2-3  source: attr
+libaudit-common 1:4.0.2-2+deb13u1  source: audit
+libaudit1 1:4.0.2-2+deb13u1  source: audit
+libblkid1 2.41.5-0+deb13u1  source: util-linux
+libbrotli1 1.1.0-2+deb13u1  source: brotli
+libbsd0 0.12.2-2  source: libbsd
+libbz2-1.0 1.0.8-6  source: bzip2
+libc-bin 2.41-12+deb13u6  source: glibc
+libc-l10n 2.41-12+deb13u6  source: glibc
+libc6 2.41-12+deb13u6  source: glibc
+libcairo2 1.18.4-1+b1  source: cairo 1.18.4-1
+libcap-ng0 0.8.5-4+b1  source: libcap-ng 0.8.5-4
+libcap2 1:2.75-10+deb13u1+b3  source: libcap2 1:2.75-10+deb13u1
+libcom-err2 1.47.2-3+b12  source: e2fsprogs 1.47.2-3
+libcrypt1 1:4.4.38-1  source: libxcrypt
+libcurl3t64-gnutls 8.14.1-2+deb13u7  source: curl
+libdb5.3t64 5.3.28+dfsg2-9  source: db5.3
+libdebconfclient0 0.280  source: cdebconf
+libdeflate0 1.23-2  source: libdeflate
+libexpat1 2.9.0-1~deb13u1  source: expat
+libffi8 3.4.8-2  source: libffi
+libfontconfig1 2.15.0-2.3  source: fontconfig
+libfreetype6 2.13.3+dfsg-1+deb13u2  source: freetype
+libgcc-s1 14.2.0-19  source: gcc-14
+libgcrypt20 1.11.0-7+deb13u1  source: libgcrypt20 1.11.0-7+deb13u1
+libgmp10 2:6.3.0+dfsg-3  source: gmp
+libgnutls30t64 3.8.9-3+deb13u4  source: gnutls28
+libgpg-error0 1.51-4  source: libgpg-error
+libgpgme11t64 1.24.2-3+deb13u1  source: gpgme1.0
+libgpgmepp6t64 1.24.2-3+deb13u1  source: gpgme1.0
+libgssapi-krb5-2 1.21.3-5+deb13u2  source: krb5
+libhogweed6t64 3.10.1-1  source: nettle
+libidn2-0 2.3.8-2  source: libidn2
+libip4tc2 1.8.11-2  source: iptables
+libip6tc2 1.8.11-2  source: iptables
+libjbig0 2.1-6.1+b2  source: jbigkit 2.1-6.1
+libjpeg62-turbo 1:2.1.5-4  source: libjpeg-turbo
+libjq1 1.7.1-6+deb13u4  source: jq
+libk5crypto3 1.21.3-5+deb13u2  source: krb5
+libkeyutils1 1.6.3-6  source: keyutils
+libkrb5-3 1.21.3-5+deb13u2  source: krb5
+libkrb5support0 1.21.3-5+deb13u2  source: krb5
+libksba8 1.6.7-2+b1  source: libksba 1.6.7-2
+liblastlog2-2 2.41.5-0+deb13u1  source: util-linux
+liblcms2-2 2.16-2+deb13u2  source: lcms2
+libldap2 2.6.10+dfsg-1  source: openldap
+liblerc4 4.0.0+ds-5  source: lerc
+liblz4-1 1.10.0-4  source: lz4
+liblzma5 5.8.1-1+deb13u2  source: xz-utils
+libmagic-mgc 1:5.46-5  source: file
+libmagic1t64 1:5.46-5  source: file
+libmd0 1.1.0-2+b1  source: libmd 1.1.0-2
+libmnl0 1.0.5-3  source: libmnl
+libmount1 2.41.5-0+deb13u1  source: util-linux
+libncursesw6 6.5+20250216-2  source: ncurses
+libnetfilter-conntrack3 1.1.0-1  source: libnetfilter-conntrack
+libnettle8t64 3.10.1-1  source: nettle
+libnfnetlink0 1.0.2-3  source: libnfnetlink
+libnftnl11 1.2.9-1  source: libnftnl
+libnghttp2-14 1.64.0-1.1+deb13u2  source: nghttp2
+libnghttp3-9 1.8.0-1  source: nghttp3
+libngtcp2-16 1.11.0-1+deb13u1  source: ngtcp2
+libngtcp2-crypto-gnutls8 1.11.0-1+deb13u1  source: ngtcp2
+libnl-3-200 3.7.0-2  source: libnl3
+libnl-route-3-200 3.7.0-2  source: libnl3
+libnpth0t64 1.8-3  source: npth
+libnspr4 2:4.36-1  source: nspr
+libnss3 2:3.110-1+deb13u5  source: nss
+libonig5 6.9.9-1+b1  source: libonig 6.9.9-1
+libopenjp2-7 2.5.3-2.1~deb13u2  source: openjpeg2
+libp11-kit0 0.25.5-3  source: p11-kit
+libpam-modules 1.7.0-5  source: pam
+libpam-modules-bin 1.7.0-5  source: pam
+libpam-runtime 1.7.0-5  source: pam
+libpam0g 1.7.0-5  source: pam
+libpcre2-8-0 10.46-1~deb13u3  source: pcre2
+libpixman-1-0 0.44.0-3  source: pixman
+libpng16-16t64 1.6.48-1+deb13u6  source: libpng1.6
+libpoppler147 25.03.0-5+deb13u4  source: poppler
+libproc2-0 2:4.0.4-9  source: procps
+libprotobuf32t64 3.21.12-11+deb13u1  source: protobuf
+libpsl5t64 0.21.2-1.1+b1  source: libpsl 0.21.2-1.1
+libreadline8t64 8.2-6  source: readline
+librtmp1 2.4+20151223.gitfa8646d.1-2+b5  source: rtmpdump 2.4+20151223.gitfa8646d.1-2
+libsasl2-2 2.1.28+dfsg1-9  source: cyrus-sasl2
+libsasl2-modules-db 2.1.28+dfsg1-9  source: cyrus-sasl2
+libseccomp2 2.6.0-2  source: libseccomp
+libselinux1 3.8.1-1  source: libselinux
+libsemanage-common 3.8.1-1  source: libsemanage
+libsemanage2 3.8.1-1  source: libsemanage
+libsepol2 3.8.1-1  source: libsepol
+libsharpyuv0 1.5.0-0.1  source: libwebp
+libsmartcols1 2.41.5-0+deb13u1  source: util-linux
+libsqlite3-0 3.46.1-7+deb13u2  source: sqlite3
+libssh2-1t64 1.11.1-1+deb13u2  source: libssh2
+libssl3t64 3.5.7-1~deb13u3  source: openssl
+libstdc++6 14.2.0-19  source: gcc-14
+libsystemd0 257.13-1~deb13u1  source: systemd
+libtasn1-6 4.20.0-2+deb13u1  source: libtasn1-6 4.20.0-2+deb13u1
+libtiff6 4.7.0-3+deb13u3  source: tiff
+libtinfo6 6.5+20250216-2  source: ncurses
+libudev1 257.13-1~deb13u1  source: systemd
+libunistring5 1.3-2  source: libunistring
+libuuid1 2.41.5-0+deb13u1  source: util-linux
+libwebp7 1.5.0-0.1  source: libwebp
+libx11-6 2:1.8.12-1  source: libx11
+libx11-data 2:1.8.12-1  source: libx11
+libxau6 1:1.0.11-1  source: libxau
+libxcb-render0 1.17.0-2+b1  source: libxcb 1.17.0-2
+libxcb-shm0 1.17.0-2+b1  source: libxcb 1.17.0-2
+libxcb1 1.17.0-2+b1  source: libxcb 1.17.0-2
+libxdmcp6 1:1.1.5-1  source: libxdmcp
+libxext6 2:1.3.4-1+b3  source: libxext 2:1.3.4-1
+libxrender1 1:0.9.12-1  source: libxrender
+libxtables12 1.8.11-2  source: iptables
+libxxhash0 0.8.3-2  source: xxhash
+libzstd1 1.5.7+dfsg-1  source: libzstd
+locales 2.41-12+deb13u6  source: glibc
+login 1:4.16.0-2+really2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+login.defs 1:4.17.4-2  source: shadow
+mawk 1.3.4.20250131-1  source: mawk 1.3.4.20250131-1
+mount 2.41.5-0+deb13u1  source: util-linux
+ncurses-base 6.5+20250216-2  source: ncurses
+ncurses-bin 6.5+20250216-2  source: ncurses
+netbase 6.5  source: netbase 6.5
+openssl 3.5.7-1~deb13u3  source: openssl 3.5.7-1~deb13u3
+openssl-provider-legacy 3.5.7-1~deb13u3  source: openssl
+passwd 1:4.17.4-2  source: shadow
+perl-base 5.40.1-6+deb13u1  source: perl
+pinentry-curses 1.3.1-2  source: pinentry
+poppler-utils 25.03.0-5+deb13u4  source: poppler
+procps 2:4.0.4-9  source: procps 2:4.0.4-9
+readline-common 8.2-6  source: readline
+sed 4.9-2+deb13u1  source: sed 4.9-2+deb13u1
+sqv 1.3.0-3+b2  source: rust-sequoia-sqv 1.3.0-3
+sysvinit-utils 3.14-4  source: sysvinit
+tar 1.35+dfsg-3.1  source: tar 1.35+dfsg-3.1
+tzdata 2026c-0+deb13u1  source: tzdata 2026c-0+deb13u1
+util-linux 2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+zlib1g 1:1.3.dfsg+really1.3.1-1+b1  source: zlib 1:1.3.dfsg+really1.3.1-1
+
+## code-tools, 80 packages
+apt 3.0.3  source: apt 3.0.3
+base-files 13.8+deb13u7  source: base-files 13.8+deb13u7
+base-passwd 3.6.7  source: base-passwd 3.6.7
+bash 5.2.37-2+b10  source: bash 5.2.37-2
+bsdutils 1:2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+ca-certificates 20250419+deb13u1  source: ca-certificates 20250419+deb13u1
+coreutils 9.7-3  source: coreutils 9.7-3
+dash 0.5.12-12  source: dash 0.5.12-12
+debconf 1.5.91  source: debconf 1.5.91
+debian-archive-keyring 2025.1  source: debian-archive-keyring 2025.1
+debianutils 5.23.2  source: debianutils 5.23.2
+diffutils 1:3.10-4  source: diffutils 1:3.10-4
+dpkg 1.22.22  source: dpkg 1.22.22
+findutils 4.10.0-3  source: findutils 4.10.0-3
+gcc-14-base 14.2.0-19  source: gcc-14
+grep 3.11-4+b1  source: grep 3.11-4
+gzip 1.13-1+deb13u1  source: gzip 1.13-1+deb13u1
+hostname 3.25  source: hostname 3.25
+init-system-helpers 1.69~deb13u1  source: init-system-helpers 1.69~deb13u1
+libacl1 2.3.2-2+b1  source: acl 2.3.2-2
+libapt-pkg7.0 3.0.3  source: apt
+libattr1 1:2.5.2-3  source: attr
+libaudit-common 1:4.0.2-2+deb13u1  source: audit
+libaudit1 1:4.0.2-2+deb13u1  source: audit
+libblkid1 2.41.5-0+deb13u1  source: util-linux
+libbsd0 0.12.2-2  source: libbsd
+libbz2-1.0 1.0.8-6  source: bzip2
+libc-bin 2.41-12+deb13u4  source: glibc
+libc6 2.41-12+deb13u4  source: glibc
+libcap-ng0 0.8.5-4+b1  source: libcap-ng 0.8.5-4
+libcap2 1:2.75-10+deb13u1+b3  source: libcap2 1:2.75-10+deb13u1
+libcrypt1 1:4.4.38-1  source: libxcrypt
+libdb5.3t64 5.3.28+dfsg2-9  source: db5.3
+libdebconfclient0 0.280  source: cdebconf
+libgcc-s1 14.2.0-19  source: gcc-14
+libgmp10 2:6.3.0+dfsg-3  source: gmp
+libhogweed6t64 3.10.1-1  source: nettle
+liblastlog2-2 2.41.5-0+deb13u1  source: util-linux
+liblz4-1 1.10.0-4  source: lz4
+liblzma5 5.8.1-1+deb13u2  source: xz-utils
+libmd0 1.1.0-2+b1  source: libmd 1.1.0-2
+libmount1 2.41.5-0+deb13u1  source: util-linux
+libnettle8t64 3.10.1-1  source: nettle
+libpam-modules 1.7.0-5  source: pam
+libpam-modules-bin 1.7.0-5  source: pam
+libpam-runtime 1.7.0-5  source: pam
+libpam0g 1.7.0-5  source: pam
+libpcre2-8-0 10.46-1~deb13u3  source: pcre2
+libseccomp2 2.6.0-2  source: libseccomp
+libselinux1 3.8.1-1  source: libselinux
+libsemanage-common 3.8.1-1  source: libsemanage
+libsemanage2 3.8.1-1  source: libsemanage
+libsepol2 3.8.1-1  source: libsepol
+libsmartcols1 2.41.5-0+deb13u1  source: util-linux
+libsqlite3-0 3.46.1-7+deb13u2  source: sqlite3
+libssl3t64 3.5.7-1~deb13u3  source: openssl
+libstdc++6 14.2.0-19  source: gcc-14
+libsystemd0 257.13-1~deb13u1  source: systemd
+libtinfo6 6.5+20250216-2  source: ncurses
+libudev1 257.13-1~deb13u1  source: systemd
+libuuid1 2.41.5-0+deb13u1  source: util-linux
+libxxhash0 0.8.3-2  source: xxhash
+libzstd1 1.5.7+dfsg-1  source: libzstd
+login 1:4.16.0-2+really2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+login.defs 1:4.17.4-2  source: shadow
+mawk 1.3.4.20250131-1  source: mawk 1.3.4.20250131-1
+mount 2.41.5-0+deb13u1  source: util-linux
+ncurses-base 6.5+20250216-2  source: ncurses
+ncurses-bin 6.5+20250216-2  source: ncurses
+openssl 3.5.7-1~deb13u3  source: openssl 3.5.7-1~deb13u3
+openssl-provider-legacy 3.5.7-1~deb13u3  source: openssl
+passwd 1:4.17.4-2  source: shadow
+perl-base 5.40.1-6+deb13u1  source: perl
+sed 4.9-2+deb13u1  source: sed 4.9-2+deb13u1
+sqv 1.3.0-3+b2  source: rust-sequoia-sqv 1.3.0-3
+sysvinit-utils 3.14-4  source: sysvinit
+tar 1.35+dfsg-3.1  source: tar 1.35+dfsg-3.1
+tzdata 2026c-0+deb13u1  source: tzdata 2026c-0+deb13u1
+util-linux 2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+zlib1g 1:1.3.dfsg+really1.3.1-1+b1  source: zlib 1:1.3.dfsg+really1.3.1-1
+
+## code-worker, 80 packages
+apt 3.0.3  source: apt 3.0.3
+base-files 13.8+deb13u7  source: base-files 13.8+deb13u7
+base-passwd 3.6.7  source: base-passwd 3.6.7
+bash 5.2.37-2+b10  source: bash 5.2.37-2
+bsdutils 1:2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+ca-certificates 20250419+deb13u1  source: ca-certificates 20250419+deb13u1
+coreutils 9.7-3  source: coreutils 9.7-3
+dash 0.5.12-12  source: dash 0.5.12-12
+debconf 1.5.91  source: debconf 1.5.91
+debian-archive-keyring 2025.1  source: debian-archive-keyring 2025.1
+debianutils 5.23.2  source: debianutils 5.23.2
+diffutils 1:3.10-4  source: diffutils 1:3.10-4
+dpkg 1.22.22  source: dpkg 1.22.22
+findutils 4.10.0-3  source: findutils 4.10.0-3
+gcc-14-base 14.2.0-19  source: gcc-14
+grep 3.11-4+b1  source: grep 3.11-4
+gzip 1.13-1+deb13u1  source: gzip 1.13-1+deb13u1
+hostname 3.25  source: hostname 3.25
+init-system-helpers 1.69~deb13u1  source: init-system-helpers 1.69~deb13u1
+libacl1 2.3.2-2+b1  source: acl 2.3.2-2
+libapt-pkg7.0 3.0.3  source: apt
+libattr1 1:2.5.2-3  source: attr
+libaudit-common 1:4.0.2-2+deb13u1  source: audit
+libaudit1 1:4.0.2-2+deb13u1  source: audit
+libblkid1 2.41.5-0+deb13u1  source: util-linux
+libbsd0 0.12.2-2  source: libbsd
+libbz2-1.0 1.0.8-6  source: bzip2
+libc-bin 2.41-12+deb13u4  source: glibc
+libc6 2.41-12+deb13u4  source: glibc
+libcap-ng0 0.8.5-4+b1  source: libcap-ng 0.8.5-4
+libcap2 1:2.75-10+deb13u1+b3  source: libcap2 1:2.75-10+deb13u1
+libcrypt1 1:4.4.38-1  source: libxcrypt
+libdb5.3t64 5.3.28+dfsg2-9  source: db5.3
+libdebconfclient0 0.280  source: cdebconf
+libgcc-s1 14.2.0-19  source: gcc-14
+libgmp10 2:6.3.0+dfsg-3  source: gmp
+libhogweed6t64 3.10.1-1  source: nettle
+liblastlog2-2 2.41.5-0+deb13u1  source: util-linux
+liblz4-1 1.10.0-4  source: lz4
+liblzma5 5.8.1-1+deb13u2  source: xz-utils
+libmd0 1.1.0-2+b1  source: libmd 1.1.0-2
+libmount1 2.41.5-0+deb13u1  source: util-linux
+libnettle8t64 3.10.1-1  source: nettle
+libpam-modules 1.7.0-5  source: pam
+libpam-modules-bin 1.7.0-5  source: pam
+libpam-runtime 1.7.0-5  source: pam
+libpam0g 1.7.0-5  source: pam
+libpcre2-8-0 10.46-1~deb13u3  source: pcre2
+libseccomp2 2.6.0-2  source: libseccomp
+libselinux1 3.8.1-1  source: libselinux
+libsemanage-common 3.8.1-1  source: libsemanage
+libsemanage2 3.8.1-1  source: libsemanage
+libsepol2 3.8.1-1  source: libsepol
+libsmartcols1 2.41.5-0+deb13u1  source: util-linux
+libsqlite3-0 3.46.1-7+deb13u2  source: sqlite3
+libssl3t64 3.5.7-1~deb13u3  source: openssl
+libstdc++6 14.2.0-19  source: gcc-14
+libsystemd0 257.13-1~deb13u1  source: systemd
+libtinfo6 6.5+20250216-2  source: ncurses
+libudev1 257.13-1~deb13u1  source: systemd
+libuuid1 2.41.5-0+deb13u1  source: util-linux
+libxxhash0 0.8.3-2  source: xxhash
+libzstd1 1.5.7+dfsg-1  source: libzstd
+login 1:4.16.0-2+really2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+login.defs 1:4.17.4-2  source: shadow
+mawk 1.3.4.20250131-1  source: mawk 1.3.4.20250131-1
+mount 2.41.5-0+deb13u1  source: util-linux
+ncurses-base 6.5+20250216-2  source: ncurses
+ncurses-bin 6.5+20250216-2  source: ncurses
+openssl 3.5.7-1~deb13u3  source: openssl 3.5.7-1~deb13u3
+openssl-provider-legacy 3.5.7-1~deb13u3  source: openssl
+passwd 1:4.17.4-2  source: shadow
+perl-base 5.40.1-6+deb13u1  source: perl
+sed 4.9-2+deb13u1  source: sed 4.9-2+deb13u1
+sqv 1.3.0-3+b2  source: rust-sequoia-sqv 1.3.0-3
+sysvinit-utils 3.14-4  source: sysvinit
+tar 1.35+dfsg-3.1  source: tar 1.35+dfsg-3.1
+tzdata 2026c-0+deb13u1  source: tzdata 2026c-0+deb13u1
+util-linux 2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+zlib1g 1:1.3.dfsg+really1.3.1-1+b1  source: zlib 1:1.3.dfsg+really1.3.1-1
+
+## queue, 23 packages
+alpine-baselayout-3.8.0-r0
+alpine-baselayout-data-3.8.0-r0
+alpine-keys-2.6-r0
+alpine-release-3.25.1-r0
+apk-tools-3.0.12-r0
+busybox-1.38.0-r13
+busybox-binsh-1.38.0-r13
+ca-certificates-bundle-20261020-r0
+libapk-3.0.12-r0
+libcap-ng-0.9.6-r0
+libcrypto3-3.5.10-r0
+libeconf-0.8.8-r0
+libgcc-15.2.0-r9
+libssl3-3.5.10-r0
+musl-1.2.6-r7
+musl-utils-1.2.6-r7
+openssl-3.5.10-r0
+scanelf-1.3.11-r0
+setpriv-2.42.4-r3
+ssl_client-1.38.0-r13
+tini-0.19.0-r3
+tzdata-2026f-r0
+zlib-1.4-r0
+
+## reader, 190 packages
+adduser 3.152  source: adduser 3.152
+apt 3.0.4  source: apt 3.0.4
+base-files 13.8+deb13u8  source: base-files 13.8+deb13u8
+base-passwd 3.6.7  source: base-passwd 3.6.7
+bash 5.2.37-2+b10  source: bash 5.2.37-2
+bsdutils 1:2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+ca-certificates 20250419+deb13u1  source: ca-certificates 20250419+deb13u1
+coreutils 9.7-3  source: coreutils 9.7-3
+dash 0.5.12-12  source: dash 0.5.12-12
+debconf 1.5.91  source: debconf 1.5.91
+debian-archive-keyring 2025.1  source: debian-archive-keyring 2025.1
+debianutils 5.23.2  source: debianutils 5.23.2
+diffutils 1:3.10-4  source: diffutils 1:3.10-4
+dpkg 1.22.22  source: dpkg 1.22.22
+findutils 4.10.0-3  source: findutils 4.10.0-3
+fontconfig 2.15.0-2.3  source: fontconfig 2.15.0-2.3
+fontconfig-config 2.15.0-2.3  source: fontconfig
+fonts-dejavu-core 2.37-8  source: fonts-dejavu
+fonts-dejavu-mono 2.37-8  source: fonts-dejavu
+gcc-14-base 14.2.0-19  source: gcc-14
+grep 3.11-4+b1  source: grep 3.11-4
+gzip 1.13-1+deb13u1  source: gzip 1.13-1+deb13u1
+hostname 3.25  source: hostname 3.25
+init-system-helpers 1.69~deb13u1  source: init-system-helpers 1.69~deb13u1
+libacl1 2.3.2-2+b1  source: acl 2.3.2-2
+libapt-pkg7.0 3.0.4  source: apt
+libarchive13t64 3.7.4-4+deb13u1  source: libarchive
+libatomic1 14.2.0-19  source: gcc-14
+libattr1 1:2.5.2-3  source: attr
+libaudit-common 1:4.0.2-2+deb13u1  source: audit
+libaudit1 1:4.0.2-2+deb13u1  source: audit
+libblkid1 2.41.5-0+deb13u1  source: util-linux
+libbrotli1 1.1.0-2+deb13u1  source: brotli
+libbsd0 0.12.2-2  source: libbsd
+libbz2-1.0 1.0.8-6  source: bzip2
+libc-bin 2.41-12+deb13u5  source: glibc
+libc6 2.41-12+deb13u5  source: glibc
+libcairo2 1.18.4-1+b1  source: cairo 1.18.4-1
+libcap-ng0 0.8.5-4+b1  source: libcap-ng 0.8.5-4
+libcap2 1:2.75-10+deb13u1+b3  source: libcap2 1:2.75-10+deb13u1
+libcom-err2 1.47.2-3+b12  source: e2fsprogs 1.47.2-3
+libcrypt1 1:4.4.38-1  source: libxcrypt
+libcurl4t64 8.14.1-2+deb13u7  source: curl
+libdatrie1 0.2.13-3+b1  source: libdatrie 0.2.13-3
+libdb5.3t64 5.3.28+dfsg2-9  source: db5.3
+libdebconfclient0 0.280  source: cdebconf
+libdeflate0 1.23-2  source: libdeflate
+libdrm-amdgpu1 2.4.124-2  source: libdrm
+libdrm-common 2.4.124-2  source: libdrm
+libdrm2 2.4.124-2  source: libdrm
+libedit2 3.1-20250104-1  source: libedit
+libelf1t64 0.192-4  source: elfutils
+libexpat1 2.9.0-1~deb13u1  source: expat
+libffi8 3.4.8-2  source: libffi
+libfontconfig1 2.15.0-2.3  source: fontconfig
+libfreetype6 2.13.3+dfsg-1+deb13u2  source: freetype
+libfribidi0 1.0.16-1  source: fribidi
+libgbm1 25.0.7-2+deb13u1  source: mesa
+libgcc-s1 14.2.0-19  source: gcc-14
+libgdbm6t64 1.24-2  source: gdbm
+libgif7 5.2.2-1+deb13u1  source: giflib
+libgl1 1.7.0-1+b2  source: libglvnd 1.7.0-1
+libgl1-mesa-dri 25.0.7-2+deb13u1  source: mesa
+libglib2.0-0t64 2.84.4-3~deb13u5  source: glib2.0
+libglvnd0 1.7.0-1+b2  source: libglvnd 1.7.0-1
+libglx-mesa0 25.0.7-2+deb13u1  source: mesa
+libglx0 1.7.0-1+b2  source: libglvnd 1.7.0-1
+libgmp10 2:6.3.0+dfsg-3  source: gmp
+libgnutls30t64 3.8.9-3+deb13u4  source: gnutls28
+libgomp1 14.2.0-19  source: gcc-14
+libgraphite2-3 1.3.14-2+deb13u1  source: graphite2
+libgssapi-krb5-2 1.21.3-5+deb13u2  source: krb5
+libharfbuzz0b 10.2.0-1+deb13u1  source: harfbuzz
+libhogweed6t64 3.10.1-1  source: nettle
+libicu76 76.1-4  source: icu
+libidn2-0 2.3.8-2  source: libidn2
+libjbig0 2.1-6.1+b2  source: jbigkit 2.1-6.1
+libjpeg62-turbo 1:2.1.5-4  source: libjpeg-turbo
+libk5crypto3 1.21.3-5+deb13u2  source: krb5
+libkeyutils1 1.6.3-6  source: keyutils
+libkrb5-3 1.21.3-5+deb13u2  source: krb5
+libkrb5support0 1.21.3-5+deb13u2  source: krb5
+liblastlog2-2 2.41.5-0+deb13u1  source: util-linux
+libldap2 2.6.10+dfsg-1  source: openldap
+libleptonica6 1.84.1-4  source: leptonlib
+liblerc4 4.0.0+ds-5  source: lerc
+libllvm19 1:19.1.7-3+b1  source: llvm-toolchain-19 1:19.1.7-3
+liblua5.4-0 5.4.7-1+b2  source: lua5.4 5.4.7-1
+liblz4-1 1.10.0-4  source: lz4
+liblzma5 5.8.1-1+deb13u2  source: xz-utils
+libmd0 1.1.0-2+b1  source: libmd 1.1.0-2
+libmount1 2.41.5-0+deb13u1  source: util-linux
+libncursesw6 6.5+20250216-2  source: ncurses
+libnettle8t64 3.10.1-1  source: nettle
+libnghttp2-14 1.64.0-1.1+deb13u2  source: nghttp2
+libnghttp3-9 1.8.0-1  source: nghttp3
+libnuma1 2.0.19-1  source: numactl
+libopenjp2-7 2.5.3-2.1~deb13u2  source: openjpeg2
+libp11-kit0 0.25.5-3  source: p11-kit
+libpam-modules 1.7.0-5  source: pam
+libpam-modules-bin 1.7.0-5  source: pam
+libpam-runtime 1.7.0-5  source: pam
+libpam0g 1.7.0-5  source: pam
+libpango-1.0-0 1.56.3-1  source: pango1.0
+libpangocairo-1.0-0 1.56.3-1  source: pango1.0
+libpangoft2-1.0-0 1.56.3-1  source: pango1.0
+libpcre2-8-0 10.46-1~deb13u3  source: pcre2
+libpixman-1-0 0.44.0-3  source: pixman
+libpng16-16t64 1.6.48-1+deb13u6  source: libpng1.6
+libpsl5t64 0.21.2-1.1+b1  source: libpsl 0.21.2-1.1
+libreadline8t64 8.2-6  source: readline
+librtmp1 2.4+20151223.gitfa8646d.1-2+b5  source: rtmpdump 2.4+20151223.gitfa8646d.1-2
+libsasl2-2 2.1.28+dfsg1-9  source: cyrus-sasl2
+libsasl2-modules-db 2.1.28+dfsg1-9  source: cyrus-sasl2
+libseccomp2 2.6.0-2  source: libseccomp
+libselinux1 3.8.1-1  source: libselinux
+libsemanage-common 3.8.1-1  source: libsemanage
+libsemanage2 3.8.1-1  source: libsemanage
+libsensors-config 1:3.6.2-2  source: lm-sensors
+libsensors5 1:3.6.2-2  source: lm-sensors
+libsepol2 3.8.1-1  source: libsepol
+libsharpyuv0 1.5.0-0.1  source: libwebp
+libsmartcols1 2.41.5-0+deb13u1  source: util-linux
+libsqlite3-0 3.46.1-7+deb13u2  source: sqlite3
+libssh2-1t64 1.11.1-1+deb13u2  source: libssh2
+libssl3t64 3.5.9-1~deb13u1  source: openssl
+libstdc++6 14.2.0-19  source: gcc-14
+libsystemd0 257.13-1~deb13u1  source: systemd
+libtasn1-6 4.20.0-2+deb13u1  source: libtasn1-6 4.20.0-2+deb13u1
+libtesseract5 5.5.0-1+b1  source: tesseract 5.5.0-1
+libthai-data 0.1.29-2  source: libthai
+libthai0 0.1.29-2+b1  source: libthai 0.1.29-2
+libtiff6 4.7.0-3+deb13u3  source: tiff
+libtinfo6 6.5+20250216-2  source: ncurses
+libudev1 257.13-1~deb13u1  source: systemd
+libunistring5 1.3-2  source: libunistring
+libuuid1 2.41.5-0+deb13u1  source: util-linux
+libvulkan1 1.4.309.0-1  source: vulkan-loader
+libwayland-server0 1.23.1-3  source: wayland
+libwebp7 1.5.0-0.1  source: libwebp
+libwebpmux3 1.5.0-0.1  source: libwebp
+libx11-6 2:1.8.12-1  source: libx11
+libx11-data 2:1.8.12-1  source: libx11
+libx11-xcb1 2:1.8.12-1  source: libx11
+libxau6 1:1.0.11-1  source: libxau
+libxcb-dri3-0 1.17.0-2+b1  source: libxcb 1.17.0-2
+libxcb-glx0 1.17.0-2+b1  source: libxcb 1.17.0-2
+libxcb-present0 1.17.0-2+b1  source: libxcb 1.17.0-2
+libxcb-randr0 1.17.0-2+b1  source: libxcb 1.17.0-2
+libxcb-render0 1.17.0-2+b1  source: libxcb 1.17.0-2
+libxcb-shm0 1.17.0-2+b1  source: libxcb 1.17.0-2
+libxcb-sync1 1.17.0-2+b1  source: libxcb 1.17.0-2
+libxcb-xfixes0 1.17.0-2+b1  source: libxcb 1.17.0-2
+libxcb1 1.17.0-2+b1  source: libxcb 1.17.0-2
+libxdmcp6 1:1.1.5-1  source: libxdmcp
+libxext6 2:1.3.4-1+b3  source: libxext 2:1.3.4-1
+libxml2 2.12.7+dfsg+really2.9.14-2.1+deb13u3  source: libxml2 2.12.7+dfsg+really2.9.14-2.1+deb13u3
+libxrender1 1:0.9.12-1  source: libxrender
+libxshmfence1 1.3.3-1  source: libxshmfence
+libxxf86vm1 1:1.1.4-1+b4  source: libxxf86vm 1:1.1.4-1
+libxxhash0 0.8.3-2  source: xxhash
+libyaml-0-2 0.2.5-2  source: libyaml
+libz3-4 4.13.3-1  source: z3
+libzstd1 1.5.7+dfsg-1  source: libzstd
+login 1:4.16.0-2+really2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+login.defs 1:4.17.4-2  source: shadow
+mawk 1.3.4.20250131-1  source: mawk 1.3.4.20250131-1
+mesa-libgallium 25.0.7-2+deb13u1  source: mesa
+mount 2.41.5-0+deb13u1  source: util-linux
+ncurses-base 6.5+20250216-2  source: ncurses
+ncurses-bin 6.5+20250216-2  source: ncurses
+netbase 6.5  source: netbase 6.5
+netcat-openbsd 1.229-1  source: netcat-openbsd 1.229-1
+openssl 3.5.9-1~deb13u1  source: openssl 3.5.9-1~deb13u1
+openssl-provider-legacy 3.5.9-1~deb13u1  source: openssl
+pandoc 3.1.11.1+ds-2  source: pandoc 3.1.11.1+ds-2
+pandoc-data 3.1.11.1-3  source: haskell-pandoc
+passwd 1:4.17.4-2  source: shadow
+perl-base 5.40.1-6+deb13u1  source: perl
+readline-common 8.2-6  source: readline
+sed 4.9-2+deb13u1  source: sed 4.9-2+deb13u1
+sqv 1.3.0-3+b2  source: rust-sequoia-sqv 1.3.0-3
+sysvinit-utils 3.14-4  source: sysvinit
+tar 1.35+dfsg-3.1  source: tar 1.35+dfsg-3.1
+tesseract-ocr 5.5.0-1+b1  source: tesseract 5.5.0-1
+tesseract-ocr-eng 1:4.1.0-2  source: tesseract-lang
+tesseract-ocr-osd 1:4.1.0-2  source: tesseract-lang
+tzdata 2026f-0+deb13u1  source: tzdata 2026f-0+deb13u1
+util-linux 2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+zlib1g 1:1.3.dfsg+really1.3.1-1+deb13u1  source: zlib
+
+## search, 131 packages
+adduser 3.152  source: adduser 3.152
+apt 3.0.4  source: apt 3.0.4
+base-files 13.8+deb13u8  source: base-files 13.8+deb13u8
+base-passwd 3.6.7  source: base-passwd 3.6.7
+bash 5.2.37-2+b10  source: bash 5.2.37-2
+bsdutils 1:2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+ca-certificates 20250419+deb13u1  source: ca-certificates 20250419+deb13u1
+coreutils 9.7-3  source: coreutils 9.7-3
+dash 0.5.12-12  source: dash 0.5.12-12
+debconf 1.5.91  source: debconf 1.5.91
+debian-archive-keyring 2025.1  source: debian-archive-keyring 2025.1
+debianutils 5.23.2  source: debianutils 5.23.2
+diffutils 1:3.10-4  source: diffutils 1:3.10-4
+dpkg 1.22.22  source: dpkg 1.22.22
+findutils 4.10.0-3  source: findutils 4.10.0-3
+gcc-14-base 14.2.0-19  source: gcc-14
+grep 3.11-4+b1  source: grep 3.11-4
+gzip 1.13-1+deb13u1  source: gzip 1.13-1+deb13u1
+hostname 3.25  source: hostname 3.25
+init-system-helpers 1.69~deb13u1  source: init-system-helpers 1.69~deb13u1
+libacl1 2.3.2-2+b1  source: acl 2.3.2-2
+libapt-pkg7.0 3.0.4  source: apt
+libatomic1 14.2.0-19  source: gcc-14
+libattr1 1:2.5.2-3  source: attr
+libaudit-common 1:4.0.2-2+deb13u1  source: audit
+libaudit1 1:4.0.2-2+deb13u1  source: audit
+libblkid1 2.41.5-0+deb13u1  source: util-linux
+libbsd0 0.12.2-2  source: libbsd
+libbz2-1.0 1.0.8-6  source: bzip2
+libc-bin 2.41-12+deb13u5  source: glibc
+libc6 2.41-12+deb13u5  source: glibc
+libcap-ng0 0.8.5-4+b1  source: libcap-ng 0.8.5-4
+libcap2 1:2.75-10+deb13u1+b3  source: libcap2 1:2.75-10+deb13u1
+libcrypt1 1:4.4.38-1  source: libxcrypt
+libdb5.3t64 5.3.28+dfsg2-9  source: db5.3
+libdebconfclient0 0.280  source: cdebconf
+libdrm-amdgpu1 2.4.124-2  source: libdrm
+libdrm-common 2.4.124-2  source: libdrm
+libdrm2 2.4.124-2  source: libdrm
+libedit2 3.1-20250104-1  source: libedit
+libelf1t64 0.192-4  source: elfutils
+libexpat1 2.9.0-1~deb13u1  source: expat
+libffi8 3.4.8-2  source: libffi
+libgbm1 25.0.7-2+deb13u1  source: mesa
+libgcc-s1 14.2.0-19  source: gcc-14
+libgdbm6t64 1.24-2  source: gdbm
+libgl1 1.7.0-1+b2  source: libglvnd 1.7.0-1
+libgl1-mesa-dri 25.0.7-2+deb13u1  source: mesa
+libglib2.0-0t64 2.84.4-3~deb13u5  source: glib2.0
+libglvnd0 1.7.0-1+b2  source: libglvnd 1.7.0-1
+libglx-mesa0 25.0.7-2+deb13u1  source: mesa
+libglx0 1.7.0-1+b2  source: libglvnd 1.7.0-1
+libgmp10 2:6.3.0+dfsg-3  source: gmp
+libhogweed6t64 3.10.1-1  source: nettle
+liblastlog2-2 2.41.5-0+deb13u1  source: util-linux
+libllvm19 1:19.1.7-3+b1  source: llvm-toolchain-19 1:19.1.7-3
+liblua5.4-0 5.4.7-1+b2  source: lua5.4 5.4.7-1
+liblz4-1 1.10.0-4  source: lz4
+liblzma5 5.8.1-1+deb13u2  source: xz-utils
+libmd0 1.1.0-2+b1  source: libmd 1.1.0-2
+libmount1 2.41.5-0+deb13u1  source: util-linux
+libncursesw6 6.5+20250216-2  source: ncurses
+libnettle8t64 3.10.1-1  source: nettle
+libnuma1 2.0.19-1  source: numactl
+libpam-modules 1.7.0-5  source: pam
+libpam-modules-bin 1.7.0-5  source: pam
+libpam-runtime 1.7.0-5  source: pam
+libpam0g 1.7.0-5  source: pam
+libpcre2-8-0 10.46-1~deb13u3  source: pcre2
+libreadline8t64 8.2-6  source: readline
+libseccomp2 2.6.0-2  source: libseccomp
+libselinux1 3.8.1-1  source: libselinux
+libsemanage-common 3.8.1-1  source: libsemanage
+libsemanage2 3.8.1-1  source: libsemanage
+libsensors-config 1:3.6.2-2  source: lm-sensors
+libsensors5 1:3.6.2-2  source: lm-sensors
+libsepol2 3.8.1-1  source: libsepol
+libsmartcols1 2.41.5-0+deb13u1  source: util-linux
+libsqlite3-0 3.46.1-7+deb13u2  source: sqlite3
+libssl3t64 3.5.9-1~deb13u1  source: openssl
+libstdc++6 14.2.0-19  source: gcc-14
+libsystemd0 257.13-1~deb13u1  source: systemd
+libtinfo6 6.5+20250216-2  source: ncurses
+libudev1 257.13-1~deb13u1  source: systemd
+libuuid1 2.41.5-0+deb13u1  source: util-linux
+libvulkan1 1.4.309.0-1  source: vulkan-loader
+libwayland-server0 1.23.1-3  source: wayland
+libx11-6 2:1.8.12-1  source: libx11
+libx11-data 2:1.8.12-1  source: libx11
+libx11-xcb1 2:1.8.12-1  source: libx11
+libxau6 1:1.0.11-1  source: libxau
+libxcb-dri3-0 1.17.0-2+b1  source: libxcb 1.17.0-2
+libxcb-glx0 1.17.0-2+b1  source: libxcb 1.17.0-2
+libxcb-present0 1.17.0-2+b1  source: libxcb 1.17.0-2
+libxcb-randr0 1.17.0-2+b1  source: libxcb 1.17.0-2
+libxcb-shm0 1.17.0-2+b1  source: libxcb 1.17.0-2
+libxcb-sync1 1.17.0-2+b1  source: libxcb 1.17.0-2
+libxcb-xfixes0 1.17.0-2+b1  source: libxcb 1.17.0-2
+libxcb1 1.17.0-2+b1  source: libxcb 1.17.0-2
+libxdmcp6 1:1.1.5-1  source: libxdmcp
+libxext6 2:1.3.4-1+b3  source: libxext 2:1.3.4-1
+libxml2 2.12.7+dfsg+really2.9.14-2.1+deb13u3  source: libxml2 2.12.7+dfsg+really2.9.14-2.1+deb13u3
+libxshmfence1 1.3.3-1  source: libxshmfence
+libxxf86vm1 1:1.1.4-1+b4  source: libxxf86vm 1:1.1.4-1
+libxxhash0 0.8.3-2  source: xxhash
+libyaml-0-2 0.2.5-2  source: libyaml
+libz3-4 4.13.3-1  source: z3
+libzstd1 1.5.7+dfsg-1  source: libzstd
+login 1:4.16.0-2+really2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+login.defs 1:4.17.4-2  source: shadow
+mawk 1.3.4.20250131-1  source: mawk 1.3.4.20250131-1
+mesa-libgallium 25.0.7-2+deb13u1  source: mesa
+mount 2.41.5-0+deb13u1  source: util-linux
+ncurses-base 6.5+20250216-2  source: ncurses
+ncurses-bin 6.5+20250216-2  source: ncurses
+netbase 6.5  source: netbase 6.5
+netcat-openbsd 1.229-1  source: netcat-openbsd 1.229-1
+openssl 3.5.9-1~deb13u1  source: openssl 3.5.9-1~deb13u1
+openssl-provider-legacy 3.5.9-1~deb13u1  source: openssl
+pandoc 3.1.11.1+ds-2  source: pandoc 3.1.11.1+ds-2
+pandoc-data 3.1.11.1-3  source: haskell-pandoc
+passwd 1:4.17.4-2  source: shadow
+perl-base 5.40.1-6+deb13u1  source: perl
+readline-common 8.2-6  source: readline
+sed 4.9-2+deb13u1  source: sed 4.9-2+deb13u1
+sqv 1.3.0-3+b2  source: rust-sequoia-sqv 1.3.0-3
+sysvinit-utils 3.14-4  source: sysvinit
+tar 1.35+dfsg-3.1  source: tar 1.35+dfsg-3.1
+tzdata 2026f-0+deb13u1  source: tzdata 2026f-0+deb13u1
+util-linux 2.41.5-0+deb13u1  source: util-linux 2.41.5-0+deb13u1
+zlib1g 1:1.3.dfsg+really1.3.1-1+deb13u1  source: zlib
+
+## store, 16 packages
+alpine-baselayout-3.8.0-r0
+alpine-baselayout-data-3.8.0-r0
+alpine-keys-2.6-r0
+alpine-release-3.25.0-r0
+apk-tools-3.0.11-r0
+busybox-1.38.0-r9
+busybox-binsh-1.38.0-r9
+ca-certificates-bundle-20261020-r0
+libapk-3.0.11-r0
+libcrypto3-3.5.10-r0
+libssl3-3.5.10-r0
+musl-1.2.6-r7
+musl-utils-1.2.6-r7
+scanelf-1.3.11-r0
+ssl_client-1.38.0-r9
+zlib-1.4-r0
+
+## vectors, 154 packages
+adduser 3.152  source: adduser 3.152
+apt 3.0.3  source: apt 3.0.3
+base-files 13.8  source: base-files 13.8
+base-passwd 3.6.7  source: base-passwd 3.6.7
+bash 5.2.37-2+b5  source: bash 5.2.37-2
+binutils 2.44-3  source: binutils 2.44-3
+binutils-common 2.44-3  source: binutils
+bsdutils 1:2.41-5  source: util-linux 2.41-5
+coreutils 9.7-3  source: coreutils 9.7-3
+cpp 4:14.2.0-1  source: gcc-defaults 1.220
+dash 0.5.12-12  source: dash 0.5.12-12
+debconf 1.5.91  source: debconf 1.5.91
+debian-archive-keyring 2025.1  source: debian-archive-keyring 2025.1
+debianutils 5.23.2  source: debianutils 5.23.2
+diffutils 1:3.10-4  source: diffutils 1:3.10-4
+dirmngr 2.4.7-21+b3  source: gnupg2 2.4.7-21
+dpkg 1.22.21  source: dpkg 1.22.21
+dpkg-dev 1.22.21  source: dpkg
+findutils 4.10.0-3  source: findutils 4.10.0-3
+gcc-14-base 14.2.0-19  source: gcc-14
+gnupg 2.4.7-21  source: gnupg2
+gnupg-l10n 2.4.7-21  source: gnupg2
+gpg 2.4.7-21+b3  source: gnupg2 2.4.7-21
+gpg-agent 2.4.7-21+b3  source: gnupg2 2.4.7-21
+gpgconf 2.4.7-21+b3  source: gnupg2 2.4.7-21
+gpgsm 2.4.7-21+b3  source: gnupg2 2.4.7-21
+grep 3.11-4+b1  source: grep 3.11-4
+gzip 1.13-1  source: gzip 1.13-1
+hostname 3.25  source: hostname 3.25
+init-system-helpers 1.68  source: init-system-helpers 1.68
+less 668-1  source: less 668-1
+libacl1 2.3.2-2+b1  source: acl 2.3.2-2
+libapt-pkg7.0 3.0.3  source: apt
+libassuan9 3.0.2-2  source: libassuan
+libattr1 1:2.5.2-3  source: attr
+libaudit-common 1:4.0.2-2  source: audit
+libaudit1 1:4.0.2-2+b2  source: audit 1:4.0.2-2
+libblkid1 2.41-5  source: util-linux
+libbsd0 0.12.2-2  source: libbsd
+libbz2-1.0 1.0.8-6  source: bzip2
+libc-bin 2.41-12  source: glibc
+libc-l10n 2.41-12  source: glibc
+libc6 2.41-12  source: glibc
+libcap-ng0 0.8.5-4+b1  source: libcap-ng 0.8.5-4
+libcap2 1:2.75-10+b1  source: libcap2 1:2.75-10
+libcom-err2 1.47.2-3+b3  source: e2fsprogs 1.47.2-3
+libcrypt-dev 1:4.4.38-1  source: libxcrypt
+libcrypt1 1:4.4.38-1  source: libxcrypt
+libdb5.3t64 5.3.28+dfsg2-9  source: db5.3
+libdebconfclient0 0.280  source: cdebconf
+libedit2 3.1-20250104-1  source: libedit
+libffi8 3.4.8-2  source: libffi
+libgcc-s1 14.2.0-19  source: gcc-14
+libgcrypt20 1.11.0-7  source: libgcrypt20 1.11.0-7
+libgdbm-compat4t64 1.24-2  source: gdbm
+libgdbm6t64 1.24-2  source: gdbm
+libgmp10 2:6.3.0+dfsg-3  source: gmp
+libgnutls30t64 3.8.9-3  source: gnutls28
+libgpg-error0 1.51-4  source: libgpg-error
+libgssapi-krb5-2 1.21.3-5  source: krb5
+libhogweed6t64 3.10.1-1  source: nettle
+libicu76 76.1-4  source: icu
+libidn2-0 2.3.8-2  source: libidn2
+libio-pty-perl 1:1.20-1+b3  source: libio-pty-perl 1:1.20-1
+libipc-run-perl 20231003.0-2  source: libipc-run-perl 20231003.0-2
+libjson-perl 4.10000-1  source: libjson-perl 4.10000-1
+libk5crypto3 1.21.3-5  source: krb5
+libkeyutils1 1.6.3-6  source: keyutils
+libkrb5-3 1.21.3-5  source: krb5
+libkrb5support0 1.21.3-5  source: krb5
+libksba8 1.6.7-2+b1  source: libksba 1.6.7-2
+liblastlog2-2 2.41-5  source: util-linux
+libldap2 2.6.10+dfsg-1  source: openldap
+libllvm19 1:19.1.7-3+b1  source: llvm-toolchain-19 1:19.1.7-3
+liblz4-1 1.10.0-4  source: lz4
+liblzma5 5.8.1-1  source: xz-utils
+libmd0 1.1.0-2+b1  source: libmd 1.1.0-2
+libmount1 2.41-5  source: util-linux
+libncursesw6 6.5+20250216-2  source: ncurses
+libnettle8t64 3.10.1-1  source: nettle
+libnpth0t64 1.8-3  source: npth
+libnss-wrapper 1.1.16-1  source: nss-wrapper
+libp11-kit0 0.25.5-3  source: p11-kit
+libpam-modules 1.7.0-5  source: pam
+libpam-modules-bin 1.7.0-5  source: pam
+libpam-runtime 1.7.0-5  source: pam
+libpam0g 1.7.0-5  source: pam
+libpcre2-8-0 10.45-1  source: pcre2
+libperl5.40 5.40.1-6  source: perl
+libpq5 17.6-1.pgdg13+1  source: postgresql-17
+libproc2-0 2:4.0.4-9  source: procps
+libpython3.13-minimal 3.13.5-2  source: python3.13
+libreadline8t64 8.2-6  source: readline
+libsasl2-2 2.1.28+dfsg1-9  source: cyrus-sasl2
+libsasl2-modules-db 2.1.28+dfsg1-9  source: cyrus-sasl2
+libseccomp2 2.6.0-2  source: libseccomp
+libselinux1 3.8.1-1  source: libselinux
+libsemanage-common 3.8.1-1  source: libsemanage
+libsemanage2 3.8.1-1  source: libsemanage
+libsepol2 3.8.1-1  source: libsepol
+libsmartcols1 2.41-5  source: util-linux
+libsqlite3-0 3.46.1-7  source: sqlite3
+libssl3t64 3.5.1-1  source: openssl
+libstdc++6 14.2.0-19  source: gcc-14
+libsystemd0 257.7-1  source: systemd
+libtasn1-6 4.20.0-2  source: libtasn1-6 4.20.0-2
+libtext-charwidth-perl 0.04-11+b4  source: libtext-charwidth-perl 0.04-11
+libtext-wrapi18n-perl 0.06-10  source: libtext-wrapi18n-perl 0.06-10
+libtinfo6 6.5+20250216-2  source: ncurses
+libudev1 257.7-1  source: systemd
+libunistring5 1.3-2  source: libunistring
+libuuid1 2.41-5  source: util-linux
+libxml2 2.12.7+dfsg+really2.9.14-2.1  source: libxml2 2.12.7+dfsg+really2.9.14-2.1
+libxslt1.1 1.1.35-1.2  source: libxslt
+libxxhash0 0.8.3-2  source: xxhash
+libz3-4 4.13.3-1  source: z3
+libzstd1 1.5.7+dfsg-1  source: libzstd
+locales 2.41-12  source: glibc
+login 1:4.16.0-2+really2.41-5  source: util-linux 2.41-5
+login.defs 1:4.17.4-2  source: shadow
+mawk 1.3.4.20250131-1  source: mawk 1.3.4.20250131-1
+media-types 13.0.0  source: media-types 13.0.0
+mount 2.41-5  source: util-linux
+ncurses-base 6.5+20250216-2  source: ncurses
+ncurses-bin 6.5+20250216-2  source: ncurses
+netbase 6.5  source: netbase 6.5
+openssl 3.5.1-1  source: openssl 3.5.1-1
+openssl-provider-legacy 3.5.1-1  source: openssl
+passwd 1:4.17.4-2  source: shadow
+perl 5.40.1-6  source: perl 5.40.1-6
+perl-base 5.40.1-6  source: perl
+perl-modules-5.40 5.40.1-6  source: perl
+pinentry-curses 1.3.1-2  source: pinentry
+postgresql-15 15.14-1.pgdg13+1  source: postgresql-15 15.14-1.pgdg13+1
+postgresql-client-15 15.14-1.pgdg13+1  source: postgresql-15
+postgresql-client-common 281.pgdg130+1  source: postgresql-common
+postgresql-common 281.pgdg130+1  source: postgresql-common 281.pgdg130+1
+postgresql-common-dev 281.pgdg130+1  source: postgresql-common
+procps 2:4.0.4-9  source: procps 2:4.0.4-9
+python3 3.13.5-1  source: python3-defaults
+python3.13-minimal 3.13.5-2  source: python3.13
+readline-common 8.2-6  source: readline
+sed 4.9-2+b1  source: sed 4.9-2
+sensible-utils 0.0.25  source: sensible-utils 0.0.25
+sqv 1.3.0-3  source: rust-sequoia-sqv
+ssl-cert 1.1.3  source: ssl-cert 1.1.3
+sysvinit-utils 3.14-4  source: sysvinit
+tar 1.35+dfsg-3.1  source: tar 1.35+dfsg-3.1
+tzdata 2025b-4  source: tzdata 2025b-4
+ucf 3.0052  source: ucf 3.0052
+util-linux 2.41-5  source: util-linux 2.41-5
+xz-utils 5.8.1-1  source: xz-utils 5.8.1-1
+zlib1g 1:1.3.dfsg+really1.3.1-1+b1  source: zlib 1:1.3.dfsg+really1.3.1-1
+zstd 1.5.7+dfsg-1  source: libzstd
