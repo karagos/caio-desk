@@ -1,55 +1,239 @@
-# CAIO Desk
+<p align="center"><img src="pictures/banner.png" alt="CAIO Desk. Your AI workspace, on your Mac." width="100%"></p>
 
-**Your AI workspace, on your Mac.** One app with the complete [LibreChat](https://www.librechat.ai), ready to use. No Terminal, no Docker, no server to look after.
+<p align="center">
+  <a href="https://github.com/karagos/caio-desk/releases/latest"><img src="https://img.shields.io/github/v/release/karagos/caio-desk?style=for-the-badge&label=version&color=A84C31&labelColor=1D1914" alt="Newest version"></a>
+  <img src="https://img.shields.io/badge/macOS-26%20or%20later-A84C31?style=for-the-badge&logo=apple&logoColor=white&labelColor=1D1914" alt="macOS 26 or later">
+  <img src="https://img.shields.io/badge/Apple%20chip-M1%20or%20later-A84C31?style=for-the-badge&logo=apple&logoColor=white&labelColor=1D1914" alt="Apple chip, M1 or later">
+  <img src="https://img.shields.io/badge/Approved%20by-Apple-3B7350?style=for-the-badge&logo=apple&logoColor=white&labelColor=1D1914" alt="Signed and approved by Apple">
+  <img src="https://img.shields.io/badge/Local%20AI-works%20offline-3B7350?style=for-the-badge&labelColor=1D1914" alt="Works offline with local AI models">
+  <a href="https://github.com/danny-avila/LibreChat/tree/v0.8.9"><img src="https://img.shields.io/badge/Built%20on-LibreChat%200.8.9-3B7350?style=for-the-badge&labelColor=1D1914" alt="Built on LibreChat 0.8.9"></a>
+</p>
 
-[**Download the installer**](https://github.com/karagos/caio-desk/releases/latest/download/CAIO-Desk-Installer.dmg)
+<h3 align="center">The complete LibreChat as one Mac app. Install it, open it, work.</h3>
 
-![The start window of CAIO Desk](pictures/start.png)
+<p align="center">
+  <a href="https://github.com/karagos/caio-desk/releases/latest/download/CAIO-Desk-Installer.dmg"><img src="pictures/download.png" alt="Download for Mac" width="300"></a><br>
+  <sub>Free download · 115 MB installer · Signed and approved by Apple</sub>
+</p>
 
-## What you need
-
-- A Mac with an Apple chip (M1 or later) and macOS 26 or later
-- 20 GB of free space
-- An AI to talk to: a local model on this Mac or in your network, or your own key for an online AI service
-
-## Install it
-
-1. Open the downloaded file and double-click **Install CAIO Desk**.
-2. Press **Install**. It downloads about 3.7 GB and puts CAIO Desk into Applications. You can stop and go on later.
-3. Press **Open CAIO Desk**. The first start takes a few minutes, because it sets up its parts once.
-
-The installer and the app are signed and approved by Apple. macOS shows the developer as *Stefanos Karagkos*, the name on CAIO Group's Apple account.
-
-## What you can do with it
-
-- Chat with local models, or with online services such as OpenAI, Anthropic, Google and Mistral
-- Ask questions about your own documents, also scanned ones, in English and Greek
-- Give it an Excel file and get a new one back, with calculations and charts
-- See web pages, diagrams and small apps that the AI makes, right next to the chat
-- Search the web, build agents, and use everything else LibreChat offers
-
-## Where your work goes
-
-| | |
-|---|---|
-| Chats, files and settings | Stay on your Mac |
-| Reading and indexing documents | Happens on your Mac |
-| Messages and attached files, with a local model | Stay on your Mac or in your network |
-| Messages and attached files, with an online AI service | Are sent to that service |
-| Web search | Uses the internet, only when you switch it on |
-| Previews | Some load public building blocks from the internet |
-| Looking for updates | Once a day, on this page. Nothing about you is sent |
-
-Every day the app makes an encrypted backup when something changed. You find your recovery code in **Backups**. Keep it in a safe place: a new Mac needs it to open a backup.
-
-## Updates
-
-CAIO Desk finds new versions by itself and asks before it installs one. If a new version does not start properly, you get the earlier one back, with your chats.
-
-## Licences
-
-CAIO Desk is an independent app by CAIO Group. It is not made, endorsed or supported by the LibreChat project. It carries many free programs, each under its own licence. The [list with links to every source](licences/LICENCES.txt), the [full texts](licences/texts) and the [Linux packages](licences/Linux-packages.txt) are here and also inside the app, under Help, Licences of All Parts.
+<p align="center">
+  <a href="#why-caio-desk">Why</a> ·
+  <a href="#lower-costs">Lower costs</a> ·
+  <a href="#see-it">See it</a> ·
+  <a href="#everything-it-can-do">All features</a> ·
+  <a href="#install-it">Install</a> ·
+  <a href="#where-your-work-goes">Privacy</a> ·
+  <a href="#technology">Technology</a> ·
+  <a href="#questions">Questions</a>
+</p>
 
 ---
 
-Stefanos Karagos · CAIO Group · [wearecaio.com](https://wearecaio.com)
+## Why CAIO Desk
+
+[LibreChat](https://www.librechat.ai) is one of the best open AI workspaces there is: many AI services in one place, your own documents, agents, code, web search. But it is made for servers. To run all of it yourself you normally need Docker, a Terminal, configuration files, and time to keep a dozen services working together.
+
+**CAIO Desk takes that work away.** Everything is inside one app, already connected and tested. It is made for people who want to use AI, not run a server: executives, consultants, lawyers, accountants, teachers, small companies.
+
+| | LibreChat, set up by hand | CAIO Desk |
+|---|---|---|
+| **Install** | Docker, Git and a Terminal | Open the installer, press *Install* |
+| **Settings** | Text files you write yourself | Simple pages with buttons |
+| **Questions about your documents** | A separate service, a database and an indexing model | Included, works on your Mac |
+| **Running code, Excel in and out** | A separate service to install and secure | Included, in a closed space on your Mac |
+| **Scanned pages** | Needs an outside service or your own | Included, in English and Greek |
+| **Backups** | You plan and write them | Every day by itself, encrypted |
+| **Updates** | By hand, and you repair what breaks | One button. It goes back by itself if something fails |
+
+Nothing is taken out of LibreChat. You get the full program, unchanged.
+
+## Lower costs
+
+- **Local AI models cost nothing per message.** Run them on your own Mac with [LM Studio](https://lmstudio.ai) or [Ollama](https://ollama.com), or on a stronger Mac in your office. No subscription, no price per word.
+- **One strong Mac can serve the others.** A Mac Studio in the office can run the model, and every CAIO Desk in the same network can use it.
+- **Pay only for what you use online.** With your own key you pay the AI service directly for each use, instead of a monthly seat for every person, used or not. CAIO Desk adds nothing on top.
+- **Use the right AI for the job.** Everyday work on the free local model, difficult questions on a paid one. You switch in the same window.
+- **A plan B.** When an online service is down, or you have no internet, your local model keeps working.
+
+## See it
+
+**Ask your own documents.** It answers from your files and shows where it found each point.
+
+<p align="center"><img src="pictures/documents.png" alt="A question answered from four company documents" width="92%"></p>
+
+**Give it a spreadsheet.** It calculates, draws the chart and gives you a new Excel file.
+
+<p align="center"><img src="pictures/excel.png" alt="Totals and a chart from an Excel file" width="92%"></p>
+
+**Let it build small tools.** Pages, calculators and diagrams appear next to the chat, ready to try.
+
+<p align="center"><img src="pictures/tool.png" alt="A small calculator that the AI made, next to the chat" width="92%"></p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="pictures/models.png" alt="The page for local AI models"><br><sub><b>Local models:</b> found by themselves, switched on with one click</sub></td>
+    <td width="50%"><img src="pictures/agents.png" alt="Building an agent"><br><sub><b>Agents:</b> your own assistants, no programming</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="pictures/backups.png" alt="The page for backups"><br><sub><b>Backups:</b> encrypted, every day, by themselves</sub></td>
+    <td width="50%"><img src="pictures/dark.png" alt="CAIO Desk in dark colours"><br><sub><b>Light or dark:</b> the whole app follows</sub></td>
+  </tr>
+</table>
+
+<sub>The pictures show the real app with a local model. The company, its documents and its numbers are invented.</sub>
+
+## Everything it can do
+
+### What CAIO Desk adds
+
+- One installer, no Docker, no Terminal, no server
+- Finds LM Studio, Ollama and Inference Radar by itself, and any other address that speaks the OpenAI format
+- Pages for status, keys, models, backups and updates, in plain words
+- Document search on your Mac, with an indexing model that understands English, Greek and many other languages
+- Reads scanned PDFs and photos of printed text, in English and Greek
+- A closed Linux space for running code, away from your files and from the internet
+- Encrypted daily backups, a recovery code for a new Mac, and restore with one button
+- Safe updates that keep your chats, and a button to go back
+- Everything locked to your Mac: no other computer and no other account on it can read your chats
+
+### Chat
+
+- OpenAI, Anthropic, Google, Mistral, xAI, DeepSeek, Groq and OpenRouter with your own key, and local models without any key
+- Change the AI in the middle of a conversation, or ask two at the same time
+- Edit, repeat and continue answers. Branch a conversation and try another way
+- See the thinking of models that show it
+- Pictures as questions, for models that can see
+- Presets, saved prompts and a prompt library
+- Projects, bookmarks, and search in all your past chats
+- Memory: it can remember what you tell it, and you can change or delete that
+- Temporary chats that are not kept
+- Import your conversations from ChatGPT. Export as picture, Markdown, text or data
+
+### Documents and data
+
+- PDF, Word, Excel, PowerPoint, text and images
+- Questions across many documents, with the source of each answer
+- Excel files in, new Excel files out, with formulas, totals and charts
+- Word, PowerPoint and PDF files made by the AI
+- Runs Python, JavaScript, TypeScript, Go, C, C++, Java, PHP, Rust and Fortran
+
+### Agents and tools
+
+- Build your own assistants without programming, with their own instructions, files and tools
+- An agent marketplace, and agents that hand work to other agents
+- Skills: reusable instructions for work you do again and again
+- MCP, the open standard for connecting outside services and tools
+- Scheduled tasks, while the app is open or in the menu bar
+- Web search with sources, switched on only when you want it
+
+### Create
+
+- Web pages, React apps and diagrams next to the chat, with full screen and export
+- Images with OpenAI, Stable Diffusion, Flux or an MCP service
+- Dictate and listen, with an OpenAI or Groq key
+
+### For the whole team
+
+- Light, dark, system and high-contrast looks, and more than 30 languages for the chat
+- Admin panel for settings, roles and permissions
+- Keyboard use and screen readers
+
+<details>
+<summary><b>What needs something extra from you</b></summary>
+
+| Feature | What it needs |
+|---|---|
+| Online AI services | Your own key from the service |
+| Local AI models | LM Studio, Ollama or another program that runs them. A Mac with 16 GB of memory can run small models, larger ones need more |
+| Microphone and reading aloud | An OpenAI or Groq key. Reading aloud needs OpenAI |
+| Making images | A key for the image service, or your own image program |
+| Connected services through MCP | An account with that service |
+| Previews of web pages and React apps | Internet, for ready-made building blocks |
+
+</details>
+
+## Install it
+
+1. [**Download the installer**](https://github.com/karagos/caio-desk/releases/latest/download/CAIO-Desk-Installer.dmg) and open it.
+2. Double-click **Install CAIO Desk** and press **Install**. It downloads about 3.7 GB and puts the app into Applications. You can stop and go on later.
+3. Press **Open CAIO Desk**. The first start takes a few minutes, because it sets up its parts once.
+4. Switch on a local model, or paste a key. Start your first chat.
+
+**You need:** a Mac with an Apple chip (M1 or later), macOS 26 or later, and 20 GB of free space. The app itself uses about 3 GB of memory when everything runs. A local AI model needs its own memory on top.
+
+macOS shows the developer as *Stefanos Karagkos*, the name on CAIO Group's Apple account.
+
+## Where your work goes
+
+| | With a local model | With an online AI service |
+|---|---|---|
+| Chats and settings | Stay on your Mac | Stay on your Mac |
+| Your messages and attached files | Stay on your Mac or in your network | Are sent to that service |
+| Reading and indexing documents | On your Mac | On your Mac |
+| Running code | On your Mac | On your Mac |
+
+- **Web search** uses the internet, only when you switch it on. Your search words go to a search service.
+- **Previews** of pages load ready-made building blocks from the internet.
+- **Updates:** once a day the app looks at this page. Nothing about you is sent.
+- **No tracking.** CAIO Group receives nothing from the app.
+- Your keys are encrypted, and the secret that opens them is in the Mac's Keychain.
+
+Keep your **recovery code** (in *Backups*) in a safe place. A new Mac needs it to open a backup.
+
+## Technology
+
+<p>
+  <img src="https://img.shields.io/badge/Electron-45-2B2E3A?style=flat-square&logo=electron&logoColor=9FEAF9" alt="Electron">
+  <img src="https://img.shields.io/badge/Node.js-24-2B2E3A?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js">
+  <img src="https://img.shields.io/badge/React-LibreChat-2B2E3A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/MongoDB-8.0-2B2E3A?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB">
+  <img src="https://img.shields.io/badge/PostgreSQL-pgvector-2B2E3A?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL with pgvector">
+  <img src="https://img.shields.io/badge/Meilisearch-1.35-2B2E3A?style=flat-square&logo=meilisearch&logoColor=FF5CAA" alt="Meilisearch">
+  <img src="https://img.shields.io/badge/llama.cpp-Metal-2B2E3A?style=flat-square" alt="llama.cpp">
+  <img src="https://img.shields.io/badge/Docker-inside-2B2E3A?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker, hidden inside">
+  <img src="https://img.shields.io/badge/Debian-13-2B2E3A?style=flat-square&logo=debian&logoColor=D70A53" alt="Debian">
+  <img src="https://img.shields.io/badge/Python-code%20space-2B2E3A?style=flat-square&logo=python&logoColor=FFD43B" alt="Python">
+  <img src="https://img.shields.io/badge/MCP-ready-2B2E3A?style=flat-square" alt="Model Context Protocol">
+</p>
+
+| Part | What it does here |
+|---|---|
+| [LibreChat 0.8.9](https://github.com/danny-avila/LibreChat) | The workspace itself, complete and unchanged |
+| [Electron](https://www.electronjs.org) | The Mac app around it |
+| [MongoDB](https://www.mongodb.com) | Keeps chats and settings, with a password only your Mac knows |
+| [Meilisearch](https://www.meilisearch.com) | Finds words in past chats |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) with [bge-m3](https://huggingface.co/BAAI/bge-m3) | Makes documents searchable, on your Mac's own chip |
+| [PostgreSQL](https://www.postgresql.org) with [pgvector](https://github.com/pgvector/pgvector) | Keeps the document index |
+| [Tesseract](https://github.com/tesseract-ocr/tesseract) | Reads scanned pages |
+| [LibreChat Code Interpreter](https://github.com/LibreChat-AI/code-interpreter) | Runs code in a closed space |
+| Apple's Virtualization, through [vfkit](https://github.com/crc-org/vfkit) | Holds the hidden Linux space where those services run |
+
+How it is protected: every part listens only on your own Mac, code runs in a sandbox inside a separate Linux space without internet, backups are encrypted with AES-256, updates are signed and checked file by file, and the app is notarized by Apple.
+
+## Questions
+
+<details><summary><b>Do I need to know anything technical?</b></summary><br>No. If you can install an app and copy a key, you can use it.</details>
+
+<details><summary><b>What does it cost?</b></summary><br>The download is free. Local models cost nothing per message. If you use an online AI service, you pay that service directly for your use.</details>
+
+<details><summary><b>Does it work without internet?</b></summary><br>Yes, with a local model. Chats, documents, scans, Excel and code all work offline. Web search and online AI services need the internet, and so do some previews.</details>
+
+<details><summary><b>Which local model should I take?</b></summary><br>For answering from documents and working with Excel, choose a model that can use tools. In LM Studio, <i>gpt-oss-20b</i> is a good start for a Mac with 32 GB of memory. With 16 GB, take a smaller one.</details>
+
+<details><summary><b>Why is it so large?</b></summary><br>The app takes 3.9 GB, and with its working files about 16 GB on your Mac. LibreChat itself is only a small part of that. The rest is what normally needs a server: databases, document search, a scan reader and a complete Linux for running code.</details>
+
+<details><summary><b>Is there a version for Windows or for Intel Macs?</b></summary><br>No. It uses parts of macOS 26 and the Apple chip.</details>
+
+<details><summary><b>What happens to my chats when I update?</b></summary><br>They stay. A backup is made first, and if the new version does not start properly, the earlier one comes back by itself.</details>
+
+<details><summary><b>How do I remove it?</b></summary><br>Quit the app and move it to the Trash. Your chats are in your Library folder, under Application Support, CAIO Desk. Delete that folder too if you want nothing left.</details>
+
+## Thanks and licences
+
+CAIO Desk stands on the work of others, above all [LibreChat](https://github.com/danny-avila/LibreChat) by Danny Avila and its community. If you like the workspace, give them a star.
+
+CAIO Desk is an independent app by CAIO Group. It is not made, endorsed or supported by the LibreChat project or by any company named here. All names belong to their owners. Every program inside keeps its own licence: [list with links to the sources](licences/LICENCES.txt) · [full texts](licences/texts) · [Linux packages](licences/Linux-packages.txt). You find the same inside the app, under Help.
+
+---
+
+<p align="center"><b>Stefanos Karagos · CAIO Group</b><br>AI training and advisory for companies<br><a href="https://wearecaio.com">wearecaio.com</a></p>
