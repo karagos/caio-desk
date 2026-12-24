@@ -4,7 +4,7 @@
   <a href="https://github.com/karagos/caio-desk/releases/latest"><img src="https://img.shields.io/github/v/release/karagos/caio-desk?style=for-the-badge&label=version&color=A84C31&labelColor=1D1914" alt="Newest version"></a>
   <img src="https://img.shields.io/badge/macOS-26%20or%20later-A84C31?style=for-the-badge&logo=apple&logoColor=white&labelColor=1D1914" alt="macOS 26 or later">
   <img src="https://img.shields.io/badge/Apple%20chip-M1%20or%20later-A84C31?style=for-the-badge&logo=apple&logoColor=white&labelColor=1D1914" alt="Apple chip, M1 or later">
-  <img src="https://img.shields.io/badge/Approved%20by-Apple-3B7350?style=for-the-badge&logo=apple&logoColor=white&labelColor=1D1914" alt="Signed and approved by Apple">
+  <img src="https://img.shields.io/badge/Installer%20approved%20by-Apple-3B7350?style=for-the-badge&logo=apple&logoColor=white&labelColor=1D1914" alt="Installer approved by Apple">
   <img src="https://img.shields.io/badge/Local%20AI-works%20offline-3B7350?style=for-the-badge&labelColor=1D1914" alt="Works offline with local AI models">
   <a href="https://github.com/danny-avila/LibreChat/tree/v0.8.9"><img src="https://img.shields.io/badge/Built%20on-LibreChat%200.8.9-3B7350?style=for-the-badge&labelColor=1D1914" alt="Built on LibreChat 0.8.9"></a>
 </p>
@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://github.com/karagos/caio-desk/releases/latest/download/CAIO-Desk-Installer.dmg"><img src="pictures/download.png" alt="Download for Mac" width="300"></a><br>
-  <sub>Free download · 115 MB installer · Signed and approved by Apple</sub>
+  <sub>Free download · 115 MB installer, signed and approved by Apple</sub>
 </p>
 
 <p align="center">
@@ -109,6 +109,7 @@ Both are switched off until you turn them on. OpenAI and Anthropic make the rule
 - One installer, no Docker, no Terminal, no server
 - Finds LM Studio, Ollama and Inference Radar by itself, and any other address that speaks the OpenAI format
 - Your ChatGPT or Claude plan in the same chat, with a fallback order you choose
+- A thinking button for local models too, with only the levels each model has
 - Pages for status, keys, plans, models, backups and updates, in plain words
 - Document search on your Mac, with an indexing model that understands English, Greek and many other languages
 - Reads scanned PDFs and photos of printed text, in English and Greek
@@ -231,7 +232,7 @@ Keep your **recovery code** (in *Backups*) in a safe place. A new Mac needs it t
 | [LibreChat Code Interpreter](https://github.com/LibreChat-AI/code-interpreter) | Runs code in a closed space |
 | Apple's Virtualization, through [vfkit](https://github.com/crc-org/vfkit) | Holds the hidden Linux space where those services run |
 
-How it is protected: every part listens only on your own Mac, code runs in a sandbox inside a separate Linux space without internet, backups are encrypted with AES-256, updates are signed and checked file by file, and the app is notarized by Apple.
+How it is protected: every part listens only on your own Mac, code runs in a sandbox inside a separate Linux space without internet, backups are encrypted with AES-256, updates are signed and checked file by file, every version is signed with CAIO Group's Apple certificate, and the installer is notarized by Apple.
 
 ## Questions
 
