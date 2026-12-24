@@ -13,7 +13,7 @@ LibreChat RAG API                MIT                   https://github.com/danny-
 LibreChat Admin Panel            AGPL-3.0              https://github.com/LibreChat-AI/admin-panel/tree/bdc920e42e0ed0eca551b6525813e6a8c0b0ed71
    the program is unchanged; CAIO Desk only shows it in other colours
 LibreChat preview service        GPL-3.0, Apache-2.0   https://github.com/LibreChat-AI/codesandbox-client/tree/b2bcf538dcee42ed2f5d279112e1bd634b7a6e1c
-static-browser-server 1.0.3      Apache-2.0            https://github.com/codesandbox/static-browser-server
+static-browser-server 1.0.5      Apache-2.0            https://github.com/codesandbox/static-browser-server
 MongoDB Community Server 8.0.20  SSPL-1.0              https://github.com/mongodb/mongo/tree/r8.0.20
 Meilisearch 1.35.1               MIT                   https://github.com/meilisearch/meilisearch/tree/v1.35.1
 Valkey 8                         BSD-3-Clause          https://github.com/valkey-io/valkey

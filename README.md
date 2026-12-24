@@ -171,7 +171,7 @@ Both are switched off until you turn them on. OpenAI and Anthropic make the rule
 | Microphone and reading aloud | An OpenAI or Groq key. Reading aloud needs OpenAI |
 | Making images | A key for the image service, or your own image program |
 | Connected services through MCP | An account with that service |
-| Previews of web pages and React apps | Internet, for ready-made building blocks |
+| Previews of web pages, text documents, Word and PowerPoint files | Internet, for ready-made building blocks. Without it, Word and PowerPoint files show in a simple view |
 
 </details>
 
@@ -196,7 +196,7 @@ macOS shows the developer as *Stefanos Karagkos*, the name on CAIO Group's Apple
 | Running code | On your Mac | On your Mac |
 
 - **Web search** uses the internet, only when you switch it on. Your search words go to a search service.
-- **Previews** of pages load ready-made building blocks from the internet.
+- **Previews** of pages and documents load ready-made building blocks from the internet, and a page the AI builds can contact other websites. It cannot use your login to CAIO Desk.
 - **Updates:** once a day the app looks at this page. Nothing about you is sent.
 - **No tracking.** CAIO Group receives nothing from the app.
 - Your keys are encrypted, and the secret that opens them is in the Mac's Keychain.
