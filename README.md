@@ -46,7 +46,7 @@
 | **Backups** | You plan and write them | Every day by itself, encrypted |
 | **Updates** | By hand, and you repair what breaks | One button. It goes back by itself if something fails |
 
-Nothing is taken out of LibreChat. You get the full program, unchanged.
+You get the full LibreChat, and its program is not changed. CAIO Desk hides one button, *Delete account*: here it would delete every chat and lock you out of your own app.
 
 ## Lower costs
 
@@ -127,7 +127,7 @@ Both are switched off until you turn them on. OpenAI and Anthropic make the rule
 - Pictures as questions, for models that can see
 - Presets, saved prompts and a prompt library
 - Projects, bookmarks, and search in all your past chats
-- Memory: it can remember what you tell it, and you can change or delete that
+- Memories: write down what every AI should know about you, or let an agent keep them for you. You can change, delete or switch them off at any time
 - Temporary chats that are not kept
 - Import your conversations from ChatGPT. Export as picture, Markdown, text or data
 
@@ -137,7 +137,7 @@ Both are switched off until you turn them on. OpenAI and Anthropic make the rule
 - Questions across many documents, with the source of each answer
 - Excel files in, new Excel files out, with formulas, totals and charts
 - Word, PowerPoint and PDF files made by the AI
-- Runs Python, JavaScript, TypeScript, Go, C, C++, Java, PHP, Rust and Fortran
+- Runs Python, JavaScript, TypeScript and shell scripts
 
 ### Agents and tools
 
@@ -145,7 +145,7 @@ Both are switched off until you turn them on. OpenAI and Anthropic make the rule
 - An agent marketplace, and agents that hand work to other agents
 - Skills: reusable instructions for work you do again and again
 - MCP, the open standard for connecting outside services and tools
-- Scheduled tasks, while the app is open or in the menu bar
+- Scheduled tasks: an agent does its work at the time you choose, while the Mac is awake and the app is open or in the menu bar
 - Web search with sources, switched on only when you want it
 
 ### Create
@@ -183,7 +183,7 @@ Both are switched off until you turn them on. OpenAI and Anthropic make the rule
 3. Press **Open CAIO Desk**. The first start takes a few minutes, because it sets up its parts once.
 4. Switch on a local model or a plan you already have, or paste a key. Start your first chat.
 
-**You need:** a Mac with an Apple chip (M1 or later), macOS 26 or later, and 20 GB of free space. The app itself uses about 3 GB of memory when everything runs. A local AI model needs its own memory on top.
+**You need:** a Mac with an Apple chip (M1 or later), macOS 26 or later, and 20 GB of free space. The app itself uses 5 to 6 GB of memory when everything runs, so 16 GB or more is a good start. It is not tested yet on a Mac with 8 GB. A local AI model needs its own memory on top.
 
 macOS shows the developer as *Stefanos Karagkos*, the name on CAIO Group's Apple account.
 
@@ -198,6 +198,8 @@ macOS shows the developer as *Stefanos Karagkos*, the name on CAIO Group's Apple
 
 - **Web search** uses the internet, only when you switch it on. Your search words go to a search service.
 - **Previews** of pages and documents load ready-made building blocks from the internet, and a page the AI builds can contact other websites. It cannot use your login to CAIO Desk.
+- **Pictures from other websites** in an answer wait for your click, because the address of a picture can carry a piece of your chat. You see first which site it comes from.
+- **Memories** go along with your messages to the AI you use. With an online AI they are sent to that service.
 - **Updates:** once a day the app looks at this page. Nothing about you is sent.
 - **No tracking.** CAIO Group receives nothing from the app.
 - Your keys are encrypted, and the secret that opens them is in the Mac's Keychain.
