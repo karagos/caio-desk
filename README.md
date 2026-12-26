@@ -20,6 +20,7 @@
   <a href="#why-caio-desk">Why</a> ·
   <a href="#lower-costs">Lower costs</a> ·
   <a href="#use-the-plan-you-already-pay-for">Your plans</a> ·
+  <a href="#improve-from-a-rough-request-to-a-good-one">Improve</a> ·
   <a href="#see-it">See it</a> ·
   <a href="#everything-it-can-do">All features</a> ·
   <a href="#install-it">Install</a> ·
@@ -70,6 +71,17 @@ New in 0.8.0. If you have ChatGPT or Claude, you can use the same plan inside CA
 - **No surprise costs.** The limits of your plan count here too. Extra usage that costs money stays off until you switch it on.
 
 Both are switched off until you turn them on. OpenAI and Anthropic make the rules for their plans. They can change them, or limit an account, without telling you first. If you want to be independent of that, use a key or a local model.
+
+## Improve: from a rough request to a good one
+
+New in 0.9.0. Most people know what they need, but not how to ask an AI for it. Write it in your own words and press **Improve**.
+
+- **You get a clear and complete request** in the same box. Read it, change it, send it yourself. *Undo* brings your first text back.
+- **It asks when something is missing.** Up to three short questions, with ready answers to tap.
+- **It knows your job.** On the page *My work* you say once what you do and what your company does. Then a finance director and a quality manager get different requests for the same words.
+- **The AI is told to be honest.** For important work the request also asks what is sure, what was assumed, what is missing, and what you should check first.
+
+Improve adds instructions made by CAIO Group to your text. They go to the AI you chose, not to CAIO. It works with your plan, your key and larger local models. Small local models are often too slow or too weak for it.
 
 ## See it
 
