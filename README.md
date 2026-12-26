@@ -21,6 +21,7 @@
   <a href="#lower-costs">Lower costs</a> ·
   <a href="#use-the-plan-you-already-pay-for">Your plans</a> ·
   <a href="#improve-from-a-rough-request-to-a-good-one">Improve</a> ·
+  <a href="#check-a-second-ai-looks-at-the-answer">Check</a> ·
   <a href="#see-it">See it</a> ·
   <a href="#everything-it-can-do">All features</a> ·
   <a href="#install-it">Install</a> ·
@@ -82,6 +83,17 @@ New in 0.9.0. Most people know what they need, but not how to ask an AI for it. 
 - **The AI is told to be honest.** For important work the request also asks what is sure, what was assumed, what is missing, and what you should check first.
 
 Improve adds instructions made by CAIO Group to your text. They go to the AI you chose, not to CAIO. It works with your plan, your key and larger local models. Small local models are often too slow or too weak for it.
+
+## Check: a second AI looks at the answer
+
+New in 0.10.0. AI writes well, also when it is wrong. For an answer that matters, press **Check** under it.
+
+- **Another AI reads** your question, the answer and the files of the chat. If Claude wrote it, ChatGPT can check it, and the other way round.
+- **You get a short report:** wrong, not proven, missing, right, and what to confirm first. Every point names its place, so you can look yourself.
+- **One press asks for a corrected answer.** The request comes into the message box. You send it.
+- **You are asked before a chat goes to a new AI.** An answer from a local AI goes online only after your yes, each time.
+
+Two AIs can be wrong together. A report shows you where to look. It does not prove that an answer is right.
 
 ## See it
 
