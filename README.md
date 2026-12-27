@@ -22,6 +22,7 @@
   <a href="#use-the-plan-you-already-pay-for">Your plans</a> ·
   <a href="#improve-from-a-rough-request-to-a-good-one">Improve</a> ·
   <a href="#check-a-second-ai-looks-at-the-answer">Check</a> ·
+  <a href="#ai-assistants-a-team-for-your-department">AI assistants</a> ·
   <a href="#see-it">See it</a> ·
   <a href="#everything-it-can-do">All features</a> ·
   <a href="#install-it">Install</a> ·
@@ -95,6 +96,18 @@ New in 0.10.0. AI writes well, also when it is wrong. For an answer that matters
 
 Two AIs can be wrong together. A report shows you where to look. It does not prove that an answer is right.
 
+## AI assistants: a team for your department
+
+New in 0.11. An AI assistant is a ready-made specialist for one business task. For example: it checks an invoice against the signed contract and tells you what to pay.
+
+- **They come as one file from CAIO Group,** as a team for a department, for example finance. Double-click it. You see what each assistant does before anything is set up.
+- **Every assistant says what it does,** what you provide and what you receive. Press *Start*, add your files, and review the result.
+- **Try it without risk.** Sample files with invented figures come along, and the page tells you what a good answer finds in them.
+- **You choose the AI** for the whole team and can change it later. An assistant can be marked to work only with an AI on your Mac or in your own network.
+- **You stay in charge.** You can read and change every assistant. When a newer file comes, your own changes stay.
+
+The team files are made by CAIO Group for each company. They are not part of the free download. An assistant can be wrong: check a figure before you use it.
+
 ## See it
 
 **Ask your own documents.** It answers from your files and shows where it found each point.
@@ -133,6 +146,7 @@ Two AIs can be wrong together. A report shows you where to look. It does not pro
 - One installer, no Docker, no Terminal, no server
 - Finds LM Studio, Ollama and Inference Radar by itself, and any other address that speaks the OpenAI format
 - Your ChatGPT or Claude plan in the same chat, with a fallback order you choose
+- Teams of ready AI assistants for a department, from a signed file by CAIO Group
 - A thinking button for local models too, with only the levels each model has
 - Pages for status, keys, plans, models, backups and updates, in plain words
 - Document search on your Mac, with an indexing model that understands English, Greek and many other languages
