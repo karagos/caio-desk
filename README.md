@@ -1,12 +1,12 @@
-<p align="center"><img src="pictures/banner.png" alt="CAIO Desk. The AI workspace for professionals and companies." width="100%"></p>
+<p align="center"><img src="pictures/banner.png" alt="CAIO Desk. All your AI, one desk. When one AI stops, the next goes on." width="100%"></p>
 
 <p align="center">
-  <a href="https://github.com/karagos/caio-desk/releases/latest"><img src="https://img.shields.io/github/v/release/karagos/caio-desk?style=for-the-badge&label=version&color=A84C31&labelColor=1D1914" alt="Newest version"></a>
-  <img src="https://img.shields.io/badge/macOS-26%20or%20later-A84C31?style=for-the-badge&logo=apple&logoColor=white&labelColor=1D1914" alt="macOS 26 or later">
-  <img src="https://img.shields.io/badge/Apple%20chip-M1%20or%20later-A84C31?style=for-the-badge&logo=apple&logoColor=white&labelColor=1D1914" alt="Apple chip, M1 or later">
-  <img src="https://img.shields.io/badge/Installer%20approved%20by-Apple-3B7350?style=for-the-badge&logo=apple&logoColor=white&labelColor=1D1914" alt="Installer approved by Apple">
-  <img src="https://img.shields.io/badge/Local%20AI-works%20offline-3B7350?style=for-the-badge&labelColor=1D1914" alt="Works offline with local AI models">
-  <a href="https://github.com/danny-avila/LibreChat/tree/v0.8.9"><img src="https://img.shields.io/badge/Built%20on-LibreChat%200.8.9-3B7350?style=for-the-badge&labelColor=1D1914" alt="Built on LibreChat 0.8.9"></a>
+  <a href="https://github.com/karagos/caio-desk/releases/latest"><img src="https://img.shields.io/github/v/release/karagos/caio-desk?style=flat-square&label=version&color=E2001A&labelColor=111111" alt="Newest version"></a>
+  <img src="https://img.shields.io/badge/macOS-26%20or%20later-E2001A?style=flat-square&logo=apple&logoColor=white&labelColor=111111" alt="macOS 26 or later">
+  <img src="https://img.shields.io/badge/Apple%20chip-M1%20or%20later-E2001A?style=flat-square&logo=apple&logoColor=white&labelColor=111111" alt="Apple chip, M1 or later">
+  <!--apple--><img src="https://img.shields.io/badge/Installer%20approved%20by-Apple-111111?style=flat-square&logo=apple&logoColor=white&labelColor=111111" alt="Installer approved by Apple"><!--/apple-->
+  <img src="https://img.shields.io/badge/Local%20AI-works%20offline-111111?style=flat-square&labelColor=111111" alt="Works offline with local AI models">
+  <a href="https://github.com/danny-avila/LibreChat/tree/v0.8.9"><img src="https://img.shields.io/badge/Built%20on-LibreChat%200.8.9-111111?style=flat-square&labelColor=111111" alt="Built on LibreChat 0.8.9"></a>
 </p>
 
 <h3 align="center">One AI workspace for your profession and your company.</h3>
@@ -18,16 +18,15 @@
 
 <p align="center">
   <a href="https://github.com/karagos/caio-desk/releases/latest/download/CAIO-Desk-Installer.dmg"><img src="pictures/download.png" alt="Download for Mac" width="300"></a><br>
-  <sub>Free download · 115 MB installer, signed and approved by Apple · No server, no Terminal</sub>
+  <sub>Free download · 120 MB installer, signed and approved by Apple · No server, no Terminal</sub>
 </p>
 
 <p align="center">
-  <a href="#your-work-goes-on">Continuity</a> ·
-  <a href="#it-fits-your-company">Made to fit you</a> ·
-  <a href="#for-your-profession">For your profession</a> ·
-  <a href="#see-it">See it</a> ·
+  <a href="#when-one-ai-stops-the-next-goes-on">Continuity</a> ·
   <a href="#answers-you-can-stand-behind">Better answers</a> ·
   <a href="#agent-teams-for-your-department">Agent teams</a> ·
+  <a href="#your-documents-and-your-figures">Documents and Excel</a> ·
+  <a href="#it-fits-your-company">Made to fit you</a> ·
   <a href="#costs-you-control">Costs</a> ·
   <a href="#everything-it-can-do">All features</a> ·
   <a href="#install-it">Install</a> ·
@@ -45,44 +44,138 @@ Many of us work with AI in several browser tabs. Every service keeps its own his
 
 | You want | You get |
 |---|---|
-| **Work that does not stop** | Several AIs in one window, with a plan B, daily backups and an AI that also works offline |
-| **An AI that fits your work** | It knows your role and your company, and you build your own agents without programming |
-| **Control over confidential work** | With a local model, your messages and files stay on your Mac or in your network |
+| **Work that does not stop** | You set which AI comes first, second and third. If one cannot answer, the next one takes over |
 | **Answers you can stand behind** | A second AI checks the answer and shows you where to look |
+| **An AI that fits your work** | It knows your role and your company, and brings agents for your department |
+| **Control over confidential work** | With a local model, your messages and files stay on your Mac or in your network |
 | **Costs you understand** | Use the plan you already pay for, a local model, or a key that you pay by use |
 | **A quick start** | Help shows four first steps, and sample files that are ready to send |
-| **No IT project** | One installer. No server, no Docker, no Terminal |
 
-## Your work goes on
+<p align="center"><img src="pictures/teams.png" alt="A new chat in CAIO Desk, with the agent teams of three departments under the message box" width="92%"></p>
 
-A tool you depend on must still be there tomorrow. CAIO Desk is made for the day when something goes wrong.
+## When one AI stops, the next goes on
+
+A tool you depend on must still be there tomorrow. In CAIO Desk you decide the order once, and the app follows it.
+
+<p align="center"><img src="pictures/order.png" alt="You set the order once: Claude first, then ChatGPT, then your local model" width="100%"></p>
+
+**Set your order.** Choose the exact models: from your ChatGPT plan, your Claude plan and your local models. Two are enough, up to eight are possible. Move them up and down at any time.
+
+<p align="center"><img src="pictures/order-page.png" alt="The order in the settings: Claude first, ChatGPT second, a local model on a Mac in the office third" width="76%"></p>
+
+**Then choose *Best available* in the chat and work.** Here Claude answers first. Then its limit is reached, and ChatGPT goes on in the same conversation. Every finished answer is signed, so you always know who wrote it.
+
+<p align="center"><img src="pictures/failover.png" alt="One conversation: the first answer is signed by Claude, the next one by ChatGPT" width="92%"></p>
+
+- **When the next one takes over:** a limit is reached, a service is overloaded, a program is missing or signed out, or a local model does not answer.
+- **Nothing to repeat.** The next AI gets the same conversation, with the same tools and files.
+- **Local models always come last.** If one of them fails, your message is never sent on to an online AI instead.
+- **Offline too.** With a local model at the end of the list, you can go on without internet.
+- **No surprise costs.** When a plan is used up, the next AI answers. Extra usage that costs money stays off until you switch it on.
+
+Good to know: the change happens before an answer begins. If an AI breaks off in the middle, you ask again. A wrong answer is not a failure, for that there is [Check](#answers-you-can-stand-behind). Services with your own key are used directly and cannot stand in this order. And for confidential work, choose the local model itself, because the order tries your online plans first.
+
+### The rest of the safety net
 
 | When this happens | Your work goes on |
 |---|---|
-| **An AI service is down, or you reach your limit** | Choose *Best available* and set the order once. The next AI takes over, and every answer says which one wrote it |
 | **You want to change AI company** | Change it in the middle of a conversation. Your chats and documents stay where they are |
-| **You have no internet** | With a local model you go on with chats, documents, scans, Excel and code |
-| **Your Mac breaks, or you buy a new one** | Encrypted backups every day, also on another disk if you choose one. Your recovery code opens them on the new Mac |
+| **A part of the app stops** | It starts again by itself. If it does not, *Status* shows a Repair button |
+| **Your Mac breaks, or you buy a new one** | Choose a folder on another disk once. An encrypted backup goes there every day when something changed. Your recovery code opens it on the new Mac |
 | **An update goes wrong** | A backup is made first, and the earlier version comes back by itself, with your chats |
 | **You decide to leave** | Export your chats as text, Markdown or data. The workspace inside is LibreChat, which is open source |
 
-There is no CAIO server between you and your work. The app runs on your Mac, and it does not need us to keep running.
+There is no CAIO server between you and your work. The app does not need us to keep running.
+
+## Answers you can stand behind
+
+**Check: a second AI looks at the answer.** AI writes well, also when it is wrong. For a figure, a contract or a letter to a client, press **Check** under the answer.
+
+<p align="center"><img src="pictures/check.png" alt="ChatGPT checked an answer from Claude: three missing points, two right ones, each with its place in the document" width="92%"></p>
+
+- **Another AI reads** your question, the answer and the files of the chat. If Claude wrote it, ChatGPT can check it, and the other way round. With only one AI, the same one looks again and the report says so.
+- **You get a short report:** wrong, not proven, missing, right, and what to confirm first. Every point names its place.
+- **It knows your rules.** In the picture it found that the managing director must sign, because the page *My work* says so.
+- **One press asks for a corrected answer.** The request comes into the message box. You send it.
+- **You are asked** before a chat goes to a new AI. An answer from a local AI goes online only after your yes, each time.
+
+**Improve: from a rough request to a good one.** Most people know what they need, but not how to ask an AI for it. Write it in your own words and press **Improve**.
+
+<p align="center"><img src="pictures/improve.png" alt="A rough request, and the first of three short questions with ready answers" width="92%"></p>
+
+- **It asks when something is missing.** Up to three short questions, with ready answers to tap.
+- **You get a clear and complete request** in the same box. Read it, change it, send it yourself. *Undo* brings your first text back.
+- **It knows your job.** A finance director and a quality manager get different requests for the same words.
+
+Improve adds instructions made by CAIO Group to your text. They go to the AI you chose, not to CAIO. Small local models are often too slow or too weak for it. Two AIs can be wrong together: a report shows you where to look, it does not prove that an answer is right.
+
+## Agent teams for your department
+
+An agent is a ready-made specialist for one business task. For example: it checks an invoice against the signed contract and tells you what to pay.
+
+<p align="center"><img src="pictures/departments.png" alt="The page Agent teams, with teams for finance, marketing and legal, and all other departments" width="92%"></p>
+
+- **They come as one file from CAIO Group,** as a team for a department. Double-click it. You see what each agent does before anything is set up.
+- **Every agent says what it does,** what you provide and what you receive. Press *Start*, add your files, and review the result.
+- **Try it without risk.** Sample files with invented figures can come along, and the page tells you what a good answer finds in them.
+- **Eleven departments, the same everywhere:** under the message box, on this page and in the marketplace. Your own agents are sorted the same way.
+- **You choose the AI** for the whole team and can change it later. CAIO Group can mark an agent for local AI only. CAIO Desk then does not start it with an online one.
+- **You stay in charge.** You can read and change every agent. When a newer file comes, your own changes stay.
+
+<table>
+  <tr>
+    <td width="50%"><img src="pictures/team.png" alt="A finance team with three agents"><br><sub><b>A team:</b> what you provide, what you receive, and Start</sub></td>
+    <td width="50%"><img src="pictures/agents.png" alt="The agents of the finance department in the marketplace"><br><sub><b>The marketplace:</b> all agents by department, yours and those of your teams</sub></td>
+  </tr>
+</table>
+
+The team files are made by CAIO Group for each company. They are not part of the free download. [Ask for a team for your department](https://wearecaio.com). An agent can be wrong: check a figure before you use it.
+
+## Your documents and your figures
+
+**Ask your own documents.** It answers from your files and names the document for each point.
+
+<p align="center"><img src="pictures/documents.png" alt="A question answered from four company documents, with the source of each point" width="92%"></p>
+
+**Give it a spreadsheet.** It calculates, draws the chart and gives you a new Excel file.
+
+<p align="center"><img src="pictures/excel.png" alt="A chart and totals from an Excel file, and the new file above them" width="92%"></p>
+
+**Let it build small tools.** Pages, calculators and diagrams appear next to the chat, ready to try.
+
+<p align="center"><img src="pictures/tool.png" alt="A margin calculator that the AI made, next to the chat" width="92%"></p>
 
 ## It fits your company
 
 No two companies work the same way. You start with an empty workspace and make it yours, step by step.
 
-- **It knows who you are.** On the page *My work* you say once what you do, what your company does, and what needs care. *Improve* then writes your requests with that in mind.
-- **Your own agents.** Give an agent its instructions, your files and its tools. No programming. Every agent has a department, so you find it again.
+- **It knows who you are.** Five short questions fill the page *My work*: your role, your company, what needs care. You can have several roles and press the one that counts now.
+- **Your own agents.** Give an agent its instructions, your files and its tools. No programming.
 - **Your way of working, kept.** Save good requests as prompts, and turn repeated work into skills that an agent follows every time.
 - **Your tools connected.** Outside services and programs join through MCP, the open standard for this.
-- **Your rules.** Choose which AIs are switched on. An agent from CAIO Group can be marked to work only with an AI on your Mac or in your own network.
-- **Work at a set time.** A scheduled task lets an agent prepare something for you, for example every Monday morning, while your Mac is awake.
-- **Your look and your language.** Two themes, Warm and Swiss, each in light and dark, and more than 30 languages for the chat.
+- **Work at a set time.** A scheduled task lets an agent prepare something for you, for example every Monday morning, while your Mac is awake and the app is open or in the menu bar.
+- **Your look and your language.** Two themes, *Warm* and *Swiss*, each in light and dark, and more than 30 languages for the chat. The pictures on this page show *Swiss*. The app starts with *Warm*, and one press changes it.
 
-**Do you want it prepared for your company?** CAIO Group makes teams of AI agents for a department, with your documents and your rules in mind, and trains the people who use them. [wearecaio.com](https://wearecaio.com)
+<table>
+  <tr>
+    <td width="50%"><img src="pictures/work.png" alt="The page My work"><br><sub><b>My work:</b> say once who you are and what counts</sub></td>
+    <td width="50%"><img src="pictures/help.png" alt="The Help page"><br><sub><b>Help:</b> what is done, what comes next, and samples to try</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="pictures/themes.png" alt="The page Appearance with the themes Warm and Swiss"><br><sub><b>Appearance:</b> choose Warm or Swiss, light or dark</sub></td>
+    <td width="50%"><img src="pictures/dark.png" alt="CAIO Desk in dark colours"><br><sub><b>Dark:</b> the whole app follows</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="pictures/models.png" alt="The page for local AI models"><br><sub><b>Local models:</b> on this Mac or on a stronger one in the office</sub></td>
+    <td width="50%"><img src="pictures/backups.png" alt="The page for backups"><br><sub><b>Backups:</b> encrypted, by themselves, restored with one button</sub></td>
+  </tr>
+</table>
 
-## For your profession
+<sub>The pictures show the real app. The person, the company, its documents and numbers and the used parts of the plans are invented, and the Claude answer was replayed for the pictures.</sub>
+
+**Do you want it prepared for your company?** CAIO Group makes agent teams for a department, with your documents and your rules in mind, and trains the people who use them. [wearecaio.com](https://wearecaio.com)
+
+### For your profession
 
 | | What you can do from the first day |
 |---|---|
@@ -94,108 +187,23 @@ No two companies work the same way. You start with an empty workspace and make i
 | **Operations and quality** | Find the right point in procedures and manuals, also in scanned pages in English and Greek |
 | **Teachers and trainers** | Make exercises, summaries and small interactive pages for a lesson |
 
-An AI can be wrong. In every one of these jobs you read the result before you use it, and *Check* helps you to look in the right place.
-
-## See it
-
-**Ask your own documents.** It answers from your files and shows where it found each point.
-
-<p align="center"><img src="pictures/documents.png" alt="A question answered from four company documents" width="92%"></p>
-
-**Give it a spreadsheet.** It calculates, draws the chart and gives you a new Excel file.
-
-<p align="center"><img src="pictures/excel.png" alt="Totals and a chart from an Excel file" width="92%"></p>
-
-**Let it build small tools.** Pages, calculators and diagrams appear next to the chat, ready to try.
-
-<p align="center"><img src="pictures/tool.png" alt="A small calculator that the AI made, next to the chat" width="92%"></p>
-
-**Find your department's agents under the message box.** One press starts the right one.
-
-<p align="center"><img src="pictures/teams.png" alt="A new chat with the agent teams of two departments under the message box" width="92%"></p>
-
-**Choose your look.** The theme *Swiss* is black, white and red, with large type and clear lines. The theme *Warm* is what you see in the other pictures.
-
-<p align="center"><img src="pictures/swiss.png" alt="CAIO Desk in the theme Swiss" width="92%"></p>
-
-**Start in minutes.** Help knows what you have already done. It opens a new chat with a sample file and a question, and you only press send.
-
-<p align="center"><img src="pictures/help.png" alt="The Help page with the first steps and the search" width="92%"></p>
-
-<table>
-  <tr>
-    <td width="50%"><img src="pictures/models.png" alt="The page for local AI models"><br><sub><b>Local models:</b> found by themselves, switched on with one click</sub></td>
-    <td width="50%"><img src="pictures/agents.png" alt="The agents of a department"><br><sub><b>Agents:</b> sorted by department, yours and those of your teams</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="pictures/best.png" alt="An answer from three documents, signed with the AI that wrote it"><br><sub><b>Best available:</b> every answer says which AI wrote it</sub></td>
-    <td width="50%"><img src="pictures/plans.png" alt="The page Your AI plans"><br><sub><b>Your AI plans:</b> on, off and the order, in one place</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="pictures/backups.png" alt="The page for backups"><br><sub><b>Backups:</b> encrypted, every day, by themselves</sub></td>
-    <td width="50%"><img src="pictures/dark.png" alt="CAIO Desk in dark colours"><br><sub><b>Light or dark:</b> the whole app follows</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="pictures/settings.png" alt="The settings, with one list for everything"><br><sub><b>Settings:</b> your AI, your work, the chat and this Mac in one list</sub></td>
-    <td width="50%"><img src="pictures/work.png" alt="The page My work"><br><sub><b>My work:</b> say once who you are and what your company does</sub></td>
-  </tr>
-</table>
-
-<sub>The pictures show the real app. The person, the company, its documents, its numbers and the used parts of the plans are invented.</sub>
-
-## Answers you can stand behind
-
-**Improve: from a rough request to a good one.** Most people know what they need, but not how to ask an AI for it. Write it in your own words and press **Improve**.
-
-- **You get a clear and complete request** in the same box. Read it, change it, send it yourself. *Undo* brings your first text back.
-- **It asks when something is missing.** Up to three short questions, with ready answers to tap.
-- **It knows your job.** A finance director and a quality manager get different requests for the same words.
-- **The AI is told to be honest.** For important work the request also asks what is sure, what was assumed, what is missing, and what you should check first.
-
-**Check: a second AI looks at the answer.** AI writes well, also when it is wrong. For a figure, a contract or a letter to a client, press **Check** under the answer.
-
-- **Another AI reads** your question, the answer and the files of the chat. If Claude wrote it, ChatGPT can check it, and the other way round.
-- **You get a short report:** wrong, not proven, missing, right, and what to confirm first. Every point names its place, so you can look yourself.
-- **One press asks for a corrected answer.** The request comes into the message box. You send it.
-- **You are asked before a chat goes to a new AI.** An answer from a local AI goes online only after your yes, each time.
-
-Improve adds instructions made by CAIO Group to your text. They go to the AI you chose, not to CAIO. Small local models are often too slow or too weak for it. Two AIs can be wrong together: a report shows you where to look, it does not prove that an answer is right.
-
-## Agent teams for your department
-
-An agent is a ready-made specialist for one business task. For example: it checks an invoice against the signed contract and tells you what to pay.
-
-- **They come as one file from CAIO Group,** as a team for a department, for example finance. Double-click it. You see what each agent does before anything is set up.
-- **Every agent says what it does,** what you provide and what you receive. Press *Start*, add your files, and review the result.
-- **Several departments, one place.** Finance, marketing, sales, legal, operations and more: the teams stand under the message box of a new chat, on the page *Agent teams*, and in LibreChat's marketplace, sorted the same way everywhere.
-- **Try it without risk.** Sample files with invented figures come along, and the page tells you what a good answer finds in them.
-- **You choose the AI** for the whole team and can change it later. An agent can be marked to work only with an AI on your Mac or in your own network.
-- **The same team for everybody.** Open the same file on every Mac of the department, and all work with the same agents.
-- **You stay in charge.** You can read and change every agent. When a newer file comes, your own changes stay.
-
-The team files are made by CAIO Group for each company. They are not part of the free download. [Ask for a team for your department](https://wearecaio.com). An agent can be wrong: check a figure before you use it.
+An AI can be wrong. In every one of these jobs you read the result before you use it.
 
 ## Costs you control
 
-- **Use the plan you already pay for.** ChatGPT and Claude work here with your own subscription, without a key. [See how](#use-the-plan-you-already-pay-for).
-- **Local AI models cost nothing per message.** Run them on your own Mac with [LM Studio](https://lmstudio.ai) or [Ollama](https://ollama.com), or on a stronger Mac in your office.
-- **One strong Mac can serve the others.** A Mac Studio in the office can run the model, and every CAIO Desk in the same network can use it.
-- **Pay only for what you use online.** With your own key you pay the AI service directly for each use, instead of a monthly seat for every person, used or not. CAIO Desk adds nothing on top.
-- **The right AI for the job.** Everyday work on the free local model, difficult questions on a paid one. You switch in the same window.
+- **Use the plan you already pay for.** ChatGPT and Claude work here with your own subscription, without a key.
+- **Local AI models cost nothing per message.** Run them on your own Mac with [LM Studio](https://lmstudio.ai) or [Ollama](https://ollama.com), or on a stronger Mac in your office that serves every CAIO Desk in the same network.
+- **Pay only for what you use online.** With your own key you pay the AI service directly for each use, instead of a monthly seat for every person. CAIO Desk adds nothing on top.
 
-## Use the plan you already pay for
+<p align="center"><img src="pictures/plans.png" alt="The page Your AI plans, with ChatGPT and Claude" width="80%"></p>
 
-If you have ChatGPT or Claude, you can use the same plan inside CAIO Desk, next to your local models, your documents and your Excel files.
-
-<p align="center"><img src="pictures/plans.png" alt="The page Your AI plans, with ChatGPT, Claude and Best available" width="80%"></p>
+**How your own plan works here**
 
 - **Your own sign-in.** CAIO Desk works through the original programs on your Mac: the ChatGPT app from OpenAI and Claude Code from Anthropic. It never sees your password.
-- **All models of your plan, with their exact names.** A new one is missing? Add it by name.
-- **Choose how long the AI thinks,** from low to max, next to the message box.
-- **Best available:** one choice in the chat, with a plan B. Every answer says which AI wrote it. If your local model fails, your message is never sent to an online one instead.
-- **No surprise costs.** The limits of your plan count here too. Extra usage that costs money stays off until you switch it on.
+- **All models of your plan, with their exact names.** A new one is missing? Add it by name. Next to the message box you choose how long the AI thinks.
+- **The limits of your plan count here too,** and the page shows how much is used when the service says so. If Claude Code is signed in with a key instead of a plan, each use is billed.
 
-Both are switched off until you turn them on. OpenAI and Anthropic make the rules for their plans. They can change them, or limit an account, without telling you first. If you want to be independent of that, use a key or a local model.
+Both plans are switched off until you turn them on. OpenAI and Anthropic make the rules for their plans. They can change them, or limit an account, without telling you first. If you want to be independent of that, use a key or a local model.
 
 ## If you know LibreChat
 
@@ -217,20 +225,21 @@ You get the full LibreChat, and its program is not changed. CAIO Desk hides one 
 
 ### What CAIO Desk adds
 
-- One installer, no Docker, no Terminal, no server
+- One installer that sets up a dozen services for you
+- *Best available*: your own order of AIs, with a signed answer
+- *Check* and *Improve*, with your page *My work*
+- Agent teams for a department, from a signed file by CAIO Group
 - Finds LM Studio, Ollama and Inference Radar by itself, and any other address that speaks the OpenAI format
-- Your ChatGPT or Claude plan in the same chat, with a fallback order you choose
-- Teams of ready agents for a department, from a signed file by CAIO Group
-- Two themes, Warm and Swiss, each in light and dark. The change is seen at once in every window
-- A Help page with four first steps, a picture of the chat, nine tasks with a start button, sample files and a search
-- A thinking button for local models too, with only the levels each model has
-- One settings screen inside the chat window: keys, plans, models, the chat itself, backups, updates and the admin panel, in plain words
+- Your ChatGPT or Claude plan in the same chat, and a thinking button for local models too, with only the levels each model has
+- One settings screen inside the chat window, in plain words
+- Two themes, each in light and dark. The change is seen at once in every window
+- A Help page with first steps, a picture of the chat, nine tasks with a start button, sample files and a search
 - Document search on your Mac, with an indexing model that understands English, Greek and many other languages
 - Reads scanned PDFs and photos of printed text, in English and Greek
 - A closed Linux space for running code, away from your files and from the internet
-- Encrypted daily backups, a recovery code for a new Mac, and restore with one button
+- Encrypted daily backups, a recovery code for a new Mac, and restore with one button. Your present state is saved first
 - Safe updates that keep your chats, and a button to go back
-- Everything locked to your Mac: no other computer and no other account on it can read your chats
+- Your chats lie in your own user folder, behind a database password. No part can be reached from the network
 
 ### Chat
 
@@ -242,12 +251,12 @@ You get the full LibreChat, and its program is not changed. CAIO Desk hides one 
 - Presets, saved prompts and a prompt library
 - Projects, bookmarks, and search in all your past chats
 - Memories: write down what every AI should know about you, or let an agent keep them for you. You can change, delete or switch them off at any time
-- Temporary chats that are not kept
+- Temporary chats that stay out of your history and are deleted after 30 days
 - Import your conversations from ChatGPT. Export as picture, Markdown, text or data
 
 ### Documents and data
 
-- PDF, Word, Excel, PowerPoint, text and images
+- PDF, Word, Excel, PowerPoint, text and images, up to 50 files in a chat
 - Questions across many documents, with the source of each answer
 - Excel files in, new Excel files out, with formulas, totals and charts
 - Word, PowerPoint and PDF files made by the AI
@@ -259,18 +268,18 @@ You get the full LibreChat, and its program is not changed. CAIO Desk hides one 
 - An agent marketplace, and agents that hand work to other agents
 - Skills: reusable instructions for work you do again and again
 - MCP, the open standard for connecting outside services and tools
-- Scheduled tasks: an agent does its work at the time you choose, while the Mac is awake and the app is open or in the menu bar
-- Web search with sources, switched on only when you want it
+- Scheduled tasks: an agent does its work at the time you choose
+- Web search with sources
 
 ### Create
 
 - Web pages, React apps and diagrams next to the chat, with full screen and export
 - Images with OpenAI, Stable Diffusion, Flux or an MCP service
-- Dictate and listen, with an OpenAI or Groq key
+- Dictate with an OpenAI or Groq key. Listen with an OpenAI key
 
 ### For the whole team
 
-- Light, dark, system and high-contrast looks, and more than 30 languages for the chat
+- More than 30 languages for the chat, and a high-contrast look
 - Admin panel for settings, roles and permissions
 - Keyboard use and screen readers
 
@@ -294,7 +303,7 @@ You get the full LibreChat, and its program is not changed. CAIO Desk hides one 
 
 1. [**Download the installer**](https://github.com/karagos/caio-desk/releases/latest/download/CAIO-Desk-Installer.dmg) and open it.
 2. Double-click **Install CAIO Desk** and press **Install**. It downloads about 3.7 GB and puts the app into Applications. You can stop and go on later.
-3. Press **Open CAIO Desk**. The first start takes a few minutes, because it sets up its parts once. Later the start screen waits for the same button, or opens the chat by itself if you tick that.
+3. Press **Open CAIO Desk**. The first start takes a few minutes, because it sets up its parts once.
 4. Switch on a local model or a plan you already have, or paste a key. Help opens by itself the first time and shows you how to begin.
 
 **You need:** a Mac with an Apple chip (M1 or later), macOS 26 or later, and 20 GB of free space. The app itself uses 5 to 6 GB of memory when everything runs, so 16 GB or more is a good start. It is not tested yet on a Mac with 8 GB. A local AI model needs its own memory on top.
@@ -310,13 +319,14 @@ macOS shows the developer as *Stefanos Karagkos*, the name on CAIO Group's Apple
 | Reading and indexing documents | On your Mac | On your Mac |
 | Running code | On your Mac | On your Mac |
 
-- **Web search** uses the internet, only when you switch it on. Your search words go to a search service.
+- **Web search** uses the internet when you switch it on, or when you use an agent that has it. Your search words go to a search service.
 - **Previews** of pages and documents load ready-made building blocks from the internet, and a page the AI builds can contact other websites. It cannot use your login to CAIO Desk.
 - **Pictures from other websites** in an answer wait for your click, because the address of a picture can carry a piece of your chat. You see first which site it comes from.
-- **Memories** go along with your messages to the AI you use. With an online AI they are sent to that service.
+- **Memories** go along with your messages to the AI you use. The short part of *My work* does the same if you switch that on.
+- **Dictation** sends your voice to OpenAI or Groq, and a **connected service** receives what your request needs.
 - **Updates:** once a day the app looks at this page. Nothing about you is sent.
 - **No tracking.** CAIO Group receives nothing from the app.
-- Your keys are encrypted, and the secret that opens them is in the Mac's Keychain.
+- Your keys, *My work* and the backups are encrypted. The secret that opens them is in the Mac's Keychain. The chats themselves lie in your own user folder, behind a database password.
 
 Keep your **recovery code** (in *Backups*) in a safe place. A new Mac needs it to open a backup.
 

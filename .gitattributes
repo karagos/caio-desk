@@ -1,0 +1,3 @@
+# only the licence texts are HTML here; the app itself is not in this folder
+*.html linguist-documentation linguist-detectable=false
+licences/** linguist-documentation linguist-vendored
