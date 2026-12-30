@@ -27,7 +27,7 @@
   <a href="#for-your-profession">For your profession</a> ·
   <a href="#see-it">See it</a> ·
   <a href="#answers-you-can-stand-behind">Better answers</a> ·
-  <a href="#ai-assistants-a-team-for-your-department">AI assistants</a> ·
+  <a href="#agent-teams-for-your-department">Agent teams</a> ·
   <a href="#costs-you-control">Costs</a> ·
   <a href="#everything-it-can-do">All features</a> ·
   <a href="#install-it">Install</a> ·
@@ -46,10 +46,11 @@ Many of us work with AI in several browser tabs. Every service keeps its own his
 | You want | You get |
 |---|---|
 | **Work that does not stop** | Several AIs in one window, with a plan B, daily backups and an AI that also works offline |
-| **An AI that fits your work** | It knows your role and your company, and you build your own assistants without programming |
+| **An AI that fits your work** | It knows your role and your company, and you build your own agents without programming |
 | **Control over confidential work** | With a local model, your messages and files stay on your Mac or in your network |
 | **Answers you can stand behind** | A second AI checks the answer and shows you where to look |
 | **Costs you understand** | Use the plan you already pay for, a local model, or a key that you pay by use |
+| **A quick start** | Help shows four first steps, and sample files that are ready to send |
 | **No IT project** | One installer. No server, no Docker, no Terminal |
 
 ## Your work goes on
@@ -72,14 +73,14 @@ There is no CAIO server between you and your work. The app runs on your Mac, and
 No two companies work the same way. You start with an empty workspace and make it yours, step by step.
 
 - **It knows who you are.** On the page *My work* you say once what you do, what your company does, and what needs care. *Improve* then writes your requests with that in mind.
-- **Your own assistants.** Give an assistant its instructions, your files and its tools. No programming.
-- **Your way of working, kept.** Save good requests as prompts, and turn repeated work into skills that an assistant follows every time.
+- **Your own agents.** Give an agent its instructions, your files and its tools. No programming. Every agent has a department, so you find it again.
+- **Your way of working, kept.** Save good requests as prompts, and turn repeated work into skills that an agent follows every time.
 - **Your tools connected.** Outside services and programs join through MCP, the open standard for this.
-- **Your rules.** Choose which AIs are switched on. An assistant from CAIO Group can be marked to work only with an AI on your Mac or in your own network.
-- **Work at a set time.** A scheduled task lets an assistant prepare something for you, for example every Monday morning, while your Mac is awake.
-- **Your look and your language.** Light or dark, and more than 30 languages for the chat.
+- **Your rules.** Choose which AIs are switched on. An agent from CAIO Group can be marked to work only with an AI on your Mac or in your own network.
+- **Work at a set time.** A scheduled task lets an agent prepare something for you, for example every Monday morning, while your Mac is awake.
+- **Your look and your language.** Two themes, Warm and Swiss, each in light and dark, and more than 30 languages for the chat.
 
-**Do you want it prepared for your company?** CAIO Group makes teams of AI assistants for a department, with your documents and your rules in mind, and trains the people who use them. [wearecaio.com](https://wearecaio.com)
+**Do you want it prepared for your company?** CAIO Group makes teams of AI agents for a department, with your documents and your rules in mind, and trains the people who use them. [wearecaio.com](https://wearecaio.com)
 
 ## For your profession
 
@@ -109,14 +110,22 @@ An AI can be wrong. In every one of these jobs you read the result before you us
 
 <p align="center"><img src="pictures/tool.png" alt="A small calculator that the AI made, next to the chat" width="92%"></p>
 
-**Find every setting in one place.** Your AI, your work, the chat and this Mac, inside the same window.
+**Find your department's agents under the message box.** One press starts the right one.
 
-<p align="center"><img src="pictures/settings.png" alt="The settings, with one list for everything" width="92%"></p>
+<p align="center"><img src="pictures/teams.png" alt="A new chat with the agent teams of two departments under the message box" width="92%"></p>
+
+**Choose your look.** The theme *Swiss* is black, white and red, with large type and clear lines. The theme *Warm* is what you see in the other pictures.
+
+<p align="center"><img src="pictures/swiss.png" alt="CAIO Desk in the theme Swiss" width="92%"></p>
+
+**Start in minutes.** Help knows what you have already done. It opens a new chat with a sample file and a question, and you only press send.
+
+<p align="center"><img src="pictures/help.png" alt="The Help page with the first steps and the search" width="92%"></p>
 
 <table>
   <tr>
     <td width="50%"><img src="pictures/models.png" alt="The page for local AI models"><br><sub><b>Local models:</b> found by themselves, switched on with one click</sub></td>
-    <td width="50%"><img src="pictures/agents.png" alt="Building an agent"><br><sub><b>Agents:</b> your own assistants, no programming</sub></td>
+    <td width="50%"><img src="pictures/agents.png" alt="The agents of a department"><br><sub><b>Agents:</b> sorted by department, yours and those of your teams</sub></td>
   </tr>
   <tr>
     <td width="50%"><img src="pictures/best.png" alt="An answer from three documents, signed with the AI that wrote it"><br><sub><b>Best available:</b> every answer says which AI wrote it</sub></td>
@@ -125,6 +134,10 @@ An AI can be wrong. In every one of these jobs you read the result before you us
   <tr>
     <td width="50%"><img src="pictures/backups.png" alt="The page for backups"><br><sub><b>Backups:</b> encrypted, every day, by themselves</sub></td>
     <td width="50%"><img src="pictures/dark.png" alt="CAIO Desk in dark colours"><br><sub><b>Light or dark:</b> the whole app follows</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="pictures/settings.png" alt="The settings, with one list for everything"><br><sub><b>Settings:</b> your AI, your work, the chat and this Mac in one list</sub></td>
+    <td width="50%"><img src="pictures/work.png" alt="The page My work"><br><sub><b>My work:</b> say once who you are and what your company does</sub></td>
   </tr>
 </table>
 
@@ -148,18 +161,19 @@ An AI can be wrong. In every one of these jobs you read the result before you us
 
 Improve adds instructions made by CAIO Group to your text. They go to the AI you chose, not to CAIO. Small local models are often too slow or too weak for it. Two AIs can be wrong together: a report shows you where to look, it does not prove that an answer is right.
 
-## AI assistants: a team for your department
+## Agent teams for your department
 
-An AI assistant is a ready-made specialist for one business task. For example: it checks an invoice against the signed contract and tells you what to pay.
+An agent is a ready-made specialist for one business task. For example: it checks an invoice against the signed contract and tells you what to pay.
 
-- **They come as one file from CAIO Group,** as a team for a department, for example finance. Double-click it. You see what each assistant does before anything is set up.
-- **Every assistant says what it does,** what you provide and what you receive. Press *Start*, add your files, and review the result.
+- **They come as one file from CAIO Group,** as a team for a department, for example finance. Double-click it. You see what each agent does before anything is set up.
+- **Every agent says what it does,** what you provide and what you receive. Press *Start*, add your files, and review the result.
+- **Several departments, one place.** Finance, marketing, sales, legal, operations and more: the teams stand under the message box of a new chat, on the page *Agent teams*, and in LibreChat's marketplace, sorted the same way everywhere.
 - **Try it without risk.** Sample files with invented figures come along, and the page tells you what a good answer finds in them.
-- **You choose the AI** for the whole team and can change it later. An assistant can be marked to work only with an AI on your Mac or in your own network.
-- **The same team for everybody.** Open the same file on every Mac of the department, and all work with the same assistants.
-- **You stay in charge.** You can read and change every assistant. When a newer file comes, your own changes stay.
+- **You choose the AI** for the whole team and can change it later. An agent can be marked to work only with an AI on your Mac or in your own network.
+- **The same team for everybody.** Open the same file on every Mac of the department, and all work with the same agents.
+- **You stay in charge.** You can read and change every agent. When a newer file comes, your own changes stay.
 
-The team files are made by CAIO Group for each company. They are not part of the free download. [Ask for a team for your department](https://wearecaio.com). An assistant can be wrong: check a figure before you use it.
+The team files are made by CAIO Group for each company. They are not part of the free download. [Ask for a team for your department](https://wearecaio.com). An agent can be wrong: check a figure before you use it.
 
 ## Costs you control
 
@@ -206,7 +220,9 @@ You get the full LibreChat, and its program is not changed. CAIO Desk hides one 
 - One installer, no Docker, no Terminal, no server
 - Finds LM Studio, Ollama and Inference Radar by itself, and any other address that speaks the OpenAI format
 - Your ChatGPT or Claude plan in the same chat, with a fallback order you choose
-- Teams of ready AI assistants for a department, from a signed file by CAIO Group
+- Teams of ready agents for a department, from a signed file by CAIO Group
+- Two themes, Warm and Swiss, each in light and dark. The change is seen at once in every window
+- A Help page with four first steps, a picture of the chat, nine tasks with a start button, sample files and a search
 - A thinking button for local models too, with only the levels each model has
 - One settings screen inside the chat window: keys, plans, models, the chat itself, backups, updates and the admin panel, in plain words
 - Document search on your Mac, with an indexing model that understands English, Greek and many other languages
@@ -239,7 +255,7 @@ You get the full LibreChat, and its program is not changed. CAIO Desk hides one 
 
 ### Agents and tools
 
-- Build your own assistants without programming, with their own instructions, files and tools
+- Build your own agents without programming, with their own instructions, files and tools
 - An agent marketplace, and agents that hand work to other agents
 - Skills: reusable instructions for work you do again and again
 - MCP, the open standard for connecting outside services and tools
@@ -279,7 +295,7 @@ You get the full LibreChat, and its program is not changed. CAIO Desk hides one 
 1. [**Download the installer**](https://github.com/karagos/caio-desk/releases/latest/download/CAIO-Desk-Installer.dmg) and open it.
 2. Double-click **Install CAIO Desk** and press **Install**. It downloads about 3.7 GB and puts the app into Applications. You can stop and go on later.
 3. Press **Open CAIO Desk**. The first start takes a few minutes, because it sets up its parts once. Later the start screen waits for the same button, or opens the chat by itself if you tick that.
-4. Switch on a local model or a plan you already have, or paste a key. Start your first chat.
+4. Switch on a local model or a plan you already have, or paste a key. Help opens by itself the first time and shows you how to begin.
 
 **You need:** a Mac with an Apple chip (M1 or later), macOS 26 or later, and 20 GB of free space. The app itself uses 5 to 6 GB of memory when everything runs, so 16 GB or more is a good start. It is not tested yet on a Mac with 8 GB. A local AI model needs its own memory on top.
 
@@ -338,9 +354,9 @@ How it is protected: every part listens only on your own Mac, code runs in a san
 
 <details><summary><b>Do I need to know anything technical?</b></summary><br>No. If you can install an app and copy a key, you can use it.</details>
 
-<details><summary><b>Can my whole team use it?</b></summary><br>Yes. Every person has a workspace on their own Mac, with their own chats, keys and backups. It is not a shared server, so chats do not pass from one Mac to another by themselves. Teams of AI assistants can be set up on every Mac from the same file, and a local model on one strong Mac can serve all of them.</details>
+<details><summary><b>Can my whole team use it?</b></summary><br>Yes. Every person has a workspace on their own Mac, with their own chats, keys and backups. It is not a shared server, so chats do not pass from one Mac to another by themselves. Agent teams can be set up on every Mac from the same file, and a local model on one strong Mac can serve all of them.</details>
 
-<details><summary><b>Can CAIO Group prepare it for our company?</b></summary><br>Yes. We make AI assistants for a department and train the people who use them. Write to us through <a href="https://wearecaio.com">wearecaio.com</a>.</details>
+<details><summary><b>Can CAIO Group prepare it for our company?</b></summary><br>Yes. We make agent teams for a department and train the people who use them. Write to us through <a href="https://wearecaio.com">wearecaio.com</a>.</details>
 
 <details><summary><b>What if CAIO Group stops working on it?</b></summary><br>The app on your Mac goes on working, because it does not need a server of ours. You would get no new versions. Your chats can be exported, and the workspace inside is the open source LibreChat.</details>
 
