@@ -1,4 +1,4 @@
-<p align="center"><img src="pictures/banner.png" alt="CAIO Desk. Your AI workspace, on your Mac." width="100%"></p>
+<p align="center"><img src="pictures/banner.png" alt="CAIO Desk. The AI workspace for professionals and companies." width="100%"></p>
 
 <p align="center">
   <a href="https://github.com/karagos/caio-desk/releases/latest"><img src="https://img.shields.io/github/v/release/karagos/caio-desk?style=for-the-badge&label=version&color=A84C31&labelColor=1D1914" alt="Newest version"></a>
@@ -37,9 +37,9 @@
 
 ---
 
-## Why professionals choose it
+## What you get
 
-Most people use AI in five browser tabs. Every tab forgets who they are, every service has its own history, and when one of them is down the work stops.
+Many of us work with AI in several browser tabs. Every service keeps its own history, you explain your work again and again, and when one of them is down the work stops.
 
 **CAIO Desk puts all of it in one place that belongs to you.**
 
@@ -76,7 +76,7 @@ No two companies work the same way. You start with an empty workspace and make i
 - **Your way of working, kept.** Save good requests as prompts, and turn repeated work into skills that an assistant follows every time.
 - **Your tools connected.** Outside services and programs join through MCP, the open standard for this.
 - **Your rules.** Choose which AIs are switched on. An assistant from CAIO Group can be marked to work only with an AI on your Mac or in your own network.
-- **Work at a set time.** A scheduled task lets an assistant prepare something for you, for example every Monday morning.
+- **Work at a set time.** A scheduled task lets an assistant prepare something for you, for example every Monday morning, while your Mac is awake.
 - **Your look and your language.** Light or dark, and more than 30 languages for the chat.
 
 **Do you want it prepared for your company?** CAIO Group makes teams of AI assistants for a department, with your documents and your rules in mind, and trains the people who use them. [wearecaio.com](https://wearecaio.com)
