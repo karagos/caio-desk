@@ -4,7 +4,7 @@
   <a href="https://github.com/karagos/caio-desk/releases/latest"><img src="https://img.shields.io/github/v/release/karagos/caio-desk?style=flat-square&label=version&color=E2001A&labelColor=111111" alt="Newest version"></a>
   <img src="https://img.shields.io/badge/macOS-26%20or%20later-E2001A?style=flat-square&logo=apple&logoColor=white&labelColor=111111" alt="macOS 26 or later">
   <img src="https://img.shields.io/badge/Apple%20chip-M1%20or%20later-E2001A?style=flat-square&logo=apple&logoColor=white&labelColor=111111" alt="Apple chip, M1 or later">
-  <!--apple--><img src="https://img.shields.io/badge/Installer%20approved%20by-Apple-111111?style=flat-square&logo=apple&logoColor=white&labelColor=111111" alt="Installer approved by Apple"><!--/apple-->
+  <!--apple--><img src="https://img.shields.io/badge/Checked%20by-Apple%2C%20version%200.16.1-111111?style=flat-square&logo=apple&logoColor=white&labelColor=111111" alt="Version 0.16.1 checked and approved by Apple"><!--/apple-->
   <img src="https://img.shields.io/badge/Local%20AI-works%20offline-111111?style=flat-square&labelColor=111111" alt="Works offline with local AI models">
   <a href="https://github.com/danny-avila/LibreChat/tree/v0.8.9"><img src="https://img.shields.io/badge/Built%20on-LibreChat%200.8.9-111111?style=flat-square&labelColor=111111" alt="Built on LibreChat 0.8.9"></a>
 </p>
@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="https://github.com/karagos/caio-desk/releases/latest/download/CAIO-Desk-Installer.dmg"><img src="images/download.png" alt="Download for Mac" width="300"></a><br>
-  <sub>Free download · 120 MB installer, signed and approved by Apple · No server, no Terminal</sub>
+  <sub>Free download · 120 MB installer · Installer and version 0.16.1 checked and approved by Apple · No server, no Terminal</sub>
 </p>
 
 <p align="center">
@@ -358,7 +358,7 @@ Keep your **recovery code** (in *Backups*) in a safe place. A new Mac needs it t
 | [LibreChat Code Interpreter](https://github.com/LibreChat-AI/code-interpreter) | Runs code in a closed space |
 | Apple's Virtualization, through [vfkit](https://github.com/crc-org/vfkit) | Holds the hidden Linux space where those services run |
 
-How it is protected: every part listens only on your own Mac, code runs in a sandbox inside a separate Linux space without internet, backups are encrypted with AES-256, updates are signed and checked file by file, every version is signed with CAIO Group's Apple certificate, and the installer is notarized by Apple.
+How it is protected: every part listens only on your own Mac, code runs in a sandbox inside a separate Linux space without internet, backups are encrypted with AES-256, updates are signed and checked file by file, every version is signed with CAIO Group's Apple certificate, and the installer and version 0.16.1 are notarized by Apple: its automatic check for harmful software found nothing.
 
 ## Questions
 
