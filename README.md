@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/Apple%20chip-M1%20or%20later-E2001A?style=flat-square&logo=apple&logoColor=white&labelColor=111111" alt="Apple chip, M1 or later">
   <!--apple--><img src="https://img.shields.io/badge/Installer%20approved%20by-Apple-111111?style=flat-square&logo=apple&logoColor=white&labelColor=111111" alt="Installer approved by Apple"><!--/apple-->
   <img src="https://img.shields.io/badge/Local%20AI-works%20offline-111111?style=flat-square&labelColor=111111" alt="Works offline with local AI models">
-  <a href="https://github.com/danny-avila/LibreChat/tree/v0.8.9"><img src="https://img.shields.io/badge/Built%20on-LibreChat%200.8.9-111111?style=flat-square&labelColor=111111" alt="Built on LibreChat 0.8.9"></a>
+  <a href="https://github.com/danny-avila/LibreChat/tree/v0.9.0"><img src="https://img.shields.io/badge/Built%20on-LibreChat%200.9.0-111111?style=flat-square&labelColor=111111" alt="Built on LibreChat 0.9.0"></a>
 </p>
 
 <h3 align="center">One AI workspace for your profession and your company.</h3>
@@ -153,7 +153,7 @@ No two companies work the same way. You start with an empty workspace and make i
 - **Your own agents.** Give an agent its instructions, your files and its tools. No programming.
 - **Your way of working, kept.** Save good requests as prompts, and turn repeated work into skills that an agent follows every time.
 - **Your tools connected.** Outside services and programs join through MCP, the open standard for this.
-- **Work at a set time.** A scheduled task lets an agent prepare something for you, for example every Monday morning, while your Mac is awake and the app is open or in the menu bar.
+- **Work that comes by itself.** Write *Every Monday at 8:00, help me plan my week*. The agent *My Automations* shows what comes, when and where, and nothing is set before you approve it. If your Mac was asleep at that time, the work starts when you open it again. It needs a Mac that is awake, with the app open or in the menu bar.
 - **Your look and your language.** Two themes, *Warm* and *Swiss*, each in light and dark, and more than 30 languages for the chat. The pictures on this page show *Swiss*. The app starts with *Warm*, and one press changes it.
 
 <table>
@@ -348,7 +348,7 @@ Keep your **recovery code** (in *Backups*) in a safe place. A new Mac needs it t
 
 | Part | What it does here |
 |---|---|
-| [LibreChat 0.8.9](https://github.com/danny-avila/LibreChat) | The workspace itself, complete and unchanged |
+| [LibreChat 0.9.0](https://github.com/danny-avila/LibreChat) | The workspace itself, complete and unchanged |
 | [Electron](https://www.electronjs.org) | The Mac app around it |
 | [MongoDB](https://www.mongodb.com) | Keeps chats and settings, with a password only your Mac knows |
 | [Meilisearch](https://www.meilisearch.com) | Finds words in past chats |
