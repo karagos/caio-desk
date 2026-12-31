@@ -65,7 +65,7 @@ A tool you depend on must still be there tomorrow. In CAIO Desk you decide the o
 
 **Then choose *Best available* in the chat and work.** Here Claude answers first. Then its limit is reached, and ChatGPT goes on in the same conversation. Every finished answer is signed, so you always know who wrote it.
 
-<p align="center"><img src="images/failover.png" alt="One conversation: the first answer is signed by Claude, the next one by ChatGPT" width="92%"></p>
+<p align="center"><img src="images/plan-b.png" alt="One conversation: the first answer is signed by Claude, the next one by ChatGPT" width="92%"></p>
 
 - **When the next one takes over:** a limit is reached, a service is overloaded, a program is missing or signed out, or a local model does not answer.
 - **Nothing to repeat.** The next AI gets the same conversation, with the same tools and files.
@@ -91,7 +91,7 @@ There is no CAIO server between you and your work. The app does not need us to k
 
 **Check: a second AI looks at the answer.** AI writes well, also when it is wrong. For a figure, a contract or a letter to a client, press **Check** under the answer.
 
-<p align="center"><img src="images/check.png" alt="ChatGPT checked an answer from Claude: three missing points, two right ones, each with its place in the document" width="92%"></p>
+<p align="center"><img src="images/second-ai.png" alt="ChatGPT checked an answer from Claude: one missing point and three right ones, each with its place in the document" width="92%"></p>
 
 - **Another AI reads** your question, the answer and the files of the chat. If Claude wrote it, ChatGPT can check it, and the other way round. With only one AI, the same one looks again and the report says so.
 - **You get a short report:** wrong, not proven, missing, right, and what to confirm first. Every point names its place.
@@ -171,7 +171,7 @@ No two companies work the same way. You start with an empty workspace and make i
   </tr>
 </table>
 
-<sub>The pictures show the real app. The person, the company, its documents and numbers and the used parts of the plans are invented, and the Claude answer was replayed for the pictures.</sub>
+<sub>The pictures show the real app. The person, the company, its documents and numbers and the used parts of the plans are invented. The answers are real, only the reached limit was staged.</sub>
 
 **Do you want it prepared for your company?** CAIO Group makes agent teams for a department, with your documents and your rules in mind, and trains the people who use them. [wearecaio.com](https://wearecaio.com)
 
