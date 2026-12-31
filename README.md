@@ -153,7 +153,7 @@ No two companies work the same way. You start with an empty workspace and make i
 - **Your own agents.** Give an agent its instructions, your files and its tools. No programming.
 - **Your way of working, kept.** Save good requests as prompts, and turn repeated work into skills that an agent follows every time.
 - **Your tools connected.** Outside services and programs join through MCP, the open standard for this.
-- **Work that comes by itself.** Write *Every Monday at 8:00, help me plan my week*. The agent *My Automations* shows what comes, when and where, and nothing is set before you approve it. If your Mac was asleep at that time, the work starts when you open it again. It needs a Mac that is awake, with the app open or in the menu bar.
+- **Work that comes by itself.** Write *Every Monday at 8:00, help me plan my week*. The agent *My Automations* shows what comes, when and where, and nothing is set before you approve it. Your Mac tells you when it is ready, and a click opens it. If your Mac was asleep at that time, the work starts when you open it again. It needs a Mac that is awake, with the app open or in the menu bar.
 - **Your look and your language.** Two themes, *Warm* and *Swiss*, each in light and dark, and more than 30 languages for the chat. The pictures on this page show *Swiss*. The app starts with *Warm*, and one press changes it.
 
 <table>
