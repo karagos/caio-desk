@@ -97,7 +97,7 @@ There is no CAIO server between you and your work. The app does not need us to k
 - **It works in the background.** Go to another chat in the meantime. A note tells you when the report is ready.
 - **You get a short report:** wrong, not proven, missing, right, and what to confirm first. Every point names its place.
 - **It knows your rules.** In the picture it found that the managing director must sign, because the page *My work* says so.
-- **One press asks for a corrected answer.** The request comes into the message box. You send it.
+- **One press asks for a corrected answer.** The request comes into the message box as a short list: what to correct, what to add, what to take out. You send it.
 - **You are asked** before a chat goes to a new AI. An answer from a local AI goes online only after your yes, each time.
 - **You can choose who checks.** The arrow beside *Check* shows all your AIs, local ones too, and a tick for web search. With a local AI and without web search, a confidential answer is checked inside your own network.
 
@@ -110,6 +110,7 @@ There is no CAIO server between you and your work. The app does not need us to k
 - **It asks when something is missing.** Up to three short questions, with ready answers to tap.
 - **You get a clear and complete request** in the same box. Read it, change it, send it yourself. *Undo* brings your first text back.
 - **Web search goes on in that chat.** What an AI has learned is months old, so now it can look up what is true today. One press switches it off. Where a local AI may answer, you are asked first.
+- **Short questions too.** *What makes salt salty?* becomes a request that says how deep the answer should go and asks for sources from the web. A thank you or a translation stays as it is.
 - **It knows your job.** A finance director and a quality manager get different requests for the same words.
 
 Improve adds instructions made by CAIO Group to your text. They go to the AI you chose, not to CAIO. Small local models are often too slow or too weak for it. Two AIs can be wrong together: a report shows you where to look, it does not prove that an answer is right.
