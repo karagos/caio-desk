@@ -1,4 +1,4 @@
-<p align="center"><img src="images/banner.png" alt="CAIO Desk. All your AI, one desk. When one AI stops, the next goes on." width="100%"></p>
+<p align="center"><img src="screens/banner.png" alt="CAIO Desk. All your AI, one desk. When one AI stops, the next goes on." width="100%"></p>
 
 <p align="center">
   <a href="https://github.com/karagos/caio-desk/releases/latest"><img src="https://img.shields.io/github/v/release/karagos/caio-desk?style=flat-square&label=version&color=E2001A&labelColor=111111" alt="Newest version"></a>
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/karagos/caio-desk/releases/latest/download/CAIO-Desk-Installer.dmg"><img src="images/download.png" alt="Download for Mac" width="300"></a><br>
+  <a href="https://github.com/karagos/caio-desk/releases/latest/download/CAIO-Desk-Installer.dmg"><img src="screens/download.png" alt="Download for Mac" width="300"></a><br>
   <sub>Free download · 120 MB installer · Installer checked and approved by Apple · No server, no Terminal</sub>
 </p>
 
@@ -51,21 +51,21 @@ Many of us work with AI in several browser tabs. Every service keeps its own his
 | **Costs you understand** | Use the plan you already pay for, a local model, or a key that you pay by use |
 | **A quick start** | Help shows four first steps, and sample files that are ready to send |
 
-<p align="center"><img src="images/teams.png" alt="A new chat in CAIO Desk, with the agent teams of three departments under the message box" width="92%"></p>
+<p align="center"><img src="screens/teams.png" alt="A new chat in CAIO Desk, with the agent teams of three departments under the message box" width="92%"></p>
 
 ## When one AI stops, the next goes on
 
 A tool you depend on must still be there tomorrow. In CAIO Desk you decide the order once, and the app follows it.
 
-<p align="center"><img src="images/order.png" alt="You set the order once: Claude first, then ChatGPT, then your local model" width="100%"></p>
+<p align="center"><img src="screens/order.png" alt="You set the order once: Claude first, then ChatGPT, then your local model" width="100%"></p>
 
 **Set your order.** Choose the exact models: from your ChatGPT plan, your Claude plan and your local models. Two are enough, up to eight are possible. Move them up and down at any time.
 
-<p align="center"><img src="images/order-page.png" alt="The order in the settings: Claude first, ChatGPT second, a local model on a Mac in the office third" width="76%"></p>
+<p align="center"><img src="screens/order-page.png" alt="The order in the settings: Claude first, ChatGPT second, a local model on a Mac in the office third" width="76%"></p>
 
 **Then choose *Best available* in the chat and work.** Here Claude answers first. Then its limit is reached, and ChatGPT goes on in the same conversation. Every finished answer is signed, so you always know who wrote it.
 
-<p align="center"><img src="images/plan-b.png" alt="One conversation: the first answer is signed by Claude, the next one by ChatGPT" width="92%"></p>
+<p align="center"><img src="screens/plan-b.png" alt="One conversation: the first answer is signed by Claude, the next one by ChatGPT" width="92%"></p>
 
 - **When the next one takes over:** a limit is reached, a service is overloaded, a program is missing or signed out, or a local model does not answer.
 - **Nothing to repeat.** The next AI gets the same conversation, with the same tools and files.
@@ -89,19 +89,23 @@ There is no CAIO server between you and your work. The app does not need us to k
 
 ## Answers you can stand behind
 
-**Check: a second AI looks at the answer.** AI writes well, also when it is wrong. For a figure, a contract or a letter to a client, press **Check** under the answer.
+**Check: a second AI looks at the answer.** AI writes well, also when it is wrong. For a figure, a contract or a letter to a client, press **Check** under the answer and go on with your work.
 
-<p align="center"><img src="images/second-ai.png" alt="ChatGPT checked an answer from Claude: one missing point and three right ones, each with its place in the document" width="92%"></p>
+<p align="center"><img src="screens/second-ai.png" alt="ChatGPT checked an answer from Claude: two missing points and three right ones, each with its place in the document" width="92%"></p>
 
 - **Another AI reads** your question, the answer and the files of the chat. If Claude wrote it, ChatGPT can check it, and the other way round. With only one AI, the same one looks again and the report says so.
+- **It works in the background.** Go to another chat in the meantime. A note tells you when the report is ready.
 - **You get a short report:** wrong, not proven, missing, right, and what to confirm first. Every point names its place.
 - **It knows your rules.** In the picture it found that the managing director must sign, because the page *My work* says so.
 - **One press asks for a corrected answer.** The request comes into the message box. You send it.
 - **You are asked** before a chat goes to a new AI. An answer from a local AI goes online only after your yes, each time.
+- **You can choose who checks.** The arrow beside *Check* shows all your AIs, local ones too, and a tick for web search. With a local AI and without web search, a confidential answer is checked inside your own network.
+
+<p align="center"><img src="screens/check-menu.png" alt="The menu of Check: a local AI in the office is chosen, and the chat goes to nobody else" width="92%"></p>
 
 **Improve: from a rough request to a good one.** Most people know what they need, but not how to ask an AI for it. Write it in your own words and press **Improve**.
 
-<p align="center"><img src="images/improve.png" alt="A rough request, and the first of three short questions with ready answers" width="92%"></p>
+<p align="center"><img src="screens/improve.png" alt="A rough request, and the first of three short questions with ready answers" width="92%"></p>
 
 - **It asks when something is missing.** Up to three short questions, with ready answers to tap.
 - **You get a clear and complete request** in the same box. Read it, change it, send it yourself. *Undo* brings your first text back.
@@ -113,7 +117,7 @@ Improve adds instructions made by CAIO Group to your text. They go to the AI you
 
 An agent is a ready-made specialist for one business task. For example: it checks an invoice against the signed contract and tells you what to pay.
 
-<p align="center"><img src="images/departments.png" alt="The page Agent teams, with teams for finance, marketing and legal, and all other departments" width="92%"></p>
+<p align="center"><img src="screens/departments.png" alt="The page Agent teams, with teams for finance, marketing and legal, and all other departments" width="92%"></p>
 
 - **They come as one file from CAIO Group,** as a team for a department. Double-click it. You see what each agent does before anything is set up.
 - **Every agent says what it does,** what you provide and what you receive. Press *Start*, add your files, and review the result.
@@ -124,8 +128,8 @@ An agent is a ready-made specialist for one business task. For example: it check
 
 <table>
   <tr>
-    <td width="50%"><img src="images/team.png" alt="A finance team with three agents"><br><sub><b>A team:</b> what you provide, what you receive, and Start</sub></td>
-    <td width="50%"><img src="images/agents.png" alt="The agents of the finance department in the marketplace"><br><sub><b>The marketplace:</b> all agents by department, yours and those of your teams</sub></td>
+    <td width="50%"><img src="screens/team.png" alt="A finance team with three agents"><br><sub><b>A team:</b> what you provide, what you receive, and Start</sub></td>
+    <td width="50%"><img src="screens/agents.png" alt="The agents of the finance department in the marketplace"><br><sub><b>The marketplace:</b> all agents by department, yours and those of your teams</sub></td>
   </tr>
 </table>
 
@@ -135,15 +139,15 @@ The team files are made by CAIO Group for each company. They are not part of the
 
 **Ask your own documents.** It answers from your files and names the document for each point.
 
-<p align="center"><img src="images/documents.png" alt="A question answered from four company documents, with the source of each point" width="92%"></p>
+<p align="center"><img src="screens/documents.png" alt="A question answered from four company documents, with the source of each point" width="92%"></p>
 
 **Give it a spreadsheet.** It calculates, draws the chart and gives you a new Excel file.
 
-<p align="center"><img src="images/excel.png" alt="A chart and totals from an Excel file, and the new file above them" width="92%"></p>
+<p align="center"><img src="screens/excel.png" alt="A chart and totals from an Excel file, and the new file above them" width="92%"></p>
 
 **Let it build small tools.** Pages, calculators and diagrams appear next to the chat, ready to try.
 
-<p align="center"><img src="images/tool.png" alt="A margin calculator that the AI made, next to the chat" width="92%"></p>
+<p align="center"><img src="screens/tool.png" alt="A margin calculator that the AI made, next to the chat" width="92%"></p>
 
 ## It fits your company
 
@@ -154,20 +158,20 @@ No two companies work the same way. You start with an empty workspace and make i
 - **Your way of working, kept.** Save good requests as prompts, and turn repeated work into skills that an agent follows every time.
 - **Your tools connected.** Outside services and programs join through MCP, the open standard for this.
 - **Work that comes by itself.** Write *Every Monday at 8:00, help me plan my week*. The agent *My Automations* shows what comes, when and where, and nothing is set before you approve it. Your Mac tells you when it is ready, and a click opens it. If your Mac was asleep at that time, the work starts when you open it again. It needs a Mac that is awake, with the app open or in the menu bar.
-- **Your look and your language.** Two themes, *Warm* and *Swiss*, each in light and dark, and more than 30 languages for the chat. The pictures on this page show *Swiss*. The app starts with *Warm*, and one press changes it.
+- **Your look and your language.** Two themes, *Swiss* and *Warm*, each in light and dark, and more than 30 languages for the chat. The app starts with *Swiss*, as in the pictures on this page, and one press changes it.
 
 <table>
   <tr>
-    <td width="50%"><img src="images/work.png" alt="The page My work"><br><sub><b>My work:</b> say once who you are and what counts</sub></td>
-    <td width="50%"><img src="images/help.png" alt="The Help page"><br><sub><b>Help:</b> what is done, what comes next, and samples to try</sub></td>
+    <td width="50%"><img src="screens/work.png" alt="The page My work"><br><sub><b>My work:</b> say once who you are and what counts</sub></td>
+    <td width="50%"><img src="screens/help.png" alt="The Help page"><br><sub><b>Help:</b> what is done, what comes next, and samples to try</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="images/themes.png" alt="The page Appearance with the themes Warm and Swiss"><br><sub><b>Appearance:</b> choose Warm or Swiss, light or dark</sub></td>
-    <td width="50%"><img src="images/dark.png" alt="CAIO Desk in dark colours"><br><sub><b>Dark:</b> the whole app follows</sub></td>
+    <td width="50%"><img src="screens/themes.png" alt="The page Appearance with the themes Swiss and Warm"><br><sub><b>Appearance:</b> choose Swiss or Warm, light or dark</sub></td>
+    <td width="50%"><img src="screens/dark.png" alt="CAIO Desk in dark colours"><br><sub><b>Dark:</b> the whole app follows</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="images/models.png" alt="The page for local AI models"><br><sub><b>Local models:</b> on this Mac or on a stronger one in the office</sub></td>
-    <td width="50%"><img src="images/backups.png" alt="The page for backups"><br><sub><b>Backups:</b> encrypted, by themselves, restored with one button</sub></td>
+    <td width="50%"><img src="screens/models.png" alt="The page for local AI models"><br><sub><b>Local models:</b> on this Mac or on a stronger one in the office</sub></td>
+    <td width="50%"><img src="screens/backups.png" alt="The page for backups"><br><sub><b>Backups:</b> encrypted, by themselves, restored with one button</sub></td>
   </tr>
 </table>
 
@@ -195,7 +199,7 @@ An AI can be wrong. In every one of these jobs you read the result before you us
 - **Local AI models cost nothing per message.** Run them on your own Mac with [LM Studio](https://lmstudio.ai) or [Ollama](https://ollama.com), or on a stronger Mac in your office that serves every CAIO Desk in the same network.
 - **Pay only for what you use online.** With your own key you pay the AI service directly for each use, instead of a monthly seat for every person. CAIO Desk adds nothing on top.
 
-<p align="center"><img src="images/plans.png" alt="The page Your AI plans, with ChatGPT and Claude" width="80%"></p>
+<p align="center"><img src="screens/plans.png" alt="The page Your AI plans, with ChatGPT and Claude" width="80%"></p>
 
 **How your own plan works here**
 
@@ -227,7 +231,7 @@ You get the full LibreChat, and its program is not changed. CAIO Desk hides one 
 
 - One installer that sets up a dozen services for you
 - *Best available*: your own order of AIs, with a signed answer
-- *Check* and *Improve*, with your page *My work*
+- *Check*, by any of your AIs and in the background, and *Improve*, both with your page *My work*
 - Agent teams for a department, from a signed file by CAIO Group
 - Finds LM Studio, Ollama and Inference Radar by itself, and any other address that speaks the OpenAI format
 - Your ChatGPT or Claude plan in the same chat, and a thinking button for local models too, with only the levels each model has
