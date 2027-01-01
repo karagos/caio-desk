@@ -109,6 +109,7 @@ There is no CAIO server between you and your work. The app does not need us to k
 
 - **It asks when something is missing.** Up to three short questions, with ready answers to tap.
 - **You get a clear and complete request** in the same box. Read it, change it, send it yourself. *Undo* brings your first text back.
+- **Web search goes on in that chat.** What an AI has learned is months old, so now it can look up what is true today. One press switches it off. Where a local AI may answer, you are asked first.
 - **It knows your job.** A finance director and a quality manager get different requests for the same words.
 
 Improve adds instructions made by CAIO Group to your text. They go to the AI you chose, not to CAIO. Small local models are often too slow or too weak for it. Two AIs can be wrong together: a report shows you where to look, it does not prove that an answer is right.
@@ -158,7 +159,7 @@ No two companies work the same way. You start with an empty workspace and make i
 - **Your way of working, kept.** Save good requests as prompts, and turn repeated work into skills that an agent follows every time.
 - **Your tools connected.** Outside services and programs join through MCP, the open standard for this.
 - **Work that comes by itself.** Write *Every Monday at 8:00, help me plan my week*. The agent *My Automations* shows what comes, when and where, and nothing is set before you approve it. Your Mac tells you when it is ready, and a click opens it. If your Mac was asleep at that time, the work starts when you open it again. It needs a Mac that is awake, with the app open or in the menu bar.
-- **Your look and your language.** Two themes, *Swiss* and *Warm*, each in light and dark, and more than 30 languages for the chat. The app starts with *Swiss*, as in the pictures on this page, and one press changes it.
+- **Your look and your language.** Three themes, *Swiss*, *Aegean* and *Warm*, each in light and dark, and more than 30 languages for the chat. The app starts with *Swiss*, as in most pictures on this page, and one press changes it. *Aegean* is the same design with an electric blue.
 
 <table>
   <tr>
@@ -166,8 +167,12 @@ No two companies work the same way. You start with an empty workspace and make i
     <td width="50%"><img src="screens/help.png" alt="The Help page"><br><sub><b>Help:</b> what is done, what comes next, and samples to try</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="screens/themes.png" alt="The page Appearance with the themes Swiss and Warm"><br><sub><b>Appearance:</b> choose Swiss or Warm, light or dark</sub></td>
+    <td width="50%"><img src="screens/themes.png" alt="The page Appearance with the themes Swiss, Aegean and Warm"><br><sub><b>Appearance:</b> choose Swiss, Aegean or Warm, light or dark</sub></td>
     <td width="50%"><img src="screens/dark.png" alt="CAIO Desk in dark colours"><br><sub><b>Dark:</b> the whole app follows</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="screens/aegean.png" alt="A new chat in the theme Aegean, black and white with an electric blue"><br><sub><b>Aegean:</b> the Swiss design with an electric blue</sub></td>
+    <td width="50%"><img src="screens/aegean-help.png" alt="The Help page in the theme Aegean"><br><sub><b>Aegean, Help:</b> the same page in blue</sub></td>
   </tr>
   <tr>
     <td width="50%"><img src="screens/models.png" alt="The page for local AI models"><br><sub><b>Local models:</b> on this Mac or on a stronger one in the office</sub></td>
@@ -236,7 +241,7 @@ You get the full LibreChat, and its program is not changed. CAIO Desk hides one 
 - Finds LM Studio, Ollama and Inference Radar by itself, and any other address that speaks the OpenAI format
 - Your ChatGPT or Claude plan in the same chat, and a thinking button for local models too, with only the levels each model has
 - One settings screen inside the chat window, in plain words
-- Two themes, each in light and dark. The change is seen at once in every window
+- Three themes, each in light and dark. The change is seen at once in every window
 - A Help page with first steps, a picture of the chat, nine tasks with a start button, sample files and a search
 - Document search on your Mac, with an indexing model that understands English, Greek and many other languages
 - Reads scanned PDFs and photos of printed text, in English and Greek
@@ -323,7 +328,7 @@ macOS shows the developer as *Stefanos Karagkos*, the name on CAIO Group's Apple
 | Reading and indexing documents | On your Mac | On your Mac |
 | Running code | On your Mac | On your Mac |
 
-- **Web search** uses the internet when you switch it on, or when you use an agent that has it. Your search words go to a search service.
+- **Web search** uses the internet when it is on in a chat: you switch it on, *Improve* does it for you with an online AI, or you use an agent that has it. Your search words go to a search service.
 - **Previews** of pages and documents load ready-made building blocks from the internet, and a page the AI builds can contact other websites. It cannot use your login to CAIO Desk.
 - **Pictures from other websites** in an answer wait for your click, because the address of a picture can carry a piece of your chat. You see first which site it comes from.
 - **Memories** go along with your messages to the AI you use. The short part of *My work* does the same if you switch that on.
